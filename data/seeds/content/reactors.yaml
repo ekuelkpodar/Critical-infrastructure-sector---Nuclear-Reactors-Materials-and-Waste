@@ -1,0 +1,491 @@
+table: reactor_designs
+# Educational profiles of reactor design families. Deployment is described at country level only:
+# no plant names, sites or unit-level information. Not engineering or licensing guidance.
+sources:
+  - {slug: nrc-reactor-concepts, name: Reactor Concepts Manual (training material), publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/basic-ref/teachers.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-ne-advanced-reactors, name: Advanced Reactor Technologies, publisher: U.S. Department of Energy Office of Nuclear Energy, url: "https://www.energy.gov/ne/advanced-reactor-technologies", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: gif-systems, name: Generation IV International Forum - Generation IV systems, publisher: Generation IV International Forum, url: "https://www.gen-4.org/", license: GIF terms of use (summarised only), access_method: manual}
+  - {slug: iter-org, name: ITER Organization, publisher: ITER Organization, url: "https://www.iter.org/", license: ITER terms of use (summarised only), access_method: manual}
+items:
+  - slug: pwr
+    name: Pressurized water reactor (PWR)
+    category: Light water reactors
+    summary: The most common power reactor in the world. Ordinary water under high pressure cools the core and slows neutrons; it carries heat to steam generators, where a separate water loop boils to drive the turbine.
+    generation: Generation II and III
+    coolant: Light water (pressurized, not boiling in the core)
+    moderator: Light water
+    fuel: Low-enriched uranium oxide pellets in zirconium-alloy cladding
+    deployment_status: operating
+    details:
+      how_it_works: "Fission in the fuel heats water in the primary circuit, which a pressurizer keeps at high pressure so it does not boil. The hot water flows through thousands of tubes in a steam generator, boiling water in a separate secondary circuit. That steam drives the turbine and is condensed and returned. Because the two circuits are separate, the water that passes through the core never reaches the turbine."
+      key_features:
+        - Two separate water circuits (primary and secondary) linked by steam generators
+        - Pressurizer maintains primary pressure so water stays liquid at high temperature
+        - Control rods and dissolved boron in the coolant control reactivity
+        - Large steel or concrete containment building around the primary system
+      safety_characteristics:
+        - Negative temperature and void feedback - the reaction slows if the coolant heats up or voids form
+        - Multiple independent emergency core cooling and decay heat removal systems
+        - Containment as the final physical barrier after fuel pellet, cladding and reactor coolant boundary
+        - Newer designs add passive cooling that relies on gravity, natural circulation and stored water
+      fuel_cycle_notes: Refuelled during planned outages, typically every 18 to 24 months, when about a third of the fuel assemblies are replaced. Used fuel is cooled in a pool before it can be moved to dry storage.
+      deployment: "The majority of operating U.S. power reactors and of the world fleet are PWRs. Designs include Generation III+ versions with passive safety systems."
+      advantages:
+        - Decades of operating experience and a mature supply chain
+        - Radioactive primary water is kept out of the turbine building
+        - High power density and output per unit
+      challenges:
+        - High-pressure primary system requires heavy forgings and rigorous inspection
+        - Steam generator tube degradation has historically required replacements
+        - Large units require large capital investment and long construction schedules
+    sources: [nrc-reactor-concepts, nrc-reactors, iaea-pris]
+    related: ["fuelcycle:irradiation", "material:low-enriched-uranium", "material:zirconium-alloys", "safety:defense-in-depth", "facility:light-water-power-plant", "REGULATED_BY regulation:10-cfr-50", "incident:three-mile-island-1979"]
+    last_verified: 2026-12-20
+
+  - slug: bwr
+    name: Boiling water reactor (BWR)
+    category: Light water reactors
+    summary: A light water reactor in which water boils directly in the core. The steam produced goes straight to the turbine, so the design has one main circuit and no steam generators.
+    generation: Generation II and III
+    coolant: Light water (boiling in the core)
+    moderator: Light water
+    fuel: Low-enriched uranium oxide in zirconium-alloy cladding
+    deployment_status: operating
+    details:
+      how_it_works: "Water flows up through the core and boils at lower pressure than in a PWR. Steam separators and dryers above the core remove water droplets, and the steam goes to the turbine. After the turbine it is condensed and pumped back to the reactor vessel. Power is controlled with control blades inserted from below and by changing the flow of water through the core."
+      key_features:
+        - Single direct steam cycle - no steam generators or pressurizer
+        - Control blades enter from the bottom of the vessel
+        - Recirculation flow is used to adjust power
+        - Pressure suppression containment with a large pool to condense steam in an accident
+      safety_characteristics:
+        - Strong negative void feedback - more boiling reduces the reaction rate
+        - Suppression pool absorbs energy from steam released into containment
+        - Emergency core cooling, isolation condensers or reactor core isolation cooling depending on design
+        - Later designs use natural circulation and passive containment cooling
+      fuel_cycle_notes: Refuelled during planned outages; the steam leaving the reactor is slightly radioactive from short-lived activation products, so turbine areas are radiologically controlled.
+      deployment: "BWRs are the second most common reactor type in the United States and are also operated in several other countries. A smaller modular BWR design is one of the light water SMR concepts."
+      advantages:
+        - Simpler primary system with fewer large components
+        - Lower operating pressure than a PWR
+        - Mature design with long operating history
+      challenges:
+        - Turbine systems carry short-lived radioactivity, which affects maintenance
+        - Complex core flow and stability behaviour must be managed
+        - The Fukushima Daiichi accident affected early BWR designs and drove extensive post-accident upgrades worldwide
+    sources: [nrc-reactor-concepts, nrc-reactors, iaea-pris]
+    related: ["fuelcycle:irradiation", "material:zirconium-alloys", "safety:containment-concept", "facility:light-water-power-plant", "REGULATED_BY regulation:10-cfr-50", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: vver
+    name: VVER (Russian-designed pressurized water reactor)
+    category: Light water reactors
+    summary: The Soviet and Russian family of pressurized water reactors. It works on the same principle as Western PWRs but with distinct features, such as horizontal steam generators and hexagonal fuel assemblies.
+    generation: Generation II and III
+    coolant: Light water (pressurized)
+    moderator: Light water
+    fuel: Low-enriched uranium oxide in hexagonal assemblies
+    deployment_status: operating
+    details:
+      how_it_works: "Like any PWR, a VVER keeps primary water under high pressure and transfers heat to a secondary steam circuit. Its steam generators are horizontal rather than vertical, and the fuel is arranged in hexagonal rather than square assemblies."
+      key_features:
+        - Horizontal steam generators
+        - Hexagonal fuel assemblies
+        - Generations ranging from early units to Generation III+ designs with passive safety features
+      safety_characteristics:
+        - Negative reactivity feedback as in other light water reactors
+        - Later generations include core catchers and passive heat removal
+        - Early models were modernised after international safety reviews in the 1990s
+      fuel_cycle_notes: Uses specially fabricated hexagonal fuel; fuel supply diversification became a policy priority for several European operators after 2022.
+      deployment: "Operated in Russia, several Central and Eastern European countries, and other countries that bought Russian reactor technology."
+      advantages:
+        - Large operating fleet and long experience
+        - Horizontal steam generators hold a large water inventory
+      challenges:
+        - Dependence on a single original fuel supplier for some operators
+        - Older units required substantial safety upgrades
+    sources: [iaea-pris, world-nuclear-association, nrc-reactor-concepts]
+    related: ["reactor:pwr", "guidance:fuel-supply-security", "fuelcycle:fuel-fabrication", "org:iaea"]
+    last_verified: 2026-12-20
+
+  - slug: phwr
+    name: Pressurized heavy water reactor (PHWR, including CANDU)
+    category: Heavy water reactors
+    summary: A reactor that uses heavy water as moderator and coolant, which lets it run on natural (unenriched) uranium. The best known design is the Canadian CANDU.
+    generation: Generation II and III
+    coolant: Heavy water (pressurized)
+    moderator: Heavy water (separate low-pressure tank called a calandria)
+    fuel: Natural uranium oxide in short fuel bundles
+    deployment_status: operating
+    details:
+      how_it_works: "Fuel bundles sit in hundreds of horizontal pressure tubes that pass through a large tank of cool heavy water, the moderator. Pressurized heavy water flows through the tubes, carries heat to steam generators and returns. Heavy water absorbs very few neutrons, so the chain reaction can be sustained with natural uranium."
+      key_features:
+        - Horizontal pressure tubes instead of one large pressure vessel
+        - Online refuelling - fuel bundles are exchanged while the reactor operates
+        - Two independent fast shutdown systems in CANDU designs
+      safety_characteristics:
+        - Large cool moderator tank provides a heat sink in some accident sequences
+        - Two diverse shutdown systems
+        - Pressure tubes require ageing management and periodic replacement during refurbishment
+      fuel_cycle_notes: No enrichment needed, but produces more used fuel per unit of electricity than light water reactors. Heavy water also produces tritium, which is managed and in some cases recovered.
+      deployment: "Operated in Canada, India, Argentina, Romania, South Korea, China and other countries; India has developed its own PHWR line."
+      advantages:
+        - Runs on natural uranium, avoiding the need for enrichment
+        - Online refuelling supports high availability
+        - Pressure tubes avoid very large forgings
+      challenges:
+        - Heavy water is costly to produce and must be carefully managed
+        - Tritium production requires monitoring and control
+        - Mid-life refurbishment of pressure tubes is a major project
+    sources: [iaea-pris, world-nuclear-association, nrc-reactor-concepts]
+    related: ["material:heavy-water", "isotope:h-3", "fuelcycle:fuel-fabrication", "isotope:co-60"]
+    last_verified: 2026-12-20
+
+  - slug: agr
+    name: Advanced gas-cooled reactor (AGR)
+    category: Gas-cooled reactors
+    summary: A British design that uses carbon dioxide gas as coolant and graphite as moderator, with slightly enriched uranium oxide fuel in stainless steel cladding.
+    generation: Generation II
+    coolant: Carbon dioxide gas
+    moderator: Graphite
+    fuel: Low-enriched uranium oxide in stainless steel cladding
+    deployment_status: operating
+    details:
+      how_it_works: "Carbon dioxide is blown through channels in a large graphite core, picks up heat from the fuel and passes through boilers to make steam. AGRs run at higher gas temperatures than older Magnox reactors, which gives good thermal efficiency."
+      key_features:
+        - Graphite moderator in a prestressed concrete pressure vessel
+        - High steam temperatures and efficiency
+        - Developed from the earlier Magnox reactors
+      safety_characteristics:
+        - Large graphite mass heats up slowly in a fault
+        - Gas coolant cannot change phase
+        - Graphite ageing (cracking and weight loss) is the main life-limiting factor and is monitored closely
+      fuel_cycle_notes: Fuel is stainless-steel clad and differs from light water reactor fuel; reprocessing ended in the United Kingdom in 2018, so used fuel is stored pending disposal.
+      deployment: "Built only in the United Kingdom; the fleet is in its final operating years and several units have entered defuelling and decommissioning."
+      advantages:
+        - High thermal efficiency for its generation
+        - Gas coolant avoids high-pressure water systems
+      challenges:
+        - Graphite core ageing limits plant life
+        - Unique design limited the supply chain and economies of scale
+    sources: [world-nuclear-association, iaea-pris]
+    related: ["reactor:magnox", "material:nuclear-graphite", "segment:decommissioning", "safety:aging-management"]
+    last_verified: 2026-12-20
+
+  - slug: magnox
+    name: Magnox reactor
+    category: Gas-cooled reactors
+    summary: An early British gas-cooled, graphite-moderated design fuelled with natural uranium metal clad in a magnesium alloy, from which it takes its name. All Magnox reactors have closed.
+    generation: Generation I
+    coolant: Carbon dioxide gas
+    moderator: Graphite
+    fuel: Natural uranium metal in magnesium alloy cladding
+    deployment_status: historical
+    details:
+      how_it_works: "Carbon dioxide circulated through a graphite core containing natural uranium metal fuel, then through boilers to raise steam. The low-absorbing graphite allowed natural uranium to be used."
+      key_features:
+        - Natural uranium metal fuel
+        - Magnesium alloy cladding (Magnox)
+        - Among the first reactors used to generate electricity commercially
+      safety_characteristics:
+        - Low power density and large heat capacity
+        - Magnox fuel corrodes in water, so used fuel could not be stored in pools for long and was reprocessed
+      fuel_cycle_notes: The fuel type tied the design to reprocessing; decommissioning has produced large volumes of graphite waste.
+      deployment: "Built mainly in the United Kingdom, with export units in Italy and Japan; all are now shut down and in decommissioning."
+      advantages:
+        - No enrichment required
+        - Demonstrated civil nuclear electricity generation at scale
+      challenges:
+        - Low efficiency and power density
+        - Large legacy decommissioning and graphite waste liabilities
+    sources: [world-nuclear-association, iaea-pris]
+    related: ["reactor:agr", "material:nuclear-graphite", "fuelcycle:reprocessing", "segment:decommissioning", "incident:windscale-1957"]
+    last_verified: 2026-12-20
+
+  - slug: rbmk
+    name: RBMK (graphite-moderated boiling water reactor)
+    category: Graphite-moderated reactors
+    summary: A Soviet design that combines a graphite moderator with boiling light water flowing through individual pressure tubes. The original design had a positive void coefficient, a key factor in the 1986 Chernobyl accident.
+    generation: Generation II
+    coolant: Light water (boiling, in pressure tubes)
+    moderator: Graphite
+    fuel: Low-enriched uranium oxide
+    deployment_status: historical
+    details:
+      how_it_works: "Water boils inside more than a thousand vertical pressure tubes that pass through a large graphite block. Because graphite, not water, does most of the moderating, losing water (void formation) could increase reactivity in the original design rather than reduce it."
+      key_features:
+        - Large graphite core with individual fuel channels
+        - Online refuelling capability
+        - No Western-style full containment building in the original design
+      safety_characteristics:
+        - Original positive void coefficient and control rod design were corrected after 1986
+        - Post-accident modifications added absorbers, faster shutdown and higher enrichment fuel
+        - The design is used internationally as a teaching case on reactivity feedback and safety culture
+      fuel_cycle_notes: Large graphite cores present major decommissioning challenges.
+      deployment: "Built only in the former Soviet Union. A small number of modified units continue to operate in Russia and are scheduled for retirement; none operate elsewhere."
+      advantages:
+        - Large unit power without large pressure vessels
+        - Online refuelling
+      challenges:
+        - Inherent reactivity feedback weaknesses in the original design
+        - Lack of full containment
+    sources: [iaea-ines, iaea, world-nuclear-association, unscear]
+    related: ["incident:chernobyl-1986", "safety:fundamental-safety-functions", "safety:safety-culture", "material:nuclear-graphite"]
+    last_verified: 2026-12-20
+
+  - slug: htgr
+    name: High-temperature gas-cooled reactor (HTGR)
+    category: Advanced reactors
+    summary: A helium-cooled, graphite-moderated reactor that uses tiny coated fuel particles able to withstand very high temperatures. It can supply high-temperature heat for industry as well as electricity.
+    generation: Generation IV
+    coolant: Helium
+    moderator: Graphite
+    fuel: TRISO coated particles (usually enriched uranium) in graphite pebbles or prismatic blocks
+    deployment_status: demonstration
+    details:
+      how_it_works: "Helium flows through a core of graphite fuel elements containing thousands of TRISO particles, each a uranium kernel wrapped in layers of carbon and silicon carbide. The helium exits at temperatures well above those of light water reactors and can drive a turbine or provide industrial process heat."
+      key_features:
+        - TRISO fuel particles retain fission products at very high temperatures
+        - Pebble bed or prismatic block core configurations
+        - Inert helium coolant that does not react chemically or change phase
+      safety_characteristics:
+        - Low power density and large graphite heat capacity slow temperature changes
+        - Designed so decay heat can be removed by conduction and radiation without pumps
+        - Fuel particles act as the primary containment of radioactivity
+      fuel_cycle_notes: Typically uses HALEU in TRISO form; the graphite fuel elements produce larger volumes of spent fuel per unit of energy than light water fuel.
+      deployment: "Test and demonstration reactors have operated in several countries, and a demonstration plant operates in China. Several U.S. developers are pursuing HTGR designs, including one in DOE's Advanced Reactor Demonstration Program."
+      advantages:
+        - High outlet temperatures for efficient generation and industrial heat
+        - Robust fuel with strong passive safety characteristics
+      challenges:
+        - HALEU and TRISO fuel supply chains are still being built
+        - Graphite dust and graphite waste management
+        - Lower power density means larger cores
+    sources: [doe-ne-advanced-reactors, gif-systems, iaea, nrc-reactors]
+    related: ["material:triso-fuel", "material:haleu", "material:helium-coolant", "material:nuclear-graphite", "segment:advanced-reactors", "application:nuclear-process-heat", "safety:passive-safety"]
+    last_verified: 2026-12-20
+
+  - slug: sfr
+    name: Sodium-cooled fast reactor (SFR)
+    category: Advanced reactors
+    summary: A reactor without a moderator, in which fast neutrons sustain the chain reaction and liquid sodium carries the heat away. Fast reactors can use fuel more completely and can be designed to consume some long-lived elements.
+    generation: Generation IV
+    coolant: Liquid sodium
+    moderator: None (fast neutron spectrum)
+    fuel: Metallic or oxide fuel, often HALEU or mixed uranium-plutonium oxide
+    deployment_status: in_development
+    details:
+      how_it_works: "With no moderator, neutrons remain fast. Liquid sodium, which conducts heat very well and stays liquid over a wide temperature range at near atmospheric pressure, removes heat from the core. An intermediate sodium loop keeps the radioactive primary sodium separate from the water and steam system."
+      key_features:
+        - Fast neutron spectrum
+        - Low-pressure liquid metal coolant with a high boiling point
+        - Intermediate heat transport loop between reactor and steam or thermal storage system
+      safety_characteristics:
+        - Large margin to coolant boiling at operating temperature
+        - Passive decay heat removal concepts using natural circulation of air or sodium
+        - Sodium reacts with water and air, so leak prevention and fire protection are central design concerns
+      fuel_cycle_notes: Can extend uranium resources and reduce long-lived transuranic waste when paired with recycling, which raises safeguards and policy questions.
+      deployment: "Experimental and demonstration fast reactors have operated in the United States, France, Russia, Japan, India and China; Russia operates commercial-scale units. A U.S. sodium fast reactor demonstration is part of DOE's Advanced Reactor Demonstration Program."
+      advantages:
+        - Efficient use of fuel and potential to consume long-lived actinides
+        - Low-pressure primary system
+        - Compatible with thermal energy storage concepts
+      challenges:
+        - Sodium chemical reactivity with water and air
+        - Fuel supply (HALEU) and potential recycling infrastructure
+        - Historically high capital cost and mixed operating records
+    sources: [doe-ne-advanced-reactors, gif-systems, iaea]
+    related: ["material:sodium-coolant", "material:haleu", "fuelcycle:reprocessing", "segment:advanced-reactors", "regulation:10-cfr-53", "org:terrapower"]
+    last_verified: 2026-12-20
+
+  - slug: lfr
+    name: Lead-cooled fast reactor (LFR)
+    category: Advanced reactors
+    summary: A fast reactor cooled by molten lead or lead-bismuth. The coolant does not react violently with water or air and has a very high boiling point.
+    generation: Generation IV
+    coolant: Molten lead or lead-bismuth eutectic
+    moderator: None (fast neutron spectrum)
+    fuel: Nitride or oxide fuel (concepts vary)
+    deployment_status: in_development
+    details:
+      how_it_works: "Molten lead circulates through a fast-spectrum core and transfers heat to a steam or gas cycle. Its high boiling point lets the reactor operate at atmospheric pressure with a large margin to boiling."
+      key_features:
+        - Very high coolant boiling point
+        - Low-pressure operation
+        - Coolant also shields gamma radiation
+      safety_characteristics:
+        - Lead is chemically inert with water and air compared with sodium
+        - Natural circulation can remove decay heat in some designs
+        - Lead corrosion of structural steels must be controlled
+      fuel_cycle_notes: Fast spectrum supports breeding or burning concepts similar to other fast reactors.
+      deployment: "Lead-bismuth reactors powered some Soviet submarines; civil LFR demonstrations are under development in Russia and Europe, and concepts are being studied in the United States."
+      advantages:
+        - Passive safety characteristics of a chemically stable, high-boiling coolant
+        - Low-pressure primary system
+      challenges:
+        - Corrosion and erosion of structural materials
+        - Heavy coolant mass affects seismic design
+        - Lead-bismuth produces polonium-210, which requires control
+    sources: [gif-systems, doe-ne-advanced-reactors, iaea]
+    related: ["reactor:sfr", "segment:advanced-reactors", "technology:advanced-manufacturing"]
+    last_verified: 2026-12-20
+
+  - slug: msr
+    name: Molten salt reactor (MSR)
+    category: Advanced reactors
+    summary: A family of designs in which a molten fluoride or chloride salt is the coolant, and in some designs the fuel is dissolved in the salt itself. They operate at high temperature and low pressure.
+    generation: Generation IV
+    coolant: Molten fluoride or chloride salt
+    moderator: Graphite (thermal designs) or none (fast designs)
+    fuel: Uranium or thorium dissolved in salt, or solid TRISO fuel cooled by salt
+    deployment_status: in_development
+    details:
+      how_it_works: "In liquid-fuel designs the fuel salt circulates through the core, where it becomes critical, and then through a heat exchanger. In salt-cooled designs (sometimes called fluoride salt-cooled high-temperature reactors) solid TRISO fuel is cooled by clean molten salt."
+      key_features:
+        - Low-pressure, high-temperature operation
+        - Liquid fuel allows online removal of some fission products in certain designs
+        - Freeze-plug and drain tank concepts for passive shutdown in liquid-fuel designs
+      safety_characteristics:
+        - Salt has a very high boiling point and retains many fission products chemically
+        - Strong negative temperature feedback in many designs
+        - Corrosion control and handling of radioactive salt and off-gas are key engineering challenges
+      fuel_cycle_notes: Can be designed for a thorium-uranium cycle; liquid fuel processing raises new safeguards and waste-form questions.
+      deployment: "The U.S. Molten Salt Reactor Experiment operated in the 1960s. Several U.S. and international developers are pursuing MSR and salt-cooled designs; a salt-cooled test reactor received an NRC construction permit in 2023."
+      advantages:
+        - High temperature heat at low pressure
+        - Flexible fuel cycle options including thorium
+      challenges:
+        - Materials compatibility with hot salts
+        - Licensing frameworks and fuel qualification for liquid fuel
+        - Waste forms from salt processing
+    sources: [gif-systems, doe-ne-advanced-reactors, nrc-reactors]
+    related: ["material:molten-salts", "material:lithium-7", "material:thorium", "segment:advanced-reactors", "org:kairos-power", "regulation:10-cfr-53"]
+    last_verified: 2026-12-20
+
+  - slug: light-water-smr
+    name: Light water small modular reactor (SMR)
+    category: Small modular reactors
+    summary: A smaller pressurized or boiling water reactor - up to about 300 megawatts electric per module by the common IAEA definition - designed to be built largely in factories and deployed in one or several modules.
+    generation: Generation III+
+    coolant: Light water
+    moderator: Light water
+    fuel: Low-enriched uranium oxide (standard or shortened light water fuel)
+    deployment_status: in_development
+    details:
+      how_it_works: "Light water SMRs use the same physics as large PWRs and BWRs but integrate major components, such as steam generators and pressurizers, inside a single vessel in some designs, and rely on natural circulation and large water pools for passive cooling."
+      key_features:
+        - Smaller output per module, with multiple modules per plant possible
+        - Integral primary system in several designs, eliminating large primary piping
+        - Factory fabrication intended to shorten construction and reduce cost
+      safety_characteristics:
+        - Small core and large water inventory relative to power
+        - Passive cooling designed to work without operator action or AC power for extended periods
+        - Smaller source term is the basis for proposals for smaller emergency planning zones, subject to regulatory approval
+      fuel_cycle_notes: Uses conventional LEU fuel supply chains, an advantage over advanced designs that need HALEU.
+      deployment: "In the United States, the NRC certified the first SMR design in 2023 and approved an uprated version in 2025; other light water SMR designs are under review in North America and elsewhere."
+      advantages:
+        - Builds on familiar light water technology and fuel
+        - Scalable deployment and potentially lower upfront capital per project
+        - Suitable for replacing retiring fossil units
+      challenges:
+        - Economies of series production are not yet demonstrated
+        - Cost per unit of output must compete with larger plants and other resources
+        - First-of-a-kind licensing and supply chain risk
+    sources: [nrc-reactors, doe-ne-advanced-reactors, iaea]
+    related: ["reactor:pwr", "reactor:bwr", "segment:advanced-reactors", "safety:passive-safety", "org:nuscale", "REGULATED_BY regulation:10-cfr-52", "guidance:emergency-planning-zones"]
+    last_verified: 2026-12-20
+
+  - slug: microreactor
+    name: Microreactor
+    category: Small modular reactors
+    summary: A very small reactor, generally up to about 20 megawatts thermal, designed to be transportable and to run for years without refuelling for remote communities, defence installations, industrial sites or disaster recovery.
+    generation: Generation IV (most designs)
+    coolant: Varies - heat pipes, gas or liquid metal
+    moderator: Varies (graphite, metal hydride or none)
+    fuel: Typically HALEU, often in TRISO form
+    deployment_status: in_development
+    details:
+      how_it_works: "Concepts vary widely. Some use passive heat pipes, sealed tubes that carry heat from the core by evaporation and condensation of a working fluid, with no pumps. Others use gas cooling. The whole unit is intended to be factory-built, shipped and returned to the factory for refuelling."
+      key_features:
+        - Transportable, factory-assembled units
+        - Long core life measured in years
+        - Highly automated operation with minimal on-site staff
+      safety_characteristics:
+        - Small inventory of radioactive material
+        - Passive heat removal designed to work without power or operator action
+        - Remote monitoring and autonomous operation raise new cybersecurity and security design questions
+      fuel_cycle_notes: HALEU demand and the return of whole units for refuelling create new transport and safeguards considerations.
+      deployment: "Several U.S. developers have designs in pre-application or licensing discussions with the NRC, and DOE and the Department of Defense are supporting demonstrations. None are in commercial operation."
+      advantages:
+        - Could replace diesel generation in remote locations
+        - Resilient, long-duration power for critical facilities
+      challenges:
+        - High cost per unit of energy at small scale
+        - HALEU fuel availability
+        - Security, staffing and licensing models for remote autonomous operation
+    sources: [doe-ne-advanced-reactors, nrc-reactors, iaea]
+    related: ["material:haleu", "material:triso-fuel", "segment:advanced-reactors", "guidance:grid-reliability-contribution", "control:secure-remote-access", "org:oklo"]
+    last_verified: 2026-12-20
+
+  - slug: research-pool-reactor
+    name: Research and test reactor (pool type, including TRIGA)
+    category: Research reactors
+    summary: A low-power reactor whose core sits at the bottom of an open pool of water. It produces neutrons for research, education, materials testing and medical isotope production, not electricity.
+    generation: Not applicable (non-power)
+    coolant: Light water (open pool, natural or forced circulation)
+    moderator: Light water; TRIGA fuel also contains zirconium hydride
+    fuel: Low-enriched uranium (high-enriched fuel has been converted in most reactors)
+    deployment_status: operating
+    details:
+      how_it_works: "The core is visible beneath several metres of water that cools it and shields the room above. Researchers place samples in irradiation positions or use beams of neutrons that exit through ports in the pool wall. TRIGA reactors use uranium-zirconium hydride fuel, whose strong negative temperature feedback allows brief, safe power pulses for experiments."
+      key_features:
+        - Low operating power - from watts to tens of megawatts thermal
+        - Beam ports, irradiation positions and isotope production capability
+        - Widely used for university teaching and operator training
+      safety_characteristics:
+        - Small core and large pool water inventory
+        - Strong negative temperature feedback (especially TRIGA fuel)
+        - Programmes have converted reactors from highly enriched to low-enriched uranium to reduce security risk
+      fuel_cycle_notes: Small amounts of spent fuel; in the United States, DOE takes back university research reactor fuel.
+      deployment: "Dozens operate in the United States at universities and national laboratories, licensed by the NRC as non-power reactors (or overseen by DOE), and hundreds have operated worldwide."
+      advantages:
+        - Essential for training the nuclear workforce
+        - Neutron science, materials testing and isotope production
+      challenges:
+        - Ageing facilities and limited funding
+        - Few reactors worldwide produce key medical isotopes such as Mo-99, creating supply risk
+    sources: [nrc-reactors, iaea, doe-ne]
+    related: ["facility:research-test-reactor", "application:isotope-production", "application:neutron-scattering", "isotope:mo-99", "segment:scientific-research", "REGULATED_BY regulation:10-cfr-50", "incident:sl-1-1961"]
+    last_verified: 2026-12-20
+
+  - slug: fusion-concepts
+    name: Fusion energy concepts
+    category: Fusion
+    summary: Fusion joins light nuclei, such as isotopes of hydrogen, to release energy - the process that powers the Sun. Fusion power plants are not yet operating; research devices and private ventures are working to demonstrate net energy for electricity.
+    generation: Not applicable (pre-commercial)
+    coolant: Varies by concept (for example lithium blankets, helium or water)
+    moderator: Not applicable
+    fuel: Deuterium and tritium in most near-term concepts
+    deployment_status: concept
+    details:
+      how_it_works: "Fusion requires heating fuel to tens of millions of degrees so nuclei collide hard enough to fuse. Magnetic confinement devices such as tokamaks and stellarators hold the hot plasma with magnetic fields; inertial confinement compresses fuel pellets with lasers. In 2022 a U.S. national laboratory laser experiment produced more fusion energy than the laser energy delivered to the target, an important scientific milestone but not a power plant."
+      key_features:
+        - Magnetic confinement (tokamak, stellarator) and inertial confinement approaches
+        - Tritium breeding blankets planned to make fuel from lithium
+        - No chain reaction - the process stops when fuelling or confinement stops
+      safety_characteristics:
+        - No possibility of a runaway chain reaction
+        - Tritium and neutron-activated materials still require radiation protection and waste management
+        - The NRC decided in 2023 to regulate fusion machines under its byproduct material framework rather than as power reactors
+      fuel_cycle_notes: Deuterium comes from water; tritium must be bred because natural supplies are tiny.
+      deployment: "Large international and national research programmes and a growing number of private companies; no fusion electricity has been supplied to a grid."
+      advantages:
+        - Abundant fuel resources
+        - No long-lived high-level waste of the fission kind
+      challenges:
+        - Achieving sustained net energy gain at the plant level
+        - Materials that withstand intense neutron bombardment
+        - Tritium breeding and handling at scale
+    sources: [iter-org, doe-osti, nrc, iaea]
+    related: ["technology:fusion-energy-tech", "isotope:h-3", "material:lithium-7", "org:lawrence-livermore-national-laboratory", "segment:advanced-reactors"]
+    last_verified: 2026-12-20

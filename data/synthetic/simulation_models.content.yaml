@@ -1,0 +1,85 @@
+table: simulation_models
+# Administrative Simulation Laboratory. Every model runs on a fictional system with abstract quantities.
+# No model represents a real plant, producer, regulator, storage installation or emergency plan, and the
+# adjustable levers are defensive or administrative only.
+items:
+  - slug: fleet-availability
+    name: Fleet availability and outage planning (Monte Carlo)
+    category: Monte Carlo simulation
+    summary: A fictional fleet of generating units goes through staggered refuelling outages and random unplanned outages. Compare how preventive maintenance, spare parts readiness and outage planning change fleet availability.
+    details:
+      method: "Monte Carlo simulation over daily unit states. Each run staggers refuelling schedules at random, draws unplanned outages from a Poisson process and their lengths from a lognormal distribution, and records the share of units online."
+      assumptions:
+        - Units are identical and independent; there is no grid, market or weather model.
+        - Preventive maintenance lowers the unplanned outage rate by up to 60%; spare parts readiness shortens unplanned outages by up to 50%; outage planning shortens refuelling outages by up to 35%. These effect sizes are illustrative, not empirical.
+        - No unit represents a real reactor; numbers are not a forecast of any fleet's capacity factor.
+      outputs: [Weekly available capacity with 5th-95th percentile band, Average fleet availability, Share of unit-days lost to unplanned and planned outages]
+      limitations: "A teaching model of why outage management matters. The real U.S. fleet's capacity factor is reported by EIA on the Generation page; this model does not reproduce or predict it."
+    sources: [applied-insight-synthetic]
+    related: ["guidance:long-term-operation", "safety:aging-management", "segment:civilian-nuclear-power"]
+    last_verified: 2026-12-20
+
+  - slug: isotope-supply-disruption
+    name: Medical isotope supply disruption (Monte Carlo)
+    category: Monte Carlo simulation
+    summary: A fictional group of isotope producers supplies a short-lived product that cannot be stockpiled. See how redundancy, outage reserve capacity, coordinated maintenance scheduling and demand conservation affect how much weekly demand is met.
+    details:
+      method: "Monte Carlo simulation in weekly steps. Producers have planned maintenance windows and random unplanned outages; supply each week is the capacity of producers that are up, capped at demand."
+      assumptions:
+        - The product decays too quickly to store, so each week stands alone - the reason the OECD-NEA recommends paid outage reserve capacity for medical isotopes.
+        - Producers are identical; reserve capacity lets each surge above its normal share.
+        - Coordinated scheduling spreads planned maintenance evenly instead of at random.
+        - Demand conservation represents clinical prioritisation and substitution during shortages.
+      outputs: [Share of weekly demand met with percentile band, Weeks with shortage, Probability of any shortage]
+      limitations: "Abstract units; no real producer, reactor, processor or logistics route is represented."
+    sources: [applied-insight-synthetic, oecd-nea]
+    related: ["guidance:isotope-supply-resilience", "isotope:mo-99", "isotope:tc-99m", "incident:mo-99-shortage-2009"]
+    last_verified: 2026-12-20
+
+  - slug: licensing-review-pipeline
+    name: Licensing review pipeline (discrete-event simulation)
+    category: Discrete-event simulation
+    summary: Fictional applications arrive at a fictional review office with a limited number of review teams. Explore how staffing, pre-application engagement, application quality and digital tools change review durations and backlog.
+    details:
+      method: "Discrete-event simulation (SimPy). Applications arrive at random, wait for a review team, and may need further rounds of questions before a decision."
+      assumptions:
+        - Review effort is gamma-distributed; follow-up rounds take 30% of the first round's effort.
+        - Pre-application engagement and application quality reduce the chance of follow-up rounds; digital tools reduce effort. Effect sizes are illustrative.
+        - The office does not represent the NRC or any real regulator, and durations are not estimates of real licensing timelines.
+      outputs: [Applications in review over time, Average and 90th percentile time to decision, Team utilisation]
+      limitations: "A queueing illustration of administrative capacity. Real licensing involves hearings, environmental reviews and statutory milestones that are not modelled."
+    sources: [applied-insight-synthetic]
+    related: ["regulation:10-cfr-52", "regulation:10-cfr-53", "regulation:advance-act-2024", "segment:advanced-reactors"]
+    last_verified: 2026-12-20
+
+  - slug: spent-fuel-storage-capacity
+    name: Spent fuel storage capacity (system dynamics)
+    category: System dynamics
+    summary: A stock-and-flow model of a fictional storage system with a cooling pool, dry storage and a possible future offsite pathway. See how dry cask loading capacity and the operational reserve affect free pool space over decades.
+    details:
+      method: "System dynamics in yearly steps with ageing cohorts. Discharged fuel enters the pool; fuel that has cooled for the minimum time can move to dry storage up to the loading capacity; offsite acceptance may begin in a chosen year."
+      assumptions:
+        - Quantities are abstract storage units, not assemblies, tonnes or any real inventory.
+        - Oldest eligible fuel is transferred first.
+        - The offsite pathway is hypothetical; no U.S. federal acceptance of commercial spent fuel has begun.
+      outputs: [Pool inventory, Dry storage inventory, Free pool space versus the operational reserve]
+      limitations: "Deterministic teaching model. It contains no thermal, criticality or security analysis and describes no real installation."
+    sources: [applied-insight-synthetic, nrc-waste]
+    related: ["waste:spent-nuclear-fuel", "fuelcycle:wet-storage", "fuelcycle:dry-storage", "guidance:interim-storage-policy"]
+    last_verified: 2026-12-20
+
+  - slug: emergency-notification-drill
+    name: Emergency notification drill (Monte Carlo)
+    category: Monte Carlo simulation
+    summary: Simulate many fictional drills in which a shift team must recognise an event, prepare a notification message and transmit it to offsite authorities. Compare how training, procedure clarity and backup communication channels affect meeting a notification time objective.
+    details:
+      method: "Monte Carlo simulation of drill timelines: recognition and classification, message preparation and transmission are drawn from gamma distributions; the primary channel can fail and message errors can require correction."
+      assumptions:
+        - The default 15-minute objective reflects the general NRC expectation that state and local authorities are notified within about 15 minutes of an emergency declaration; it is a teaching setting, not a compliance determination.
+        - Training shortens recognition and channel switching; procedure clarity shortens message preparation and reduces errors. Effect sizes are illustrative.
+        - Without a backup channel, a failure causes a long delay.
+      outputs: [Share of drills notified by each minute, Share meeting the objective, Notification time distribution]
+      limitations: "Represents no real emergency plan, facility or communication system."
+    sources: [applied-insight-synthetic, fema-rep]
+    related: ["guidance:public-alerting-communication", "guidance:emergency-drills-exercises", "control:tabletop-exercises"]
+    last_verified: 2026-12-20

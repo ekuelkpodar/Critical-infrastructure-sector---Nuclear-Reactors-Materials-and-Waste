@@ -1,0 +1,1667 @@
+# Organizations in the Nuclear Reactors, Materials and Waste Sector: regulators, departments, national
+# laboratories, international bodies, professional and standards organizations and companies.
+# Educational profiles only, not endorsements and not investment, legal or procurement advice.
+# Company profiles are high-level public business descriptions: no plant lists, sites, financial figures,
+# security arrangements or rankings. `parent` is set only where the relationship is certain.
+# Checked on 2026-12-20; organizations change, so confirm details on each organization's own website.
+table: organizations
+sources:
+- slug: nuclear-org-official-websites
+  name: Organizations' own official websites
+  publisher: Respective organizations
+  url: ''
+  license: Facts summarised; no content reproduced
+  access_method: manual
+  notes: Name, website, headquarters country and broad public description as stated by each organization. No financial figures, plant lists or security information are stored.
+items:
+- slug: nrc
+  name: U.S. Nuclear Regulatory Commission (NRC)
+  category: Government
+  summary: Independent federal agency that licenses and regulates civilian use of nuclear reactors, nuclear materials and radioactive waste to protect public health and safety, promote common defense and
+    security, and protect the environment.
+  website: https://www.nrc.gov
+  hq_country: United States
+  org_type: Federal regulator
+  parent: null
+  details:
+    role_in_sector: Primary U.S. safety and security regulator for commercial nuclear power plants, research reactors, fuel cycle facilities, medical, industrial and academic uses of radioactive material,
+      and waste storage and disposal.
+    activities:
+    - Licensing of reactors, materials users and waste facilities
+    - Inspection, oversight and enforcement, including the Reactor Oversight Process
+    - Rulemaking under Title 10 of the Code of Federal Regulations
+    - Oversight of licensee physical security and cyber security programs
+    - Operating experience review and public event reporting
+    - Agreement State program coordination
+    research_areas:
+    - Regulatory research on reactor safety, materials and digital instrumentation and control
+    - Risk assessment methods
+    - Advanced reactor licensing frameworks
+    safety_commitments: Publishes its principles of good regulation and a safety culture policy statement, and makes most licensing and inspection documents publicly available.
+    educational_resources:
+    - https://www.nrc.gov/reading-rm.html
+    - https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/
+    - https://www.nrc.gov/reading-rm/basic-ref/glossary.html
+  sources:
+  - nrc
+  - nrc-reading-room
+  - nrc-backgrounders
+  related:
+  - REGULATED_BY regulation:10-cfr-50
+  - regulation:10-cfr-73-54
+  - regulation:10-cfr-20
+  - regulation:energy-reorganization-act
+  - safety:reactor-oversight-process
+  - sector:nuclear
+  last_verified: '2026-12-20'
+- slug: doe
+  name: U.S. Department of Energy (DOE)
+  category: Government
+  summary: Federal department responsible for energy policy, nuclear energy research and development, the national laboratories, nuclear weapons stewardship through NNSA and cleanup of Cold War nuclear
+    sites.
+  website: https://www.energy.gov
+  hq_country: United States
+  org_type: Federal department
+  parent: null
+  details:
+    role_in_sector: Owns the national laboratory system, funds nuclear energy research, manages defense nuclear materials and legacy waste, and is responsible under the Nuclear Waste Policy Act for disposal
+      of spent fuel and high-level waste.
+    activities:
+    - Nuclear energy research, development and demonstration
+    - Environmental cleanup of former weapons production sites
+    - Nuclear security and nonproliferation through NNSA
+    - Isotope production and distribution through its Isotope Program
+    - Energy statistics through the Energy Information Administration
+    research_areas:
+    - Advanced reactors and fuels
+    - Materials science and high-performance computing
+    - Waste management and disposal science
+    safety_commitments: Operates its own facilities under DOE orders for nuclear safety, worker protection and security, with independent oversight offices.
+    educational_resources:
+    - https://www.osti.gov/
+    - https://www.energy.gov/ne/office-nuclear-energy
+  sources:
+  - doe-ne
+  - doe-osti
+  related:
+  - regulation:nwpa
+  - regulation:atomic-energy-act
+  - regulation:executive-orders-2025-nuclear
+  - category:research-national-labs
+  - sector:energy
+  last_verified: '2026-12-20'
+- slug: doe-ne
+  name: DOE Office of Nuclear Energy
+  category: Government
+  summary: DOE office that advances nuclear energy science and technology, supporting existing reactors, advanced reactor development, fuel cycle research and the nuclear workforce.
+  website: https://www.energy.gov/ne
+  hq_country: United States
+  org_type: Federal department office
+  parent: doe
+  details:
+    role_in_sector: Lead federal office for civilian nuclear energy research and development and for programs that support deployment of new reactor technologies.
+    activities:
+    - Advanced reactor demonstration and development programs
+    - Research on fuels, materials and existing plant sustainability
+    - Programs supporting availability of high-assay low-enriched uranium
+    - University research grants and fellowships
+    - Radioisotope power systems for space exploration in partnership with NASA
+    - Consent-based siting work for spent fuel management
+    research_areas:
+    - Advanced reactors
+    - Accident-tolerant fuel
+    - Light water reactor sustainability
+    - Fuel cycle technologies
+    educational_resources:
+    - https://www.energy.gov/ne/office-nuclear-energy
+  sources:
+  - doe-ne
+  related:
+  - segment:advanced-reactors
+  - material:haleu
+  - guidance:consent-based-siting
+  - application:radioisotope-power-systems
+  - technology:accident-tolerant-fuel
+  last_verified: '2026-12-20'
+- slug: doe-em
+  name: DOE Office of Environmental Management
+  category: Government
+  summary: DOE office responsible for cleaning up the environmental legacy of five decades of nuclear weapons development and government-sponsored nuclear energy research.
+  website: https://www.energy.gov/em
+  hq_country: United States
+  org_type: Federal department office
+  parent: doe
+  details:
+    role_in_sector: Manages treatment, storage and disposal of defense radioactive and hazardous waste, including operation of the Waste Isolation Pilot Plant for transuranic waste.
+    activities:
+    - Remediation of contaminated soil and groundwater
+    - Treatment of tank waste and other high-level waste
+    - Transuranic waste disposal
+    - Decontamination and decommissioning of former facilities
+    research_areas:
+    - Waste processing technologies
+    - Environmental remediation science
+    safety_commitments: Applies DOE nuclear safety requirements and works with state and federal environmental regulators under cleanup agreements.
+    educational_resources:
+    - https://www.energy.gov/em/office-environmental-management
+  sources:
+  - doe-em
+  related:
+  - waste:transuranic-waste
+  - waste:high-level-waste
+  - incident:wipp-2014
+  - regulation:40-cfr-191
+  - segment:decommissioning
+  last_verified: '2026-12-20'
+- slug: nnsa
+  name: National Nuclear Security Administration (NNSA)
+  category: Government
+  summary: Semi-autonomous DOE agency created in 2000 that maintains the nuclear weapons stockpile, works to reduce nuclear and radiological threats worldwide and supports naval nuclear propulsion.
+  website: https://www.energy.gov/nnsa
+  hq_country: United States
+  org_type: Federal agency (semi-autonomous, within DOE)
+  parent: doe
+  details:
+    role_in_sector: Leads federal nonproliferation and radiological security programs relevant to the civilian sector, including source security, minimizing use of highly enriched uranium and support for
+      domestic molybdenum-99 production without it.
+    activities:
+    - Radiological source security and replacement of high-activity sources with alternative technologies
+    - Conversion of research reactors and isotope production away from highly enriched uranium
+    - Nuclear emergency response
+    - International nuclear security cooperation
+    research_areas:
+    - Nonproliferation technologies
+    - Nuclear forensics
+    - Radiation detection
+    educational_resources:
+    - https://www.energy.gov/nnsa/national-nuclear-security-administration
+  sources:
+  - nnsa
+  related:
+  - guidance:radioactive-source-security
+  - isotope:mo-99
+  - threat:radioactive-source-theft-loss
+  - regulation:cppnm-a
+  last_verified: '2026-12-20'
+- slug: epa
+  name: U.S. Environmental Protection Agency (EPA)
+  category: Government
+  summary: Federal agency that protects human health and the environment, including setting generally applicable environmental radiation standards and monitoring radiation in the environment.
+  website: https://www.epa.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Sets environmental radiation standards for the fuel cycle, waste disposal and uranium mill tailings, operates a nationwide radiation monitoring network and publishes guidance on protective
+      actions and radon.
+    activities:
+    - Environmental radiation protection standards
+    - Nationwide environmental radiation monitoring
+    - Protective Action Guides for radiological emergencies
+    - Radon risk reduction programs
+    - Certification of the Waste Isolation Pilot Plant
+    educational_resources:
+    - https://www.epa.gov/radiation
+    - https://www.epa.gov/radtown
+  sources:
+  - epa-radiation
+  - epa-radtown
+  related:
+  - regulation:40-cfr-190
+  - regulation:40-cfr-191
+  - regulation:40-cfr-197
+  - guidance:radon
+  - guidance:protective-actions
+  last_verified: '2026-12-20'
+- slug: cisa
+  name: Cybersecurity and Infrastructure Security Agency (CISA)
+  category: Government
+  summary: Federal agency within the Department of Homeland Security that leads national efforts to reduce risk to cyber and physical infrastructure and has served as the sector risk management agency for
+    the Nuclear Reactors, Materials, and Waste Sector (confirm current designations with CISA).
+  website: https://www.cisa.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Coordinates public-private security and resilience partnerships for the sector and publishes cross-sector cybersecurity and industrial control system guidance.
+    activities:
+    - Sector partnership coordination
+    - Industrial control system advisories and guidance
+    - Cross-sector cybersecurity performance goals
+    - Incident reporting and response support
+    educational_resources:
+    - https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/nuclear-reactors-materials-and-waste-sector
+    - https://www.cisa.gov/topics/industrial-control-systems
+  sources:
+  - cisa-nuclear-sector
+  - cisa-sectors
+  related:
+  - sector:nuclear
+  - regulation:nist-csf-2
+  - control:threat-intelligence-sharing
+  - control:cyber-incident-reporting
+  last_verified: '2026-12-20'
+- slug: fema
+  name: Federal Emergency Management Agency (FEMA)
+  category: Government
+  summary: Federal agency that helps people before, during and after disasters. Its Radiological Emergency Preparedness Program evaluates off-site emergency plans around commercial nuclear power plants.
+  website: https://www.fema.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Reviews and evaluates state, local and tribal off-site radiological emergency plans and exercises, working alongside the NRC's oversight of on-site preparedness.
+    activities:
+    - Radiological Emergency Preparedness Program
+    - Evaluation of off-site emergency exercises
+    - Planning guidance for emergency management agencies
+    educational_resources:
+    - https://www.fema.gov/emergency-managers/practitioners/hazardous-response-capabilities/radiological
+  sources:
+  - fema-rep
+  related:
+  - guidance:emergency-drills-exercises
+  - guidance:emergency-planning-zones
+  - guidance:public-alerting-communication
+  - incident:three-mile-island-1979
+  - sector:emergency-services
+  last_verified: '2026-12-20'
+- slug: phmsa
+  name: Pipeline and Hazardous Materials Safety Administration (PHMSA)
+  category: Government
+  summary: Agency of the U.S. Department of Transportation that regulates the safe transport of hazardous materials, including radioactive material (hazard Class 7).
+  website: https://www.phmsa.dot.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Issues the Hazardous Materials Regulations that govern packaging, labeling, documentation and carrier requirements for radioactive shipments, coordinating with the NRC.
+    activities:
+    - Hazardous materials transportation rulemaking
+    - Harmonization with international transport standards
+    - Hazmat training and enforcement
+  sources:
+  - nrc-materials
+  - nuclear-org-official-websites
+  related:
+  - regulation:dot-hmr-radioactive
+  - regulation:10-cfr-71
+  - fuelcycle:transport
+  - sector:transportation-systems
+  last_verified: '2026-12-20'
+- slug: fda
+  name: U.S. Food and Drug Administration (FDA)
+  category: Government
+  summary: Federal agency that approves radiopharmaceutical drugs and regulates radiation-emitting medical and electronic products.
+  website: https://www.fda.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Reviews and approves diagnostic and therapeutic radiopharmaceuticals, oversees mammography facility quality standards and regulates medical imaging and radiation therapy devices.
+    activities:
+    - Approval of radiopharmaceutical drugs
+    - Regulation of radiation-emitting products and medical devices
+    - Mammography quality standards oversight
+    educational_resources:
+    - https://www.fda.gov/radiation-emitting-products
+  sources:
+  - fda-radiation
+  related:
+  - segment:nuclear-medicine
+  - application:radioligand-therapy
+  - technology:medical-imaging-systems
+  - sector:healthcare-and-public-health
+  last_verified: '2026-12-20'
+- slug: nist
+  name: National Institute of Standards and Technology (NIST)
+  category: Government
+  summary: Federal measurement science and standards agency within the Department of Commerce, responsible for the Cybersecurity Framework and for national radioactivity and radiation dose measurement standards.
+  website: https://www.nist.gov
+  hq_country: United States
+  org_type: Federal agency
+  parent: null
+  details:
+    role_in_sector: Provides cybersecurity frameworks and operational technology security guidance used across the sector, and maintains measurement standards that underpin accurate radiation measurements
+      in medicine and industry.
+    activities:
+    - Cybersecurity Framework and operational technology security guidance
+    - Radioactivity and dosimetry measurement standards
+    - Neutron research facility operation
+    research_areas:
+    - Radiation physics
+    - Cybersecurity
+    - Neutron science
+    educational_resources:
+    - https://www.nist.gov/cyberframework
+    - https://csrc.nist.gov/pubs/sp/800/82/r3/final
+  sources:
+  - nist-csf-2
+  - nist-sp-800-82r3
+  related:
+  - regulation:nist-csf-2
+  - regulation:nist-sp-800-82r3
+  - guidance:dosimetry
+  - application:neutron-scattering
+  last_verified: '2026-12-20'
+- slug: nwtrb
+  name: U.S. Nuclear Waste Technical Review Board (NWTRB)
+  category: Government
+  summary: Independent federal agency created by the 1987 amendments to the Nuclear Waste Policy Act to review the technical and scientific validity of DOE activities on managing and disposing of spent
+    fuel and high-level waste.
+  website: https://www.nwtrb.gov
+  hq_country: United States
+  org_type: Independent federal agency
+  parent: null
+  details:
+    role_in_sector: Provides independent technical evaluation to Congress and the Secretary of Energy on DOE's waste management and disposal programs.
+    activities:
+    - Technical reviews and reports to Congress
+    - Public meetings on waste management topics
+    research_areas:
+    - Spent fuel storage and transport
+    - Geologic disposal science
+    educational_resources:
+    - https://www.nwtrb.gov/
+  sources:
+  - nwtrb
+  related:
+  - regulation:nwpa
+  - waste:spent-nuclear-fuel
+  - guidance:deep-geologic-repository-concept
+  - org:doe
+  last_verified: '2026-12-20'
+- slug: organization-of-agreement-states
+  name: Organization of Agreement States (OAS)
+  category: Government
+  summary: Association of the radiation control programs of states that have signed agreements with the NRC to regulate certain radioactive materials within their borders.
+  website: https://www.agreementstates.org
+  hq_country: United States
+  org_type: Association of state regulatory programs
+  parent: null
+  details:
+    role_in_sector: Represents Agreement State regulators, who license and inspect most U.S. users of radioactive materials, and works with the NRC on national materials program policy.
+    activities:
+    - Coordination among Agreement State programs
+    - Participation in NRC rulemaking and guidance development
+    - Training and information sharing for state regulators
+    educational_resources:
+    - https://www.nrc.gov/about-nrc/state-tribal/agreement-states.html
+  sources:
+  - nuclear-org-official-websites
+  - nrc-materials
+  related:
+  - org:nrc
+  - regulation:atomic-energy-act
+  - regulation:10-cfr-37
+  - org:crcpd
+  last_verified: '2026-12-20'
+- slug: crcpd
+  name: Conference of Radiation Control Program Directors (CRCPD)
+  category: Government
+  summary: Nonprofit organization of state and local radiation control professionals that develops suggested state regulations and supports coordination on radiation protection.
+  website: https://www.crcpd.org
+  hq_country: United States
+  org_type: Association of state radiation programs
+  parent: null
+  details:
+    role_in_sector: Supports state programs that regulate radiation sources, including x-ray equipment and naturally occurring radioactive material, and coordinates on emergency response and source recovery.
+    activities:
+    - Suggested State Regulations for Control of Radiation
+    - Training and conferences for radiation regulators
+    - Coordination on radiological emergency response
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - org:organization-of-agreement-states
+  - waste:norm-tenorm
+  - guidance:radiological-emergency-roles
+  last_verified: '2026-12-20'
+- slug: idaho-national-laboratory
+  name: Idaho National Laboratory (INL)
+  category: National laboratories
+  summary: DOE's lead national laboratory for nuclear energy research, development and demonstration, with test reactors and facilities for fuels, materials and advanced reactor testing.
+  website: https://inl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: doe-ne
+  details:
+    role_in_sector: Hosts major nuclear test infrastructure and programs that support advanced reactor developers, fuel qualification and critical infrastructure security research.
+    activities:
+    - Nuclear fuels and materials testing
+    - Advanced reactor demonstration support
+    - Industrial control system cybersecurity research and training
+    - National Reactor Innovation Center activities
+    research_areas:
+    - Advanced reactors
+    - Fuel and materials irradiation
+    - Control system security
+    - Integrated energy systems
+    safety_commitments: Operates under DOE nuclear safety requirements and publishes research openly where appropriate.
+    educational_resources:
+    - https://inl.gov
+  sources:
+  - doe-ne
+  - nuclear-org-official-websites
+  related:
+  - application:materials-irradiation-testing
+  - segment:advanced-reactors
+  - facility:national-laboratory
+  - incident:sl-1-1961
+  last_verified: '2026-12-20'
+- slug: oak-ridge-national-laboratory
+  name: Oak Ridge National Laboratory (ORNL)
+  category: National laboratories
+  summary: DOE multiprogram science laboratory with major neutron science facilities, a high flux research reactor and isotope production capabilities.
+  website: https://www.ornl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: doe
+  details:
+    role_in_sector: Produces radioisotopes for medicine, industry and research, operates neutron sources for materials science and conducts nuclear energy and fuel research.
+    activities:
+    - Isotope production
+    - Neutron scattering user facilities
+    - Nuclear fuel and materials research
+    - High-performance computing
+    research_areas:
+    - Neutron science
+    - Isotopes
+    - Nuclear materials
+    - Advanced manufacturing
+    educational_resources:
+    - https://www.ornl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - application:isotope-production
+  - application:neutron-scattering
+  - isotope:cf-252
+  - facility:isotope-production-facility
+  last_verified: '2026-12-20'
+- slug: argonne-national-laboratory
+  name: Argonne National Laboratory
+  category: National laboratories
+  summary: DOE multiprogram laboratory with a long history in reactor development, conducting research on advanced reactors, fuel recycling, materials and supercomputing.
+  website: https://www.anl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: doe
+  details:
+    role_in_sector: Contributes reactor physics and safety analysis, fuel cycle research, medical isotope production technology and support for converting research reactors to low-enriched uranium.
+    activities:
+    - Reactor physics and safety analysis tools
+    - Fuel cycle and recycling research
+    - Molybdenum-99 production technology support
+    - Synchrotron and computing user facilities
+    research_areas:
+    - Advanced reactors
+    - Fuel cycle
+    - Materials science
+    educational_resources:
+    - https://www.anl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - reactor:sfr
+  - fuelcycle:reprocessing
+  - isotope:mo-99
+  - facility:national-laboratory
+  last_verified: '2026-12-20'
+- slug: pacific-northwest-national-laboratory
+  name: Pacific Northwest National Laboratory (PNNL)
+  category: National laboratories
+  summary: DOE multiprogram laboratory working on energy, environmental science and national security, including nuclear materials, waste processing and nonproliferation.
+  website: https://www.pnnl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: doe
+  details:
+    role_in_sector: Supports radioactive waste treatment research, nuclear security and safeguards technology, and grid and cybersecurity research.
+    activities:
+    - Waste treatment and environmental remediation research
+    - Radiation detection and nonproliferation
+    - Grid and control system cybersecurity research
+    research_areas:
+    - Waste forms
+    - Radiochemistry
+    - Cybersecurity for energy systems
+    educational_resources:
+    - https://www.pnnl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - waste:high-level-waste
+  - guidance:groundwater-protection
+  - control:anomaly-detection
+  - facility:national-laboratory
+  last_verified: '2026-12-20'
+- slug: sandia-national-laboratories
+  name: Sandia National Laboratories
+  category: National laboratories
+  summary: NNSA national security laboratory that also conducts research on reactor safety, physical protection, cybersecurity and radioactive materials transport and disposal.
+  website: https://www.sandia.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: nnsa
+  details:
+    role_in_sector: Contributes severe accident and probabilistic risk analysis, transport package testing, repository science and security system engineering research.
+    activities:
+    - Severe accident and risk analysis
+    - Physical security systems research and training
+    - Transportation package testing
+    - Geologic disposal research
+    research_areas:
+    - Reactor safety
+    - Physical protection
+    - Cybersecurity
+    - Disposal science
+    educational_resources:
+    - https://www.sandia.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - safety:probabilistic-risk-assessment
+  - safety:severe-accident-management
+  - guidance:deter-detect-delay-respond
+  - facility:geologic-repository
+  last_verified: '2026-12-20'
+- slug: los-alamos-national-laboratory
+  name: Los Alamos National Laboratory (LANL)
+  category: National laboratories
+  summary: NNSA national security laboratory with broad nuclear science programs, including isotope production for medicine and research and plutonium-238 work for space power.
+  website: https://www.lanl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: nnsa
+  details:
+    role_in_sector: Contributes nuclear data, radiochemistry, isotope production and transuranic waste management within the DOE complex.
+    activities:
+    - Medical and research isotope production
+    - Nuclear data and criticality safety research
+    - Radioisotope power support
+    - Transuranic waste management
+    research_areas:
+    - Nuclear physics
+    - Radiochemistry
+    - Materials science
+    educational_resources:
+    - https://www.lanl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - isotope:ac-225
+  - isotope:pu-238
+  - safety:criticality-safety
+  - incident:wipp-2014
+  last_verified: '2026-12-20'
+- slug: lawrence-livermore-national-laboratory
+  name: Lawrence Livermore National Laboratory (LLNL)
+  category: National laboratories
+  summary: NNSA national security laboratory conducting research on nuclear science, fusion energy, atmospheric release modelling and nonproliferation.
+  website: https://www.llnl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: nnsa
+  details:
+    role_in_sector: Hosts the National Atmospheric Release Advisory Center, which models the spread of hazardous releases for emergency response, and leads inertial fusion research.
+    activities:
+    - Atmospheric release modelling for emergencies
+    - Inertial confinement fusion research
+    - Nuclear forensics and nonproliferation
+    research_areas:
+    - Fusion
+    - Radiation detection
+    - High-performance computing
+    educational_resources:
+    - https://www.llnl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-osti
+  related:
+  - reactor:fusion-concepts
+  - technology:fusion-energy-tech
+  - guidance:protective-actions
+  last_verified: '2026-12-20'
+- slug: savannah-river-national-laboratory
+  name: Savannah River National Laboratory (SRNL)
+  category: National laboratories
+  summary: DOE Office of Environmental Management national laboratory that applies science to environmental cleanup, nuclear materials management and national security.
+  website: https://www.srnl.gov
+  hq_country: United States
+  org_type: National laboratory
+  parent: doe-em
+  details:
+    role_in_sector: Develops technologies for waste processing, vitrification and nuclear materials stabilization used in DOE cleanup.
+    activities:
+    - Waste processing and vitrification research
+    - Nuclear materials management
+    - Tritium and hydrogen technology
+    research_areas:
+    - Environmental remediation
+    - Waste forms
+    - Hydrogen isotopes
+    educational_resources:
+    - https://www.srnl.gov
+  sources:
+  - nuclear-org-official-websites
+  - doe-em
+  related:
+  - waste:high-level-waste
+  - isotope:h-3
+  - org:doe-em
+  last_verified: '2026-12-20'
+- slug: iaea
+  name: International Atomic Energy Agency (IAEA)
+  category: International organizations
+  summary: Intergovernmental organization founded in 1957 that promotes peaceful uses of nuclear technology, develops safety standards and nuclear security guidance, and verifies non-diversion of nuclear
+    material through safeguards.
+  website: https://www.iaea.org
+  hq_country: Austria
+  org_type: International organization
+  parent: null
+  details:
+    role_in_sector: Sets international reference standards for nuclear and radiation safety, publishes nuclear security guidance, runs peer review missions and maintains the INES scale and PRIS reactor
+      database.
+    activities:
+    - Safety standards and Nuclear Security Series publications
+    - Safeguards verification
+    - Peer review and advisory missions
+    - Technical cooperation in nuclear medicine, agriculture and energy
+    - Depositary for nuclear safety and security conventions
+    research_areas:
+    - Nuclear data
+    - Human health applications
+    - Radioactive waste management
+    safety_commitments: Establishes non-binding safety standards and security guidance that many states adopt into national law.
+    educational_resources:
+    - https://www.iaea.org/resources/safety-standards
+    - https://www.iaea.org/resources/nuclear-security-series
+    - https://pris.iaea.org/PRIS/home.aspx
+  sources:
+  - iaea
+  - iaea-safety-standards
+  - iaea-pris
+  related:
+  - regulation:iaea-sf-1
+  - regulation:iaea-gsr-part-3
+  - regulation:iaea-nss-17-t
+  - regulation:convention-nuclear-safety
+  - regulation:joint-convention
+  last_verified: '2026-12-20'
+- slug: oecd-nea
+  name: OECD Nuclear Energy Agency (NEA)
+  category: International organizations
+  summary: Intergovernmental agency within the OECD that helps member countries maintain and develop the scientific, technological and legal bases for safe, environmentally sound and economical use of nuclear
+    energy.
+  website: https://www.oecd-nea.org
+  hq_country: France
+  org_type: International organization
+  parent: null
+  details:
+    role_in_sector: Provides international analysis on nuclear safety, regulation, waste management, economics and medical isotope supply, and hosts joint research projects and a nuclear data bank.
+    activities:
+    - Joint safety research projects
+    - Studies on nuclear economics and policy
+    - Monitoring of medical isotope supply security
+    - Nuclear data services
+    research_areas:
+    - Nuclear safety
+    - Radioactive waste management
+    - Nuclear law
+    educational_resources:
+    - https://www.oecd-nea.org/
+  sources:
+  - oecd-nea
+  related:
+  - incident:mo-99-shortage-2009
+  - guidance:isotope-supply-resilience
+  - guidance:international-repository-programs
+  - org:iaea
+  last_verified: '2026-12-20'
+- slug: wano
+  name: World Association of Nuclear Operators (WANO)
+  category: International organizations
+  summary: Not-for-profit association of commercial nuclear power plant operators founded in 1989 after the Chornobyl accident to maximise safety and reliability through peer review and sharing of operating
+    experience.
+  website: https://www.wano.info
+  hq_country: United Kingdom
+  org_type: International organization
+  parent: null
+  details:
+    role_in_sector: Connects nuclear operators worldwide through peer reviews, operating experience exchange and technical support.
+    activities:
+    - Peer reviews of member plants
+    - Operating experience programme
+    - Technical support and exchange
+    - Performance indicators
+    safety_commitments: Members commit to sharing operating experience and participating in peer reviews.
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - incident:chernobyl-1986
+  - safety:operating-experience
+  - org:inpo
+  - safety:safety-culture
+  last_verified: '2026-12-20'
+- slug: world-nuclear-association
+  name: World Nuclear Association
+  category: International organizations
+  summary: International industry organization representing companies across the nuclear fuel cycle and publishing a widely used public information library on nuclear energy.
+  website: https://world-nuclear.org
+  hq_country: United Kingdom
+  org_type: Industry association
+  parent: null
+  details:
+    role_in_sector: Represents the global nuclear industry and publishes reference information on reactors, fuel supply and national nuclear programs.
+    activities:
+    - Public information library
+    - Fuel market reports
+    - Industry working groups on harmonization and supply chain
+    educational_resources:
+    - https://world-nuclear.org/
+  sources:
+  - world-nuclear-association
+  related:
+  - segment:civilian-nuclear-power
+  - segment:fuel-cycle-industry
+  - guidance:fuel-supply-security
+  last_verified: '2026-12-20'
+- slug: wins
+  name: World Institute for Nuclear Security (WINS)
+  category: International organizations
+  summary: Non-governmental organization that provides professional development, best practice guidance and certification for people responsible for nuclear and radioactive material security.
+  website: https://www.wins.org
+  hq_country: Austria
+  org_type: International organization
+  parent: null
+  details:
+    role_in_sector: Promotes security culture and professional competence among security managers, operators and regulators.
+    activities:
+    - Best practice guides on nuclear and radiological security
+    - Professional certification programmes
+    - Workshops on security culture and insider threat
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - guidance:security-culture
+  - guidance:insider-threat-mitigation
+  - guidance:radioactive-source-security
+  - regulation:iaea-nss-13
+  last_verified: '2026-12-20'
+- slug: inpo
+  name: Institute of Nuclear Power Operations (INPO)
+  category: Industry and professional bodies
+  summary: Nonprofit organization established by the U.S. nuclear industry in 1979, after Three Mile Island, to promote the highest levels of safety and reliability in commercial nuclear plant operation.
+  website: https://www.inpo.info
+  hq_country: United States
+  org_type: Industry organization
+  parent: null
+  details:
+    role_in_sector: Conducts plant evaluations, accredits training programs, analyses operating experience and supports operators in improving performance.
+    activities:
+    - Plant evaluations and assistance
+    - Training accreditation through the National Academy for Nuclear Training
+    - Operating experience analysis
+    safety_commitments: Its members commit to excellence in operations and to sharing operating experience; evaluation results are generally confidential.
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - incident:three-mile-island-1979
+  - safety:operating-experience
+  - safety:human-performance
+  - org:wano
+  last_verified: '2026-12-20'
+- slug: nei
+  name: Nuclear Energy Institute (NEI)
+  category: Industry and professional bodies
+  summary: Policy organization of the U.S. nuclear technologies industry, representing utilities, suppliers, vendors and others on policy and regulatory issues.
+  website: https://www.nei.org
+  hq_country: United States
+  org_type: Industry association
+  parent: null
+  details:
+    role_in_sector: Develops industry positions and guidance documents, including the NEI 08-09 cyber security plan template, and engages with the NRC and Congress.
+    activities:
+    - Industry guidance documents for regulatory implementation
+    - Policy and regulatory engagement
+    - Public information
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - regulation:nei-08-09
+  - regulation:10-cfr-73-54
+  - org:nrc
+  - segment:civilian-nuclear-power
+  last_verified: '2026-12-20'
+- slug: epri
+  name: Electric Power Research Institute (EPRI)
+  category: Industry and professional bodies
+  summary: Independent nonprofit energy research institute, founded in 1972, whose nuclear program conducts collaborative research on plant safety, reliability, materials, fuels and digital systems.
+  website: https://www.epri.com
+  hq_country: United States
+  org_type: Research institute
+  parent: null
+  details:
+    role_in_sector: Produces technical guidance used by plant operators on materials degradation, equipment reliability, radiation safety, digital instrumentation and cybersecurity.
+    activities:
+    - Collaborative nuclear research programs
+    - Materials degradation and aging management guidance
+    - Digital instrumentation and control and cybersecurity research
+    - Advanced reactor technical support
+    research_areas:
+    - Aging management
+    - Fuel reliability
+    - Digital systems
+    - Advanced reactors
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - safety:aging-management
+  - technology:digital-instrumentation-control
+  - guidance:long-term-operation
+  - category:research-national-labs
+  last_verified: '2026-12-20'
+- slug: ans
+  name: American Nuclear Society (ANS)
+  category: Industry and professional bodies
+  summary: Not-for-profit professional society of scientists, engineers and educators that promotes nuclear science and technology and develops consensus standards for the nuclear industry.
+  website: https://www.ans.org
+  hq_country: United States
+  org_type: Professional society
+  parent: null
+  details:
+    role_in_sector: Publishes technical journals and develops American National Standards on topics including reactor design, criticality safety and risk assessment.
+    activities:
+    - Consensus standards development
+    - Technical meetings and journals
+    - Education and outreach materials for teachers and students
+    research_areas:
+    - Nuclear engineering
+    - Criticality safety
+    - Fusion
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - safety:criticality-safety
+  - safety:probabilistic-risk-assessment
+  - guidance:workforce-pipeline
+  - category:education-workforce
+  last_verified: '2026-12-20'
+- slug: snmmi
+  name: Society of Nuclear Medicine and Molecular Imaging (SNMMI)
+  category: Industry and professional bodies
+  summary: Scientific and medical society for nuclear medicine and molecular imaging professionals, promoting research, education and best practice.
+  website: https://snmmi.org
+  hq_country: United States
+  org_type: Professional society
+  parent: null
+  details:
+    role_in_sector: Publishes clinical guidelines and procedure standards, supports technologist and physician education and advocates for reliable isotope supply.
+    activities:
+    - Clinical practice guidelines
+    - Professional education and journals
+    - Patient information on nuclear medicine procedures
+    research_areas:
+    - Molecular imaging
+    - Radiopharmaceutical therapy
+    educational_resources:
+    - https://snmmi.org/
+  sources:
+  - snmmi
+  related:
+  - segment:nuclear-medicine
+  - application:pet-imaging
+  - application:radioligand-therapy
+  - isotope:tc-99m
+  last_verified: '2026-12-20'
+- slug: aapm
+  name: American Association of Physicists in Medicine (AAPM)
+  category: Industry and professional bodies
+  summary: Professional society of medical physicists who ensure the safe and effective use of radiation in diagnosis and therapy.
+  website: https://www.aapm.org
+  hq_country: United States
+  org_type: Professional society
+  parent: null
+  details:
+    role_in_sector: Publishes task group reports and practice guidelines on radiation therapy quality assurance, imaging dose and radiation safety.
+    activities:
+    - Task group reports and practice guidelines
+    - Education and professional development
+    research_areas:
+    - Radiation therapy physics
+    - Imaging physics
+    - Dosimetry
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - application:teletherapy
+  - application:brachytherapy
+  - guidance:dosimetry
+  - technology:linear-accelerators
+  last_verified: '2026-12-20'
+- slug: astro
+  name: American Society for Radiation Oncology (ASTRO)
+  category: Industry and professional bodies
+  summary: Professional society for radiation oncology professionals, focused on improving patient care through education, clinical practice guidelines and research.
+  website: https://www.astro.org
+  hq_country: United States
+  org_type: Professional society
+  parent: null
+  details:
+    role_in_sector: Develops clinical guidelines and safety initiatives for radiation therapy.
+    activities:
+    - Clinical practice guidelines
+    - Radiation therapy safety initiatives
+    - Education and meetings
+    research_areas:
+    - Radiation oncology
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - application:teletherapy
+  - facility:radiation-therapy-center
+  - guidance:medical-exposure-justification
+  last_verified: '2026-12-20'
+- slug: asme
+  name: ASME (American Society of Mechanical Engineers)
+  category: Industry and professional bodies
+  summary: Professional engineering society and standards developer whose Boiler and Pressure Vessel Code and nuclear quality assurance standard are used throughout the nuclear industry.
+  website: https://www.asme.org
+  hq_country: United States
+  org_type: Standards body
+  parent: null
+  details:
+    role_in_sector: Develops codes for design, construction and inspection of nuclear components and the NQA-1 quality assurance standard; the NRC incorporates editions by reference.
+    activities:
+    - Boiler and Pressure Vessel Code nuclear sections
+    - Quality assurance standard NQA-1
+    - Code cases and conformity assessment
+  sources:
+  - nuclear-org-official-websites
+  - federal-register
+  related:
+  - regulation:10-cfr-50
+  - guidance:supply-chain-quality
+  - material:reactor-grade-steels
+  last_verified: '2026-12-20'
+- slug: ieee
+  name: IEEE
+  category: Industry and professional bodies
+  summary: Professional association and standards developer whose nuclear power engineering standards cover safety systems, electrical equipment and digital instrumentation and control.
+  website: https://www.ieee.org
+  hq_country: United States
+  org_type: Standards body
+  parent: null
+  details:
+    role_in_sector: Develops standards on criteria for safety systems, qualification of electrical equipment and use of digital computers in safety systems, several of which the NRC endorses.
+    activities:
+    - Nuclear power engineering standards
+    - Technical conferences and publications
+    research_areas:
+    - Digital instrumentation and control
+    - Equipment qualification
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - technology:digital-instrumentation-control
+  - technology:reactor-protection-system
+  - safety:redundancy-diversity-independence
+  last_verified: '2026-12-20'
+- slug: iec
+  name: International Electrotechnical Commission (IEC)
+  category: Industry and professional bodies
+  summary: International standards organization for electrical, electronic and related technologies. Its Technical Committee 45 develops standards for nuclear instrumentation.
+  website: https://www.iec.ch
+  hq_country: Switzerland
+  org_type: Standards body
+  parent: null
+  details:
+    role_in_sector: Publishes international standards for nuclear power plant instrumentation, control and electrical systems, including IEC 62645 on cybersecurity, and co-publishes the 62443 series.
+    activities:
+    - Nuclear instrumentation and control standards
+    - Industrial automation security standards
+    - Conformity assessment systems
+  sources:
+  - iec-62645-2019
+  - nuclear-org-official-websites
+  related:
+  - regulation:iec-62645
+  - regulation:isa-iec-62443
+  - technology:digital-instrumentation-control
+  last_verified: '2026-12-20'
+- slug: isa
+  name: International Society of Automation (ISA)
+  category: Industry and professional bodies
+  summary: Nonprofit professional association that develops automation standards, including the ISA/IEC 62443 series for industrial automation and control system security.
+  website: https://www.isa.org
+  hq_country: United States
+  org_type: Standards body
+  parent: null
+  details:
+    role_in_sector: Develops and maintains industrial cybersecurity standards and training used for operational technology across sectors, including non-safety nuclear plant systems.
+    activities:
+    - Industrial automation standards
+    - Cybersecurity training and certification
+    - Technical publications
+    educational_resources:
+    - https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards
+  sources:
+  - isa-62443
+  related:
+  - regulation:isa-iec-62443
+  - control:network-segmentation
+  - control:secure-development-lifecycle
+  last_verified: '2026-12-20'
+- slug: constellation-energy
+  name: Constellation Energy
+  category: Companies
+  summary: Publicly traded U.S. energy company, separated from Exelon in 2022, that is one of the largest operators of nuclear power plants in the United States.
+  website: https://www.constellationenergy.com
+  hq_country: United States
+  org_type: Utility (investor-owned generator)
+  parent: null
+  details:
+    role_in_sector: Owns and operates a large fleet of nuclear generating units and sells electricity and energy services to commercial and residential customers.
+    activities:
+    - Nuclear power plant operation
+    - Electricity and energy services supply
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - regulation:ira-45u
+  - REGULATED_BY regulation:10-cfr-50
+  last_verified: '2026-12-20'
+- slug: duke-energy
+  name: Duke Energy
+  category: Companies
+  summary: Investor-owned U.S. electric and gas utility holding company whose generation portfolio includes nuclear power plants.
+  website: https://www.duke-energy.com
+  hq_country: United States
+  org_type: Utility (investor-owned)
+  parent: null
+  details:
+    role_in_sector: Operates nuclear generating units as part of a regulated utility serving customers in several southeastern and midwestern states.
+    activities:
+    - Regulated electricity generation, transmission and distribution
+    - Nuclear plant operation
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - REGULATED_BY regulation:10-cfr-50
+  last_verified: '2026-12-20'
+- slug: southern-company
+  name: Southern Company
+  category: Companies
+  summary: Investor-owned U.S. energy holding company whose subsidiaries include electric utilities and a nuclear operating company.
+  website: https://www.southerncompany.com
+  hq_country: United States
+  org_type: Utility (investor-owned)
+  parent: null
+  details:
+    role_in_sector: Its nuclear operating subsidiary operates nuclear units for the company's utilities and partners.
+    activities:
+    - Regulated electric and gas utility operations
+    - Nuclear plant operation through a subsidiary
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - incident:hatch-2008-update
+  - REGULATED_BY regulation:10-cfr-52
+  last_verified: '2026-12-20'
+- slug: tva
+  name: Tennessee Valley Authority (TVA)
+  category: Companies
+  summary: Federally owned corporation created in 1933 that provides electricity to local power companies and large customers in the Tennessee Valley region and operates nuclear, hydro, fossil and renewable
+    generation.
+  website: https://www.tva.com
+  hq_country: United States
+  org_type: Federal corporation
+  parent: null
+  details:
+    role_in_sector: Operates nuclear power plants as a federal utility and has explored small modular reactor deployment.
+    activities:
+    - Electricity generation and transmission
+    - Nuclear plant operation
+    - River management and economic development
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - incident:browns-ferry-fire-1975
+  - incident:browns-ferry-2006-network
+  - reactor:light-water-smr
+  last_verified: '2026-12-20'
+- slug: dominion-energy
+  name: Dominion Energy
+  category: Companies
+  summary: Investor-owned U.S. energy company providing electricity and natural gas, with nuclear plants in its generation portfolio.
+  website: https://www.dominionenergy.com
+  hq_country: United States
+  org_type: Utility (investor-owned)
+  parent: null
+  details:
+    role_in_sector: Operates nuclear generating units as part of its regulated utility business.
+    activities:
+    - Regulated electric and gas utility operations
+    - Nuclear plant operation
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - guidance:long-term-operation
+  last_verified: '2026-12-20'
+- slug: nextera-energy
+  name: NextEra Energy
+  category: Companies
+  summary: Investor-owned U.S. energy company that includes a large regulated Florida utility and a competitive generation business with nuclear and renewable assets.
+  website: https://www.nexteraenergy.com
+  hq_country: United States
+  org_type: Utility (investor-owned)
+  parent: null
+  details:
+    role_in_sector: Operates nuclear generating units alongside wind, solar and storage assets.
+    activities:
+    - Regulated utility operations
+    - Competitive generation including nuclear and renewables
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - guidance:long-term-operation
+  last_verified: '2026-12-20'
+- slug: vistra
+  name: Vistra
+  category: Companies
+  summary: Publicly traded U.S. integrated retail electricity and power generation company with nuclear, natural gas, coal, solar and battery storage generation.
+  website: https://www.vistracorp.com
+  hq_country: United States
+  org_type: Utility (investor-owned generator)
+  parent: null
+  details:
+    role_in_sector: Owns and operates nuclear generating units as part of a competitive generation portfolio.
+    activities:
+    - Competitive power generation
+    - Retail electricity supply
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - regulation:ira-45u
+  last_verified: '2026-12-20'
+- slug: entergy
+  name: Entergy
+  category: Companies
+  summary: Investor-owned U.S. utility holding company serving customers in the Gulf South, with nuclear plants in its regulated generation portfolio.
+  website: https://www.entergy.com
+  hq_country: United States
+  org_type: Utility (investor-owned)
+  parent: null
+  details:
+    role_in_sector: Operates nuclear generating units for its regulated utilities.
+    activities:
+    - Regulated electricity generation and distribution
+    - Nuclear plant operation
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - segment:civilian-nuclear-power
+  - category:power-generation-utilities
+  - guidance:climate-adaptation
+  last_verified: '2026-12-20'
+- slug: westinghouse
+  name: Westinghouse Electric Company
+  category: Companies
+  summary: Nuclear technology company that designs pressurised water reactors, including the AP1000, and supplies fuel, services and instrumentation and control systems; owned since 2023 by Brookfield and
+    Cameco.
+  website: https://www.westinghousenuclear.com
+  hq_country: United States
+  org_type: Reactor vendor
+  parent: null
+  details:
+    role_in_sector: Supplies reactor designs, nuclear fuel, plant services and digital instrumentation and control to operators worldwide.
+    activities:
+    - Pressurised water reactor design
+    - Nuclear fuel fabrication
+    - Plant services and outage support
+    - Instrumentation and control systems
+    - Small and microreactor development
+    research_areas:
+    - Advanced fuel
+    - Small modular reactors
+    - Microreactors
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - reactor:pwr
+  - reactor:microreactor
+  - fuelcycle:fuel-fabrication
+  - category:reactor-component-manufacturing
+  - org:cameco
+  last_verified: '2026-12-20'
+- slug: ge-vernova
+  name: GE Vernova
+  category: Companies
+  summary: Energy equipment company spun off from General Electric in 2024 whose nuclear business, in alliance with Hitachi, designs boiling water reactors including the BWRX-300 small modular reactor.
+  website: https://www.gevernova.com
+  hq_country: United States
+  org_type: Reactor vendor
+  parent: null
+  details:
+    role_in_sector: Supplies boiling water reactor technology, fuel and services, as well as turbines and grid equipment.
+    activities:
+    - Boiling water reactor design
+    - Small modular reactor development
+    - Nuclear fuel and services
+    - Power generation and grid equipment
+    research_areas:
+    - Small modular reactors
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - reactor:bwr
+  - reactor:light-water-smr
+  - category:reactor-component-manufacturing
+  - technology:grid-interface-systems
+  last_verified: '2026-12-20'
+- slug: framatome
+  name: Framatome
+  category: Companies
+  summary: French nuclear engineering company, majority-owned by EDF, that designs and supplies nuclear steam supply systems, fuel, components and instrumentation and control.
+  website: https://www.framatome.com
+  hq_country: France
+  org_type: Reactor vendor
+  parent: null
+  details:
+    role_in_sector: Supplies fuel, major components, digital control systems and services to reactor operators internationally, including in the United States.
+    activities:
+    - Nuclear fuel design and fabrication
+    - Reactor component manufacturing
+    - Instrumentation and control systems
+    - Plant services
+    - Medical isotope initiatives
+    research_areas:
+    - Accident-tolerant fuel
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:fuel-fabrication
+  - technology:accident-tolerant-fuel
+  - material:zirconium-alloys
+  - reactor:pwr
+  last_verified: '2026-12-20'
+- slug: bwxt
+  name: BWX Technologies (BWXT)
+  category: Companies
+  summary: U.S. company that manufactures naval nuclear reactor components and fuel and provides nuclear components, fuel, services and medical isotopes for commercial and government customers.
+  website: https://www.bwxt.com
+  hq_country: United States
+  org_type: Nuclear component and fuel manufacturer
+  parent: null
+  details:
+    role_in_sector: Supplies nuclear components and fuel, operates government nuclear facilities under contract and produces medical radioisotopes.
+    activities:
+    - Naval nuclear propulsion components and fuel
+    - Commercial nuclear components and services
+    - TRISO fuel and advanced reactor development
+    - Medical radioisotope production
+    research_areas:
+    - Advanced fuels
+    - Microreactors
+    - Medical isotopes
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - material:triso-fuel
+  - reactor:microreactor
+  - application:isotope-production
+  - category:reactor-component-manufacturing
+  last_verified: '2026-12-20'
+- slug: centrus-energy
+  name: Centrus Energy
+  category: Companies
+  summary: U.S. supplier of nuclear fuel and enrichment services, formerly the United States Enrichment Corporation, that has demonstrated production of high-assay low-enriched uranium under DOE contract.
+  website: https://www.centrusenergy.com
+  hq_country: United States
+  org_type: Fuel cycle company
+  parent: null
+  details:
+    role_in_sector: Supplies low-enriched uranium to utilities and develops domestic centrifuge enrichment capacity, including for high-assay low-enriched uranium.
+    activities:
+    - Enriched uranium supply
+    - Centrifuge enrichment technology
+    - Engineering and manufacturing services
+    research_areas:
+    - Enrichment technology
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:enrichment
+  - material:haleu
+  - regulation:russian-uranium-import-ban
+  - category:conversion-enrichment
+  last_verified: '2026-12-20'
+- slug: cameco
+  name: Cameco
+  category: Companies
+  summary: Canadian company that is one of the world's largest uranium producers and also provides conversion and fuel manufacturing services; co-owner of Westinghouse.
+  website: https://www.cameco.com
+  hq_country: Canada
+  org_type: Fuel cycle company
+  parent: null
+  details:
+    role_in_sector: Supplies uranium concentrate, conversion services and fuel to utilities.
+    activities:
+    - Uranium mining and milling
+    - Uranium refining and conversion
+    - Fuel manufacturing
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:mining-and-milling
+  - fuelcycle:conversion
+  - material:uranium-ore-concentrate
+  - org:westinghouse
+  last_verified: '2026-12-20'
+- slug: urenco
+  name: Urenco
+  category: Companies
+  summary: International uranium enrichment company, owned by the UK and Dutch governments and German utilities, that operates centrifuge enrichment plants in Europe and the United States.
+  website: https://www.urenco.com
+  hq_country: United Kingdom
+  org_type: Fuel cycle company
+  parent: null
+  details:
+    role_in_sector: Supplies enrichment services to utilities and produces enriched stable isotopes for medical and industrial uses.
+    activities:
+    - Uranium enrichment services
+    - Stable isotope production
+    - Advanced fuel supply development
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:enrichment
+  - material:enriched-stable-isotopes
+  - material:low-enriched-uranium
+  - category:conversion-enrichment
+  last_verified: '2026-12-20'
+- slug: orano
+  name: Orano
+  category: Companies
+  summary: French nuclear fuel cycle company active in uranium mining, conversion, enrichment, used fuel recycling, decommissioning and transport packaging.
+  website: https://www.orano.group
+  hq_country: France
+  org_type: Fuel cycle company
+  parent: null
+  details:
+    role_in_sector: Supplies fuel cycle services across front end and back end, including recycling of used fuel and packaging for radioactive materials transport.
+    activities:
+    - Uranium mining
+    - Conversion and enrichment
+    - Used fuel recycling
+    - Transport and storage packaging
+    - Decommissioning services
+    - Medical isotope development
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:reprocessing
+  - fuelcycle:transport
+  - guidance:reprocessing-policy
+  - category:conversion-enrichment
+  last_verified: '2026-12-20'
+- slug: holtec
+  name: Holtec International
+  category: Companies
+  summary: U.S. company supplying spent fuel storage and transport systems and decommissioning services, and developing a small modular reactor.
+  website: https://www.holtec.com
+  hq_country: United States
+  org_type: Nuclear equipment and decommissioning company
+  parent: null
+  details:
+    role_in_sector: Provides dry cask storage systems, decommissioning of retired plants and new reactor development.
+    activities:
+    - Spent fuel dry storage and transport casks
+    - Plant decommissioning
+    - Small modular reactor development
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - fuelcycle:dry-storage
+  - segment:decommissioning
+  - regulation:10-cfr-72
+  - reactor:light-water-smr
+  last_verified: '2026-12-20'
+- slug: nuscale
+  name: NuScale Power
+  category: Companies
+  summary: U.S. developer of a light-water small modular reactor whose design was the first SMR design certified by the NRC, in 2023.
+  website: https://www.nuscalepower.com
+  hq_country: United States
+  org_type: Advanced reactor developer
+  parent: null
+  details:
+    role_in_sector: Develops modular light-water reactor power plants scalable by adding modules.
+    activities:
+    - Small modular reactor design and licensing
+    - Plant deployment partnerships
+    research_areas:
+    - Passive safety
+    - Modular construction
+  sources:
+  - nuclear-org-official-websites
+  - nrc-reactors
+  related:
+  - reactor:light-water-smr
+  - safety:passive-safety
+  - regulation:10-cfr-52
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'
+- slug: terrapower
+  name: TerraPower
+  category: Companies
+  summary: U.S. nuclear innovation company developing the Natrium sodium-cooled fast reactor with molten salt energy storage, and producing medical isotopes.
+  website: https://www.terrapower.com
+  hq_country: United States
+  org_type: Advanced reactor developer
+  parent: null
+  details:
+    role_in_sector: Develops advanced reactor technology and supplies isotopes for targeted alpha therapy research.
+    activities:
+    - Sodium fast reactor development
+    - Molten salt reactor research
+    - Medical isotope production
+    research_areas:
+    - Fast reactors
+    - Molten salt chemistry
+    - Actinium-225 supply
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - reactor:sfr
+  - reactor:msr
+  - isotope:ac-225
+  - material:haleu
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'
+- slug: x-energy
+  name: X-energy
+  category: Companies
+  summary: U.S. developer of the Xe-100 high-temperature gas-cooled small modular reactor and of TRISO particle fuel.
+  website: https://www.x-energy.com
+  hq_country: United States
+  org_type: Advanced reactor developer
+  parent: null
+  details:
+    role_in_sector: Develops high-temperature gas reactors for electricity and industrial process heat and fabricates TRISO fuel.
+    activities:
+    - High-temperature gas-cooled reactor design
+    - TRISO fuel fabrication
+    - Industrial heat applications
+    research_areas:
+    - TRISO fuel
+    - Process heat
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - reactor:htgr
+  - material:triso-fuel
+  - application:nuclear-process-heat
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'
+- slug: kairos-power
+  name: Kairos Power
+  category: Companies
+  summary: U.S. developer of a fluoride salt-cooled, high-temperature reactor using TRISO fuel; in 2023 it received an NRC construction permit for a non-power test reactor.
+  website: https://www.kairospower.com
+  hq_country: United States
+  org_type: Advanced reactor developer
+  parent: null
+  details:
+    role_in_sector: Develops salt-cooled reactor technology through iterative hardware demonstrations.
+    activities:
+    - Fluoride salt-cooled reactor development
+    - Test reactor construction
+    - Salt and fuel production development
+    research_areas:
+    - Molten salts
+    - TRISO fuel
+  sources:
+  - nuclear-org-official-websites
+  - nrc-reactors
+  related:
+  - reactor:msr
+  - material:molten-salts
+  - material:triso-fuel
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'
+- slug: oklo
+  name: Oklo
+  category: Companies
+  summary: U.S. company developing compact fast-spectrum reactor power plants and fuel recycling technology, and pursuing radioisotope production.
+  website: https://www.oklo.com
+  hq_country: United States
+  org_type: Advanced reactor developer
+  parent: null
+  details:
+    role_in_sector: Develops small fast reactors intended to sell power, and fuel recycling to reuse used fuel.
+    activities:
+    - Fast microreactor development
+    - Fuel recycling research
+    - Radioisotope production
+    research_areas:
+    - Fast reactors
+    - Fuel recycling
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - reactor:microreactor
+  - reactor:sfr
+  - fuelcycle:reprocessing
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'
+- slug: curium
+  name: Curium
+  category: Companies
+  summary: International nuclear medicine company that manufactures diagnostic radiopharmaceuticals, technetium-99m generators and therapeutic products.
+  website: https://www.curiumpharma.com
+  hq_country: null
+  org_type: Radiopharmaceutical company
+  parent: null
+  details:
+    role_in_sector: Supplies radiopharmaceuticals and generators used in diagnostic imaging and therapy.
+    activities:
+    - Technetium-99m generator manufacture
+    - SPECT and PET diagnostic agents
+    - Therapeutic radiopharmaceuticals
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - isotope:tc-99m
+  - isotope:mo-99
+  - segment:nuclear-medicine
+  - category:nuclear-medicine-radiopharmacy
+  last_verified: '2026-12-20'
+- slug: lantheus
+  name: Lantheus
+  category: Companies
+  summary: U.S. company that develops and commercialises diagnostic imaging agents, including PET agents, and radiopharmaceutical therapies.
+  website: https://www.lantheus.com
+  hq_country: United States
+  org_type: Radiopharmaceutical company
+  parent: null
+  details:
+    role_in_sector: Supplies diagnostic and therapeutic radiopharmaceuticals and technetium generators.
+    activities:
+    - PET imaging agents
+    - Technetium-99m generators
+    - Radiopharmaceutical therapy development
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - application:pet-imaging
+  - isotope:tc-99m
+  - segment:nuclear-medicine
+  - category:nuclear-medicine-radiopharmacy
+  last_verified: '2026-12-20'
+- slug: northstar-medical
+  name: NorthStar Medical Radioisotopes
+  category: Companies
+  summary: U.S. company that has developed non-uranium-based production of molybdenum-99 with support from NNSA cooperative agreements and works on therapeutic isotopes such as actinium-225.
+  website: https://www.northstarnm.com
+  hq_country: United States
+  org_type: Radiopharmaceutical company
+  parent: null
+  details:
+    role_in_sector: Develops domestic medical isotope production technologies intended to diversify supply.
+    activities:
+    - Medical isotope production technology
+    - Therapeutic radioisotope development
+    research_areas:
+    - Accelerator-based isotope production
+  sources:
+  - nuclear-org-official-websites
+  - nnsa
+  related:
+  - isotope:mo-99
+  - isotope:ac-225
+  - guidance:isotope-supply-resilience
+  - org:nnsa
+  last_verified: '2026-12-20'
+- slug: novartis
+  name: Novartis
+  category: Companies
+  summary: Swiss pharmaceutical company whose portfolio includes lutetium-177 based radioligand therapies for certain neuroendocrine tumours and prostate cancer.
+  website: https://www.novartis.com
+  hq_country: Switzerland
+  org_type: Radiopharmaceutical company
+  parent: null
+  details:
+    role_in_sector: Develops, manufactures and distributes radioligand therapies, which depend on reliable isotope supply and time-sensitive logistics.
+    activities:
+    - Radioligand therapy development and manufacture
+    - Radiopharmaceutical supply chain operations
+    research_areas:
+    - Radioligand therapy
+  sources:
+  - nuclear-org-official-websites
+  related:
+  - application:radioligand-therapy
+  - isotope:lu-177
+  - segment:nuclear-medicine
+  - sector:healthcare-and-public-health
+  last_verified: '2026-12-20'

@@ -1,0 +1,867 @@
+# Radionuclide profiles. Half-lives and decay modes are evaluated nuclear data (IAEA LiveChart / NNDC), rounded for teaching.
+# half_life_seconds uses a Julian year of 365.25 days. No quantities, holdings or locations of material.
+table: radionuclides
+items:
+- slug: tc-99m
+  name: Technetium 99m (Tc-99m)
+  category: Medical imaging
+  summary: The workhorse of diagnostic nuclear medicine. Its 140 keV gamma ray is ideal for gamma cameras and its six-hour half-life is long enough
+    for imaging but short enough to keep patient doses low.
+  symbol: Tc-99m
+  element: Technetium
+  mass_number: 99
+  half_life: 6.01 hours
+  half_life_seconds: 21624.0
+  decay_modes:
+  - isomeric transition
+  origin: decay_product
+  details:
+    primary_emissions: Gamma ray of about 140 keV; no significant particle emission
+    production_overview: Obtained in hospitals from a generator in which its parent, molybdenum-99, decays.
+    uses:
+    - Bone scans
+    - Cardiac perfusion imaging
+    - Lung, kidney, thyroid and liver studies
+    - Sentinel lymph node mapping
+    radiation_protection: Short half-life and low-energy gamma emission keep doses low; nuclear pharmacies use shielding, time and distance.
+    regulatory_context: Medical use is licensed by the NRC or Agreement States under 10 CFR Part 35.
+    educational_note: Because it cannot be stockpiled - it decays within days along with its parent - the supply chain depends on a steady flow
+      of Mo-99 from a few producers.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - isotope:mo-99
+  - application:spect-imaging
+  - application:cardiac-perfusion-imaging
+  - REGULATED_BY regulation:10-cfr-35
+  - guidance:isotope-supply-resilience
+  - facility:nuclear-pharmacy
+  last_verified: '2026-12-20'
+- slug: mo-99
+  name: Molybdenum 99 (Mo-99)
+  category: Medical isotope supply
+  summary: The parent of technetium-99m. It is mostly produced by irradiating uranium targets in a small number of research reactors and shipped
+    to radiopharmacies in generators.
+  symbol: Mo-99
+  element: Molybdenum
+  mass_number: 99
+  half_life: 65.9 hours (2.75 days)
+  half_life_seconds: 237380.0
+  decay_modes:
+  - beta-minus
+  origin: fission_product
+  details:
+    primary_emissions: Beta particles and gamma rays; decays mainly to Tc-99m
+    production_overview: Produced by fission in irradiated targets in research reactors, or by neutron capture and accelerator routes that do
+      not use uranium.
+    uses:
+    - Tc-99m generators for diagnostic imaging
+    radiation_protection: Generators are heavily shielded for transport and use.
+    regulatory_context: Production and transport are licensed; the American Medical Isotopes Production Act of 2012 promoted domestic production
+      without highly enriched uranium.
+    educational_note: 'Its supply chain is a textbook case of fragility: unplanned outages at ageing reactors abroad caused global shortages in
+      2009 and 2010.'
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - isotope:tc-99m
+  - incident:mo-99-shortage-2009
+  - application:isotope-production
+  - reactor:research-pool-reactor
+  - guidance:isotope-supply-resilience
+  - org:northstar-medical
+  last_verified: '2026-12-20'
+- slug: i-131
+  name: Iodine 131 (I-131)
+  category: Medical therapy
+  summary: A radioactive iodine used for decades to treat overactive thyroid and thyroid cancer, because the thyroid concentrates iodine. It is
+    also an important fission product in reactor accidents.
+  symbol: I-131
+  element: Iodine
+  mass_number: 131
+  half_life: 8.02 days
+  half_life_seconds: 693380.0
+  decay_modes:
+  - beta-minus
+  origin: fission_product
+  details:
+    primary_emissions: Beta particles (therapeutic) and a 364 keV gamma ray
+    production_overview: Produced in reactors.
+    uses:
+    - Radioiodine therapy for hyperthyroidism and thyroid cancer
+    - Thyroid imaging (diagnostic doses)
+    radiation_protection: Patients may receive instructions to limit close contact for a short time after therapy. In a reactor accident, potassium
+      iodide tablets can block uptake by the thyroid.
+    regulatory_context: Medical use under 10 CFR Part 35; patient release criteria apply.
+    educational_note: Elevated childhood thyroid cancer after the Chernobyl accident was linked mainly to I-131 in milk.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:radioiodine-therapy
+  - guidance:potassium-iodide
+  - incident:chernobyl-1986
+  - REGULATED_BY regulation:10-cfr-35
+  last_verified: '2026-12-20'
+- slug: i-123
+  name: Iodine 123 (I-123)
+  category: Medical imaging
+  summary: An iodine isotope used for thyroid imaging and some brain and heart studies. It gives a lower radiation dose than I-131 for diagnosis.
+  symbol: I-123
+  element: Iodine
+  mass_number: 123
+  half_life: 13.2 hours
+  half_life_seconds: 47605.0
+  decay_modes:
+  - electron capture
+  origin: accelerator
+  details:
+    primary_emissions: Gamma ray of about 159 keV
+    production_overview: Produced in cyclotrons.
+    uses:
+    - Thyroid uptake and imaging
+    - Neurological imaging agents
+    radiation_protection: Low patient dose compared with I-131 diagnostic studies.
+    regulatory_context: Medical use under 10 CFR Part 35.
+    educational_note: Shows how the same element can serve diagnosis or therapy depending on the isotope.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:spect-imaging
+  - technology:cyclotrons
+  - isotope:i-131
+  last_verified: '2026-12-20'
+- slug: f-18
+  name: Fluorine 18 (F-18)
+  category: Medical imaging
+  summary: The most widely used PET isotope. Attached to a glucose analogue (FDG) it shows where cells are using sugar fastest, which helps find
+    and stage cancers.
+  symbol: F-18
+  element: Fluorine
+  mass_number: 18
+  half_life: 109.8 minutes
+  half_life_seconds: 6586.2
+  decay_modes:
+  - positron emission
+  - electron capture
+  origin: accelerator
+  details:
+    primary_emissions: Positrons, which annihilate to produce two 511 keV gamma rays
+    production_overview: Produced in cyclotrons, often near the hospitals that use it because of its short half-life.
+    uses:
+    - FDG PET for cancer staging and treatment response
+    - Brain and cardiac PET agents
+    radiation_protection: Short half-life limits patient dose; the 511 keV photons require thick shielding in radiopharmacies.
+    regulatory_context: Medical use under 10 CFR Part 35; radiopharmaceutical production is also regulated by the FDA.
+    educational_note: Its two-hour half-life means production and delivery must be tightly scheduled - a logistics challenge, not a storage one.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:pet-imaging
+  - technology:cyclotrons
+  - facility:cyclotron-facility
+  - technology:medical-imaging-systems
+  last_verified: '2026-12-20'
+- slug: ga-68
+  name: Gallium 68 (Ga-68)
+  category: Medical imaging
+  summary: A PET isotope obtained from a germanium-68 generator and used to image tumours that carry specific receptors, often as the diagnostic
+    partner of a lutetium-177 therapy.
+  symbol: Ga-68
+  element: Gallium
+  mass_number: 68
+  half_life: 67.7 minutes
+  half_life_seconds: 4062.6
+  decay_modes:
+  - positron emission
+  - electron capture
+  origin: decay_product
+  details:
+    primary_emissions: Positrons (511 keV annihilation photons)
+    production_overview: Eluted from germanium-68/gallium-68 generators or produced in cyclotrons.
+    uses:
+    - PET imaging of neuroendocrine tumours
+    - PSMA PET for prostate cancer
+    radiation_protection: Short half-life; standard PET shielding.
+    regulatory_context: Medical use under 10 CFR Part 35.
+    educational_note: A building block of theranostics - image with one isotope, treat with another.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:pet-imaging
+  - isotope:lu-177
+  - application:radioligand-therapy
+  last_verified: '2026-12-20'
+- slug: lu-177
+  name: Lutetium 177 (Lu-177)
+  category: Medical therapy
+  summary: A therapeutic isotope attached to molecules that seek out cancer cells, delivering radiation directly to tumours. Lutetium-177 therapies
+    for neuroendocrine tumours and prostate cancer have grown rapidly.
+  symbol: Lu-177
+  element: Lutetium
+  mass_number: 177
+  half_life: 6.65 days
+  half_life_seconds: 574070.0
+  decay_modes:
+  - beta-minus
+  origin: reactor
+  details:
+    primary_emissions: Beta particles with short range in tissue, plus low-abundance gamma rays usable for imaging
+    production_overview: Produced in reactors by neutron irradiation of enriched ytterbium-176 or lutetium-176 targets.
+    uses:
+    - Radioligand therapy for neuroendocrine tumours
+    - PSMA-targeted therapy for prostate cancer
+    radiation_protection: Patients receive release instructions; waste and patient excreta are managed under licence conditions.
+    regulatory_context: Medical use under 10 CFR Part 35; drugs approved by the FDA.
+    educational_note: Its growth increases demand for reactor irradiation capacity and enriched stable isotope targets.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:radioligand-therapy
+  - isotope:ga-68
+  - material:enriched-stable-isotopes
+  - org:novartis
+  - application:isotope-production
+  last_verified: '2026-12-20'
+- slug: y-90
+  name: Yttrium 90 (Y-90)
+  category: Medical therapy
+  summary: A pure beta emitter used in tiny glass or resin microspheres that are injected into the blood supply of liver tumours, a treatment
+    called radioembolization.
+  symbol: Y-90
+  element: Yttrium
+  mass_number: 90
+  half_life: 64.1 hours (2.67 days)
+  half_life_seconds: 230580.0
+  decay_modes:
+  - beta-minus
+  origin: decay_product
+  details:
+    primary_emissions: High-energy beta particles with a few millimetres range in tissue
+    production_overview: Obtained from strontium-90 decay or by neutron irradiation of yttrium-89.
+    uses:
+    - Radioembolization of liver tumours
+    radiation_protection: Beta radiation is easily shielded; procedures follow written directives.
+    regulatory_context: Medical use under 10 CFR Part 35.
+    educational_note: Shows how a fission-product decay chain (Sr-90 to Y-90) can be put to medical use.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:radioembolization
+  - isotope:sr-90
+  last_verified: '2026-12-20'
+- slug: ra-223
+  name: Radium 223 (Ra-223)
+  category: Medical therapy
+  summary: The first approved alpha-emitting cancer drug. Like calcium, radium goes to bone, where its alpha particles treat bone metastases from
+    prostate cancer.
+  symbol: Ra-223
+  element: Radium
+  mass_number: 223
+  half_life: 11.4 days
+  half_life_seconds: 987550.0
+  decay_modes:
+  - alpha
+  origin: decay_product
+  details:
+    primary_emissions: Alpha particles (very short range in tissue) and some beta and gamma from its decay chain
+    production_overview: Obtained from actinium-227 generators.
+    uses:
+    - Treatment of bone metastases in castration-resistant prostate cancer
+    radiation_protection: Alpha particles travel less than a tenth of a millimetre in tissue, concentrating dose in the tumour.
+    regulatory_context: Medical use under 10 CFR Part 35; FDA-approved drug.
+    educational_note: Demonstrated the clinical value of targeted alpha therapy.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:targeted-alpha-therapy
+  - application:radioligand-therapy
+  last_verified: '2026-12-20'
+- slug: ac-225
+  name: Actinium 225 (Ac-225)
+  category: Medical therapy
+  summary: An alpha-emitting isotope studied for targeted cancer therapy. Each decay chain releases four alpha particles, making it potent, but
+    global supply is very limited.
+  symbol: Ac-225
+  element: Actinium
+  mass_number: 225
+  half_life: 9.92 days
+  half_life_seconds: 857000.0
+  decay_modes:
+  - alpha
+  origin: decay_product
+  details:
+    primary_emissions: Four alpha particles per decay chain plus beta and gamma emissions from daughters
+    production_overview: Historically extracted from thorium-229 stocks; accelerator and reactor production routes are being scaled up, with DOE's
+      Isotope Program a major supplier.
+    uses:
+    - Targeted alpha therapy (clinical trials)
+    radiation_protection: Potent alpha emitter handled in shielded, contained facilities.
+    regulatory_context: Research and medical use under NRC or Agreement State licences.
+    educational_note: A frontier medical isotope whose availability depends on new production capacity.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:targeted-alpha-therapy
+  - application:isotope-production
+  - org:oak-ridge-national-laboratory
+  last_verified: '2026-12-20'
+- slug: rb-82
+  name: Rubidium 82 (Rb-82)
+  category: Medical imaging
+  summary: An ultra-short-lived PET isotope produced at the bedside from a strontium-82 generator and used for cardiac perfusion imaging.
+  symbol: Rb-82
+  element: Rubidium
+  mass_number: 82
+  half_life: 76 seconds
+  half_life_seconds: 76.4
+  decay_modes:
+  - positron emission
+  origin: decay_product
+  details:
+    primary_emissions: Positrons (511 keV annihilation photons)
+    production_overview: Eluted from strontium-82/rubidium-82 generators; strontium-82 is accelerator-produced.
+    uses:
+    - Cardiac PET perfusion imaging
+    radiation_protection: Decays almost completely within minutes; generator quality checks guard against strontium breakthrough.
+    regulatory_context: Medical use under 10 CFR Part 35.
+    educational_note: A reminder that half-lives in medicine range from seconds to days.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:cardiac-perfusion-imaging
+  - application:pet-imaging
+  last_verified: '2026-12-20'
+- slug: tl-201
+  name: Thallium 201 (Tl-201)
+  category: Medical imaging
+  summary: A cyclotron-produced isotope that behaves like potassium in heart muscle. It was long the standard agent for nuclear cardiac stress
+    tests and is now partly replaced by technetium agents and PET.
+  symbol: Tl-201
+  element: Thallium
+  mass_number: 201
+  half_life: 73 hours (3.04 days)
+  half_life_seconds: 262840.0
+  decay_modes:
+  - electron capture
+  origin: accelerator
+  details:
+    primary_emissions: X-rays of about 70-80 keV and gamma rays
+    production_overview: Produced in cyclotrons.
+    uses:
+    - Myocardial perfusion imaging
+    radiation_protection: Standard nuclear medicine precautions.
+    regulatory_context: Medical use under 10 CFR Part 35.
+    educational_note: Its decline illustrates how imaging practice evolves with new isotopes.
+  sources:
+  - iaea-livechart
+  - nndc
+  - snmmi
+  related:
+  - application:cardiac-perfusion-imaging
+  - technology:cyclotrons
+  last_verified: '2026-12-20'
+- slug: co-60
+  name: Cobalt 60 (Co-60)
+  category: Industrial and medical sources
+  summary: A strong gamma emitter used to sterilise medical products and food, in radiotherapy and in industrial radiography. Many sources are
+    produced in power and research reactors.
+  symbol: Co-60
+  element: Cobalt
+  mass_number: 60
+  half_life: 5.27 years
+  half_life_seconds: 166350000.0
+  decay_modes:
+  - beta-minus
+  origin: reactor
+  details:
+    primary_emissions: Beta particles and two high-energy gamma rays (1.17 and 1.33 MeV)
+    production_overview: Produced by neutron irradiation of cobalt-59, including in some power reactors.
+    uses:
+    - Sterilisation of single-use medical devices
+    - Food irradiation
+    - Gamma Knife radiosurgery and teletherapy
+    - Industrial radiography
+    radiation_protection: High-activity sources are among the most dangerous if uncontrolled; they are kept in shielded devices under strict security
+      requirements.
+    regulatory_context: High-activity sources are subject to 10 CFR Part 37 security requirements and export controls.
+    educational_note: Shows how power reactors contribute to health care beyond electricity.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - application:medical-device-sterilization
+  - application:food-irradiation
+  - application:teletherapy
+  - REGULATED_BY regulation:10-cfr-37
+  - technology:gamma-irradiators
+  - guidance:radioactive-source-security
+  last_verified: '2026-12-20'
+- slug: ir-192
+  name: Iridium 192 (Ir-192)
+  category: Industrial and medical sources
+  summary: The most common isotope for industrial gamma radiography (checking welds and castings) and high-dose-rate brachytherapy.
+  symbol: Ir-192
+  element: Iridium
+  mass_number: 192
+  half_life: 73.8 days
+  half_life_seconds: 6378900.0
+  decay_modes:
+  - beta-minus
+  - electron capture
+  origin: reactor
+  details:
+    primary_emissions: Gamma rays of several energies around 300-600 keV
+    production_overview: Produced by neutron irradiation of iridium in reactors.
+    uses:
+    - Industrial radiography of welds and pipelines
+    - High-dose-rate brachytherapy
+    radiation_protection: Radiography sources are portable and powerful; overexposure accidents worldwide stress the need for training, surveys
+      and source control.
+    regulatory_context: Industrial radiography is licensed; higher-activity sources fall under 10 CFR Part 37.
+    educational_note: Lost or stolen radiography sources are a recurring category in regulatory event reports.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - application:industrial-radiography
+  - application:brachytherapy
+  - technology:radiography-devices
+  - threat:radioactive-source-theft-loss
+  - REGULATED_BY regulation:10-cfr-37
+  last_verified: '2026-12-20'
+- slug: cs-137
+  name: Caesium 137 (Cs-137)
+  category: Fission products
+  summary: A long-lived fission product that dominates land contamination after major reactor accidents. Sealed sources are used in blood irradiators,
+    gauges and well logging.
+  symbol: Cs-137
+  element: Caesium
+  mass_number: 137
+  half_life: 30.1 years
+  half_life_seconds: 949250000.0
+  decay_modes:
+  - beta-minus
+  origin: fission_product
+  details:
+    primary_emissions: Beta particles; its short-lived daughter barium-137m emits a 662 keV gamma ray
+    production_overview: Produced in reactors as a fission product.
+    uses:
+    - Blood irradiators (being replaced by X-ray devices)
+    - Industrial density and level gauges
+    - Calibration sources
+    radiation_protection: Caesium chloride sources are soluble and dispersible, which is why programmes encourage replacing them with non-radioactive
+      alternatives.
+    regulatory_context: High-activity sources are subject to 10 CFR Part 37.
+    educational_note: The 1987 Goiania accident, caused by an abandoned teletherapy source, is the classic lesson on source control.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - incident:goiania-1987
+  - incident:chernobyl-1986
+  - incident:fukushima-daiichi-2011
+  - application:blood-irradiation
+  - application:nuclear-gauges
+  - guidance:radioactive-source-security
+  last_verified: '2026-12-20'
+- slug: am-241
+  name: Americium 241 (Am-241)
+  category: Industrial and consumer sources
+  summary: An alpha emitter found in tiny amounts in ionisation smoke detectors and in larger sealed sources used in gauges and oil well logging.
+  symbol: Am-241
+  element: Americium
+  mass_number: 241
+  half_life: 432.6 years
+  half_life_seconds: 13652000000.0
+  decay_modes:
+  - alpha
+  origin: decay_product
+  details:
+    primary_emissions: Alpha particles and a low-energy 59.5 keV gamma ray
+    production_overview: Formed by the decay of plutonium-241 in reactor-produced plutonium.
+    uses:
+    - Ionisation smoke detectors
+    - Moisture-density gauges and well logging (with beryllium as a neutron source)
+    radiation_protection: A smoke detector source is sealed and poses negligible risk in normal use.
+    regulatory_context: Consumer products are distributed under NRC exemptions; larger sources are licensed.
+    educational_note: A familiar example of a beneficial consumer use of radioactive material.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - application:smoke-detectors
+  - application:well-logging
+  - isotope:pu-239
+  last_verified: '2026-12-20'
+- slug: sr-90
+  name: Strontium 90 (Sr-90)
+  category: Fission products
+  summary: A long-lived fission product that behaves like calcium in the body. Historically it powered some remote radioisotope generators and
+    it is the parent of yttrium-90.
+  symbol: Sr-90
+  element: Strontium
+  mass_number: 90
+  half_life: 28.8 years
+  half_life_seconds: 908860000.0
+  decay_modes:
+  - beta-minus
+  origin: fission_product
+  details:
+    primary_emissions: Beta particles; its daughter yttrium-90 is also a beta emitter
+    production_overview: Produced in reactors as a fission product.
+    uses:
+    - Parent of Y-90 for medicine
+    - Historical radioisotope thermoelectric generators
+    radiation_protection: Internal contamination is the concern because it deposits in bone.
+    regulatory_context: Managed as a component of high-level waste; sealed sources are licensed.
+    educational_note: Abandoned strontium generators in the former Soviet Union were a major source security concern.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - isotope:y-90
+  - waste:high-level-waste
+  - guidance:radioactive-source-security
+  last_verified: '2026-12-20'
+- slug: cf-252
+  name: Californium 252 (Cf-252)
+  category: Industrial and research sources
+  summary: A strong neutron emitter produced in high-flux reactors. Small sources start up reactors, analyse materials and are used in well logging.
+  symbol: Cf-252
+  element: Californium
+  mass_number: 252
+  half_life: 2.65 years
+  half_life_seconds: 83470000.0
+  decay_modes:
+  - alpha
+  - spontaneous fission
+  origin: reactor
+  details:
+    primary_emissions: Neutrons from spontaneous fission, alpha particles and gamma rays
+    production_overview: Produced in small quantities in high-flux research reactors.
+    uses:
+    - Reactor start-up sources
+    - Neutron activation analysis
+    - Well logging
+    radiation_protection: Neutron sources need hydrogen-rich shielding.
+    regulatory_context: Licensed sealed sources.
+    educational_note: Produced in very few places in the world, mainly in the United States.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - application:neutron-activation-analysis
+  - application:well-logging
+  - org:oak-ridge-national-laboratory
+  last_verified: '2026-12-20'
+- slug: h-3
+  name: Tritium (H-3)
+  category: Natural and environmental
+  summary: Tritium is radioactive hydrogen with a weak beta emission. It occurs naturally, is produced in reactors (especially heavy water reactors)
+    and is used in self-luminous exit signs and as fusion fuel.
+  symbol: H-3
+  element: Hydrogen (tritium)
+  mass_number: 3
+  half_life: 12.3 years
+  half_life_seconds: 388790000.0
+  decay_modes:
+  - beta-minus
+  origin: reactor
+  details:
+    primary_emissions: Very low-energy beta particles that cannot penetrate skin
+    production_overview: Formed naturally in the atmosphere and produced in reactors by neutron reactions.
+    uses:
+    - Self-luminous exit signs and watch dials
+    - Fusion research fuel
+    - Environmental tracer
+    radiation_protection: Hazardous only if taken into the body; EPA's drinking water standard limits tritium. Leaks from plant systems to groundwater
+      have prompted industry groundwater protection programmes.
+    regulatory_context: Effluents and drinking water limits apply.
+    educational_note: A sensitive indicator in groundwater monitoring because it moves with water.
+  sources:
+  - iaea-livechart
+  - nndc
+  - epa-radtown
+  related:
+  - guidance:groundwater-protection
+  - application:tritium-lighting
+  - reactor:phwr
+  - reactor:fusion-concepts
+  last_verified: '2026-12-20'
+- slug: c-14
+  name: Carbon 14 (C-14)
+  category: Natural and environmental
+  summary: A naturally occurring radioactive carbon formed in the upper atmosphere. Its steady decay in once-living material is the basis of radiocarbon
+    dating.
+  symbol: C-14
+  element: Carbon
+  mass_number: 14
+  half_life: About 5,700 years
+  half_life_seconds: 179880000000.0
+  decay_modes:
+  - beta-minus
+  origin: natural
+  details:
+    primary_emissions: Low-energy beta particles
+    production_overview: Formed naturally by cosmic-ray neutrons reacting with nitrogen; also produced in reactors.
+    uses:
+    - Radiocarbon dating
+    - Biomedical and environmental tracer studies
+    radiation_protection: Low hazard externally.
+    regulatory_context: Research uses are licensed.
+    educational_note: Shows how a radioactive clock helps archaeology, geology and climate science.
+  sources:
+  - iaea-livechart
+  - nndc
+  - epa-radtown
+  related:
+  - application:radiocarbon-dating
+  - application:environmental-tracers
+  - guidance:natural-background-radiation
+  last_verified: '2026-12-20'
+- slug: u-235
+  name: Uranium 235 (U-235)
+  category: Fuel
+  summary: The only naturally occurring fissile isotope, making up about 0.7% of natural uranium. Enriching it to a few percent makes fuel for
+    most power reactors.
+  symbol: U-235
+  element: Uranium
+  mass_number: 235
+  half_life: 704 million years
+  half_life_seconds: 2.2217e+16
+  decay_modes:
+  - alpha
+  origin: natural
+  details:
+    primary_emissions: Alpha particles and gamma rays; fissions when it absorbs a slow neutron
+    production_overview: Occurs naturally; its concentration is increased by enrichment.
+    uses:
+    - Fuel for power and research reactors
+    radiation_protection: Low specific activity; chemical toxicity of uranium is also considered.
+    regulatory_context: Special nuclear material under the Atomic Energy Act; strict material control and accounting.
+    educational_note: Its scarcity in natural uranium is why enrichment exists.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - fuelcycle:enrichment
+  - material:low-enriched-uranium
+  - material:haleu
+  - fuelcycle:irradiation
+  - regulation:atomic-energy-act
+  last_verified: '2026-12-20'
+- slug: u-238
+  name: Uranium 238 (U-238)
+  category: Fuel
+  summary: About 99.3% of natural uranium. It does not sustain a chain reaction with slow neutrons but turns into plutonium-239 when it captures
+    a neutron.
+  symbol: U-238
+  element: Uranium
+  mass_number: 238
+  half_life: 4.47 billion years
+  half_life_seconds: 1.41e+17
+  decay_modes:
+  - alpha
+  origin: natural
+  details:
+    primary_emissions: Alpha particles; heads a long decay chain that includes radium and radon
+    production_overview: Occurs naturally.
+    uses:
+    - Bulk of reactor fuel
+    - Depleted uranium for shielding and counterweights
+    radiation_protection: Low specific activity; decay products such as radon matter in mining.
+    regulatory_context: Source material under the Atomic Energy Act.
+    educational_note: Its decay chain is a major source of natural background radiation.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - isotope:pu-239
+  - isotope:rn-222
+  - guidance:natural-background-radiation
+  - fuelcycle:mining-and-milling
+  last_verified: '2026-12-20'
+- slug: pu-239
+  name: Plutonium 239 (Pu-239)
+  category: Fuel
+  summary: A fissile isotope formed in all uranium-fuelled reactors. A significant share of the energy from light water reactor fuel late in its
+    life comes from plutonium that formed in the fuel.
+  symbol: Pu-239
+  element: Plutonium
+  mass_number: 239
+  half_life: 24,100 years
+  half_life_seconds: 760850000000.0
+  decay_modes:
+  - alpha
+  origin: reactor
+  details:
+    primary_emissions: Alpha particles
+    production_overview: Formed when uranium-238 captures neutrons in a reactor.
+    uses:
+    - Contributes to energy in reactor fuel
+    - Mixed-oxide fuel in countries that recycle
+    radiation_protection: Hazardous mainly if inhaled; handled in glove boxes.
+    regulatory_context: Special nuclear material; the most stringent safeguards and security requirements apply.
+    educational_note: Explains why spent fuel and reprocessing are central to non-proliferation policy.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - material:plutonium
+  - fuelcycle:reprocessing
+  - waste:transuranic-waste
+  - waste:spent-nuclear-fuel
+  last_verified: '2026-12-20'
+- slug: pu-238
+  name: Plutonium 238 (Pu-238)
+  category: Space and energy
+  summary: A heat-producing isotope that powers spacecraft through radioisotope power systems. It is not fissile in the way plutonium-239 is.
+  symbol: Pu-238
+  element: Plutonium
+  mass_number: 238
+  half_life: 87.7 years
+  half_life_seconds: 2767600000.0
+  decay_modes:
+  - alpha
+  origin: reactor
+  details:
+    primary_emissions: Alpha particles; decay heat of about half a watt per gram
+    production_overview: Produced by irradiating neptunium-237 targets in research reactors; DOE restarted U.S. production in the 2010s.
+    uses:
+    - Radioisotope power systems for deep-space missions and planetary rovers
+    radiation_protection: Encapsulated in robust ceramic form and tested for launch accident scenarios.
+    regulatory_context: Produced and handled under DOE authority; launches undergo environmental and safety reviews.
+    educational_note: Has powered spacecraft for decades where sunlight is too weak for solar panels.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - application:radioisotope-power-systems
+  - org:oak-ridge-national-laboratory
+  - org:idaho-national-laboratory
+  last_verified: '2026-12-20'
+- slug: th-232
+  name: Thorium 232 (Th-232)
+  category: Fuel
+  summary: 'A naturally occurring element about three times as abundant as uranium in Earth''s crust. It is fertile: it can be converted into
+    fissile uranium-233 in a reactor.'
+  symbol: Th-232
+  element: Thorium
+  mass_number: 232
+  half_life: 14 billion years
+  half_life_seconds: 4.4181e+17
+  decay_modes:
+  - alpha
+  origin: natural
+  details:
+    primary_emissions: Alpha particles; its decay chain includes radon-220
+    production_overview: Occurs naturally, often as a by-product of rare earth mining.
+    uses:
+    - Research on thorium fuel cycles
+    - Historical gas lantern mantles
+    radiation_protection: Low specific activity; decay chain contributes to background radiation.
+    regulatory_context: Source material under the Atomic Energy Act.
+    educational_note: India's long-term nuclear programme plans to use its large thorium resources.
+  sources:
+  - iaea-livechart
+  - nndc
+  - nrc-materials
+  related:
+  - material:thorium
+  - reactor:msr
+  - guidance:natural-background-radiation
+  last_verified: '2026-12-20'
+- slug: rn-222
+  name: Radon 222 (Rn-222)
+  category: Natural and environmental
+  summary: A radioactive gas from the decay of uranium in soil and rock. It is the largest source of natural radiation exposure for most people
+    and a leading cause of lung cancer among non-smokers.
+  symbol: Rn-222
+  element: Radon
+  mass_number: 222
+  half_life: 3.82 days
+  half_life_seconds: 330350.0
+  decay_modes:
+  - alpha
+  origin: decay_product
+  details:
+    primary_emissions: Alpha particles from radon and its short-lived decay products
+    production_overview: Continuously formed by decay of radium-226 in the uranium-238 chain.
+    uses:
+    - Not used; measured and mitigated in homes and mines
+    radiation_protection: Testing homes and installing mitigation systems where levels are high; ventilation in mines.
+    regulatory_context: EPA recommends action at 4 pCi/L in homes.
+    educational_note: Shows that the biggest everyday radiation exposure has nothing to do with the nuclear industry.
+  sources:
+  - iaea-livechart
+  - nndc
+  - epa-radtown
+  related:
+  - guidance:radon
+  - guidance:natural-background-radiation
+  - isotope:u-238
+  - fuelcycle:mining-and-milling
+  last_verified: '2026-12-20'
+- slug: k-40
+  name: Potassium 40 (K-40)
+  category: Natural and environmental
+  summary: A naturally radioactive form of potassium present in every human body and in foods such as bananas and potatoes. It is a constant,
+    unavoidable part of natural background radiation.
+  symbol: K-40
+  element: Potassium
+  mass_number: 40
+  half_life: 1.25 billion years
+  half_life_seconds: 3.9384e+16
+  decay_modes:
+  - beta-minus
+  - electron capture
+  origin: natural
+  details:
+    primary_emissions: Beta particles and a 1.46 MeV gamma ray
+    production_overview: Primordial - present since Earth formed.
+    uses:
+    - Not used directly; a reference point for natural radioactivity
+    - Potassium-argon dating in geology
+    radiation_protection: The body regulates potassium levels, so dietary intake does not raise the K-40 dose.
+    regulatory_context: Not regulated as a contaminant.
+    educational_note: Useful for putting small radiation doses in perspective.
+  sources:
+  - iaea-livechart
+  - nndc
+  - epa-radtown
+  related:
+  - guidance:natural-background-radiation
+  - guidance:radiation-units
+  last_verified: '2026-12-20'

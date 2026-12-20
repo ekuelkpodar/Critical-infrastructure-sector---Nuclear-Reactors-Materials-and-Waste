@@ -1,0 +1,454 @@
+table: safety_controls
+# Nuclear safety education topics. Educational only: this content describes published safety
+# principles and does not replace a licensed operator, nuclear safety engineer, health physicist or
+# the requirements of a regulator. No plant-specific design, procedure or vulnerability information.
+items:
+  # ---------------------------------------------------------------- safety philosophy
+  - slug: defense-in-depth
+    name: Defense in depth
+    category: Safety philosophy
+    summary: The idea that no single barrier or safeguard should be relied on. Nuclear facilities use several independent layers of protection so that if one fails, others still protect workers and the public.
+    details:
+      what_it_is: A safety philosophy that combines conservative design, high-quality construction and operation, multiple physical barriers to the release of radioactive material, and layered provisions to prevent, control and mitigate accidents. IAEA guidance describes it as successive levels, from preventing abnormal operation through to off-site emergency response.
+      why_it_matters: Equipment fails, people make mistakes and nature can exceed expectations. Layering independent protections means a serious release requires several unlikely failures at once, and gives time to notice and correct problems.
+      key_elements:
+        - Prevention of abnormal operation and failures through conservative design and good operation
+        - Control of abnormal operation and detection of failures
+        - Engineered safety features to control accidents within the design basis
+        - Measures to manage severe conditions and limit their consequences
+        - Off-site emergency preparedness to protect the public
+        - Successive physical barriers such as the fuel matrix, fuel cladding, reactor coolant boundary and containment
+      common_pitfalls:
+        - Treating later layers as a reason to tolerate weaknesses in earlier ones
+        - Layers that share a hidden common cause, such as a single support system or a site-wide hazard
+        - Assuming a barrier is intact without verifying it through inspection and testing
+      related_requirements:
+        - IAEA Fundamental Safety Principles (SF-1), Principle 8
+        - IAEA Specific Safety Requirements SSR-2/1, Safety of Nuclear Power Plants - Design
+        - NRC regulations and policy in 10 CFR Part 50, including the General Design Criteria in Appendix A
+    sources: [iaea-safety-standards, nrc-glossary, nrc-backgrounders]
+    related: ["GUIDED_BY regulation:iaea-sf-1", "REGULATED_BY regulation:10-cfr-50", "safety:containment-concept", "safety:fundamental-safety-functions", "incident:three-mile-island-1979", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: fundamental-safety-functions
+    name: Fundamental safety functions
+    category: Safety philosophy
+    summary: Three jobs every reactor must be able to do at all times - control the chain reaction, keep the fuel cooled and keep radioactive material confined.
+    details:
+      what_it_is: The IAEA design requirements name three fundamental safety functions for nuclear power plants - control of reactivity, removal of heat from the reactor and from the fuel store, and confinement of radioactive material together with control of operational discharges. Plant systems and procedures are organised around keeping these functions available in every operating state and accident condition.
+      why_it_matters: Almost every serious reactor accident can be described as the loss of one or more of these functions. Focusing on them gives designers, operators and regulators a shared, simple test - can the plant still do all three?
+      key_elements:
+        - Reactivity control through control rods, soluble absorbers or inherent physical feedback
+        - Heat removal from the core during operation and after shutdown, including decay heat
+        - Cooling of spent fuel in pools or casks
+        - Confinement through successive barriers and containment structures
+        - Monitoring that lets operators confirm each function is being met
+      common_pitfalls:
+        - Concentrating on reactivity control while underestimating long-term heat removal needs
+        - Forgetting the spent fuel store as a place where cooling and confinement also matter
+        - Support systems such as electrical power and cooling water being shared by several functions
+      related_requirements:
+        - IAEA SSR-2/1, Safety of Nuclear Power Plants - Design
+        - NRC General Design Criteria (10 CFR Part 50, Appendix A)
+    sources: [iaea-safety-standards, nrc-glossary]
+    related: ["safety:decay-heat-removal", "safety:containment-concept", "safety:defense-in-depth", "reactor:pwr", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: safety-culture
+    name: Nuclear safety culture
+    category: Safety philosophy
+    summary: The shared values and behaviours that put safety first in every decision. A healthy safety culture makes it normal to question, report problems and stop work when something is not right.
+    details:
+      what_it_is: The term was popularised by the IAEA's International Nuclear Safety Advisory Group after the 1986 Chernobyl accident. The NRC's Safety Culture Policy Statement (2011) describes it as the core values and behaviours resulting from a collective commitment by leaders and individuals to emphasise safety over competing goals to ensure protection of people and the environment.
+      why_it_matters: Investigations of major accidents repeatedly find organisations that normalised warning signs, discouraged bad news or let schedule and cost pressure win. Technical safeguards depend on people who maintain, operate and question them.
+      key_elements:
+        - Leaders who demonstrate safety commitment in decisions and resources
+        - A questioning attitude and willingness to challenge assumptions
+        - An environment where people can raise concerns without fear of retaliation
+        - Effective safety communication and continuous learning
+        - Personal accountability and respectful work environment
+        - Problem identification and resolution through a working corrective action program
+      common_pitfalls:
+        - Measuring culture only through surveys rather than observed decisions
+        - Production pressure that quietly rewards shortcuts
+        - Treating safety concerns raised by contractors or junior staff as less important
+        - Complacency after a long period without events
+      related_requirements:
+        - NRC Safety Culture Policy Statement (2011)
+        - IAEA safety requirements on leadership and management for safety (GSR Part 2)
+        - NRC employee protection provisions for workers who raise safety concerns
+    sources: [nrc-backgrounders, iaea-safety-standards, nrc]
+    related: ["safety:corrective-action-program", "safety:human-performance", "guidance:security-culture", "incident:chernobyl-1986", "incident:davis-besse-head-2002", "org:inpo"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- analysis
+  - slug: probabilistic-risk-assessment
+    name: Probabilistic risk assessment (PRA)
+    category: Analysis
+    summary: A structured method that asks what could go wrong, how likely it is and what the consequences would be, and combines the answers into estimates of risk.
+    details:
+      what_it_is: PRA builds models, typically event trees and fault trees, of how initiating events such as equipment failures, fires or earthquakes could progress, and estimates the frequency of outcomes such as core damage or large releases. The 1975 Reactor Safety Study (WASH-1400) was an early landmark, and the NRC's 1995 policy statement encouraged greater use of PRA in regulation.
+      why_it_matters: PRA shows which equipment, human actions and hazards contribute most to risk, so attention and resources go where they matter. It complements deterministic rules and supports risk-informed decisions such as maintenance scheduling and inspection priorities.
+      key_elements:
+        - Identification of initiating events, including internal and external hazards
+        - Event trees and fault trees describing accident sequences and system failures
+        - Data on equipment reliability and human error probabilities
+        - Treatment of uncertainty and sensitivity
+        - Peer review and keeping the model current with the plant
+        - Use of results alongside defense in depth and safety margins
+      common_pitfalls:
+        - Treating a numerical result as precise rather than as an estimate with uncertainty
+        - Models that do not reflect the plant as built and operated
+        - Incomplete coverage of external hazards or low-power and shutdown states
+        - Using PRA to justify removing defense-in-depth layers without considering what the model omits
+      related_requirements:
+        - NRC PRA Policy Statement (1995)
+        - NRC risk-informed regulatory guidance and the reactor oversight process
+        - IAEA specific safety guides on PRA
+    sources: [nrc-backgrounders, nrc-glossary, iaea-safety-standards]
+    related: ["safety:deterministic-safety-analysis", "safety:reactor-oversight-process", "safety:defense-in-depth", "REGULATED_BY regulation:10-cfr-50", "incident:three-mile-island-1979"]
+    last_verified: 2026-12-20
+
+  - slug: deterministic-safety-analysis
+    name: Deterministic safety analysis
+    category: Analysis
+    summary: Analysis that assumes specific bounding events will happen and shows, with conservative assumptions, that the plant's safety systems keep the consequences within accepted limits.
+    details:
+      what_it_is: Engineers define a set of design basis events, such as loss-of-coolant accidents or transients, and use computer models with conservative assumptions to demonstrate that acceptance criteria are met. Results are documented in the safety analysis report submitted with licence applications.
+      why_it_matters: It provides a clear, reviewable demonstration that the design can withstand a defined set of challenges with margin, independent of how likely each event is judged to be.
+      key_elements:
+        - A defined set of postulated initiating events and design basis accidents
+        - Conservative assumptions about plant conditions and equipment availability
+        - Application of the single failure criterion to safety systems
+        - Acceptance criteria, for example for fuel and emergency core cooling performance
+        - Validated computer codes and documented analysis methods
+      common_pitfalls:
+        - Assuming conservative inputs always produce conservative outputs
+        - Analyses that are not updated after plant modifications
+        - Overlooking events outside the selected design basis set
+      related_requirements:
+        - NRC 10 CFR 50.46 acceptance criteria for emergency core cooling systems
+        - Safety analysis report content requirements in 10 CFR Parts 50 and 52
+        - IAEA specific safety guide on deterministic safety analysis
+    sources: [nrc-glossary, ecfr, iaea-safety-standards]
+    related: ["safety:probabilistic-risk-assessment", "safety:single-failure-criterion", "REGULATED_BY regulation:10-cfr-50", "REGULATED_BY regulation:10-cfr-52"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- design principles
+  - slug: passive-safety
+    name: Passive safety
+    category: Design principles
+    summary: Safety features that work using natural forces such as gravity, natural circulation and stored energy, rather than pumps, operators or outside power.
+    details:
+      what_it_is: Passive systems rely on physical principles - for example water draining by gravity, heat carried away by natural convection, or springs and compressed gas - to perform safety functions. Many advanced light-water and non-light-water designs aim to cool the core for extended periods without operator action or alternating-current power.
+      why_it_matters: Several historical accidents involved loss of electrical power or human error. Reducing dependence on active equipment and fast operator action can make safety functions more reliable and give more time to respond.
+      key_elements:
+        - Natural circulation of coolant for heat removal
+        - Gravity-driven makeup water and large heat sinks
+        - Inherent negative reactivity feedback that reduces power as temperature rises
+        - Fail-safe actuation, for example control rods inserted by gravity or springs on loss of power
+        - Testing and analysis that demonstrate the physical phenomena work as intended
+      common_pitfalls:
+        - Assuming passive means infallible - valves may still need to open and phenomena must be validated
+        - Underestimating the difficulty of testing passive systems at full scale
+        - Overlooking long-term needs such as replenishing heat sinks after the passive period
+      related_requirements:
+        - NRC review of advanced reactor designs under 10 CFR Part 52 and the risk-informed framework in 10 CFR Part 53
+        - IAEA design safety requirements (SSR-2/1)
+    sources: [nrc-backgrounders, doe-ne, iaea-safety-standards]
+    related: ["reactor:light-water-smr", "reactor:htgr", "reactor:microreactor", "safety:decay-heat-removal", "REGULATED_BY regulation:10-cfr-53"]
+    last_verified: 2026-12-20
+
+  - slug: redundancy-diversity-independence
+    name: Redundancy, diversity and independence
+    category: Design principles
+    summary: Providing more than one way to perform each safety function, using different kinds of equipment, and keeping them separated so one problem cannot disable all of them.
+    details:
+      what_it_is: Redundancy means duplicate trains or channels; diversity means using different technologies, designs or operating principles; independence means physical separation and electrical isolation so that a fire, flood or fault in one train does not affect another.
+      why_it_matters: Duplicate equipment alone can fail together from a shared cause - a design error, a software defect, a flood or a fire. Diversity and independence protect against these common-cause failures.
+      key_elements:
+        - Multiple trains of safety systems, each able to perform the function
+        - Physical separation and fire barriers between trains
+        - Electrical isolation between safety and non-safety circuits
+        - Diverse means of actuation, including for digital instrumentation and control
+        - Analysis of common-cause failure and its mitigation
+      common_pitfalls:
+        - Shared support systems such as ventilation, cooling water or power undermining independence
+        - Identical software in redundant digital channels without diversity analysis
+        - Site-wide hazards such as flooding that affect all trains at once
+      related_requirements:
+        - NRC General Design Criteria on protection system redundancy, independence and separation (10 CFR Part 50, Appendix A)
+        - NRC guidance on diversity and defense in depth for digital instrumentation and control
+        - IEEE and IEC standards for safety system design
+    sources: [nrc-glossary, ecfr, iaea-safety-standards]
+    related: ["safety:single-failure-criterion", "technology:reactor-protection-system", "technology:digital-instrumentation-control", "incident:browns-ferry-fire-1975", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: single-failure-criterion
+    name: Single failure criterion
+    category: Design principles
+    summary: A design rule requiring that a safety system can still do its job even if any one of its components fails.
+    details:
+      what_it_is: The NRC defines a single failure as an occurrence that results in the loss of capability of a component to perform its intended safety function. Safety systems must be designed so that a single failure, together with any failures that result from it, does not prevent the system from performing its safety function.
+      why_it_matters: It forces designers to include redundancy and to think through how each component's failure would affect the system, providing a minimum level of robustness in deterministic analysis.
+      key_elements:
+        - Analysis of active and, where required, passive component failures
+        - Redundant trains sized so that one train alone is sufficient
+        - Consideration of consequential failures caused by the initial failure
+        - Application during design basis accident analysis
+      common_pitfalls:
+        - Treating it as a complete answer to reliability rather than a minimum requirement
+        - Overlooking common-cause failures that can affect several components at once
+        - Equipment out of service for maintenance reducing protection below the assumed level
+      related_requirements:
+        - Definitions and General Design Criteria in 10 CFR Part 50, Appendix A
+        - Technical specifications governing allowed equipment outage times
+    sources: [nrc-glossary, ecfr]
+    related: ["safety:redundancy-diversity-independence", "safety:deterministic-safety-analysis", "REGULATED_BY regulation:10-cfr-50"]
+    last_verified: 2026-12-20
+
+  - slug: containment-concept
+    name: Containment
+    category: Design principles
+    summary: A strong, leak-tight structure around the reactor that is designed to hold radioactive material inside if other barriers fail.
+    details:
+      what_it_is: In most power reactors the containment is a thick reinforced or pre-stressed concrete structure, often with a steel liner, or a steel vessel surrounded by concrete. It is the final engineered barrier between the reactor coolant system and the environment, supported by systems that reduce pressure, remove heat and limit the escape of radioactive material.
+      why_it_matters: Containment is one of the clearest illustrations of defense in depth. Its presence is a key reason the 1979 Three Mile Island accident released very little radioactive material, while the lack of a comparable structure contributed to the scale of the Chernobyl release.
+      key_elements:
+        - Leak-tight boundary with tested penetrations and isolation valves
+        - Pressure suppression or heat removal systems
+        - Systems to control combustible gases
+        - Periodic leak-rate testing and structural inspection
+        - Severe accident features in newer and upgraded designs, such as filtered venting in some countries
+      common_pitfalls:
+        - Degradation of liners, seals or penetrations that goes undetected
+        - Isolation valves that fail to close or are left open
+        - Underestimating the challenges posed by hydrogen in severe accidents
+      related_requirements:
+        - NRC General Design Criteria for containment (10 CFR Part 50, Appendix A)
+        - Containment leakage testing requirements (10 CFR Part 50, Appendix J)
+        - IAEA design safety requirements (SSR-2/1)
+    sources: [nrc-glossary, nrc-backgrounders, ecfr]
+    related: ["safety:defense-in-depth", "safety:severe-accident-management", "incident:three-mile-island-1979", "incident:chernobyl-1986", "reactor:rbmk"]
+    last_verified: 2026-12-20
+
+  - slug: decay-heat-removal
+    name: Decay heat removal
+    category: Design principles
+    summary: Keeping fuel cooled after the chain reaction stops, because radioactive fission products keep producing heat for a long time.
+    details:
+      what_it_is: When a reactor shuts down, the decay of radioactive fission products continues to generate heat. Immediately after shutdown this is a few percent of full power and it falls over hours, days and years, but it never stops instantly. Reactors, spent fuel pools and storage casks all need a way to carry this heat away.
+      why_it_matters: Loss of decay heat removal, rather than a runaway chain reaction, is the mechanism behind several of the most serious accidents. At Fukushima Daiichi, loss of power and cooling after the 2011 tsunami led to core damage in units that had already shut down.
+      key_elements:
+        - Normal shutdown cooling systems and emergency core cooling
+        - Reliable electrical power, including emergency diesel generators and batteries
+        - Ultimate heat sinks such as cooling water bodies or the atmosphere
+        - Passive features and portable equipment for extended loss of power
+        - Spent fuel pool cooling and makeup, and passive air cooling for dry casks
+      common_pitfalls:
+        - Assuming shutdown means the hazard has ended
+        - Shared dependence on a single power source or water supply
+        - Overlooking long-duration events that exhaust batteries or water reserves
+      related_requirements:
+        - NRC regulations for emergency core cooling (10 CFR 50.46) and station blackout (10 CFR 50.63)
+        - Mitigation of beyond-design-basis events (10 CFR 50.155)
+    sources: [nrc-backgrounders, nrc-glossary, ecfr]
+    related: ["safety:fundamental-safety-functions", "technology:emergency-power-systems", "threat:loss-of-offsite-power", "incident:fukushima-daiichi-2011", "fuelcycle:wet-storage", "fuelcycle:dry-storage"]
+    last_verified: 2026-12-20
+
+  - slug: criticality-safety
+    name: Nuclear criticality safety
+    category: Design principles
+    summary: Preventing an accidental self-sustaining chain reaction wherever fissile material is handled, stored or transported outside a reactor.
+    details:
+      what_it_is: Fuel cycle facilities, laboratories, storage installations and transport packages that handle fissile material are designed and operated so that an unintended chain reaction cannot occur. This is done with named controls, set by qualified criticality safety specialists, on factors such as the amount of material, the shape and spacing of containers, the presence of materials that slow or absorb neutrons, and the enrichment of the material.
+      why_it_matters: Criticality accidents are rare but can deliver very high radiation doses to nearby workers. Historical accidents, including the 1999 event in Japan, show that they most often follow procedural deviations or unapproved changes rather than equipment failure.
+      key_elements:
+        - Double contingency principle - at least two unlikely, independent changes in conditions must occur before criticality is possible
+        - Mass control, geometry control and moderation control as named principles
+        - Use of fixed neutron absorbers and control of concentration, spacing and reflection
+        - Criticality safety evaluations reviewed before any process change
+        - Criticality accident alarm systems and emergency planning where required
+        - Training so workers understand why each limit exists
+      common_pitfalls:
+        - Procedure changes or shortcuts made without criticality safety review
+        - Material moved into containers or areas not evaluated for it
+        - Fire-fighting water or other unexpected moderators introduced during emergencies
+      related_requirements:
+        - NRC requirements for fuel cycle facilities in 10 CFR Part 70
+        - Packaging requirements for fissile material in 10 CFR Part 71
+        - American National Standards for nuclear criticality safety (ANSI/ANS-8 series)
+    sources: [nrc-glossary, nrc-backgrounders, iaea-safety-standards]
+    related: ["incident:tokaimura-1999", "fuelcycle:fuel-fabrication", "facility:fuel-fabrication-plant", "REGULATED_BY regulation:10-cfr-71", "material:boron-10"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- operations and organisation
+  - slug: operating-experience
+    name: Operating experience
+    category: Operations and organisation
+    summary: Systematically learning from events and near misses at your own facility and across the industry worldwide, so that the same problem does not happen twice.
+    details:
+      what_it_is: Operators, regulators and international bodies collect, analyse and share reports of events, equipment problems and good practices. Organisations review this information to decide whether it applies to them and what action to take.
+      why_it_matters: Many accidents had precursors elsewhere. The Davis-Besse reactor vessel head corrosion found in 2002 and the Three Mile Island accident both had warning signs in earlier industry experience that were not acted on in time.
+      key_elements:
+        - Prompt internal reporting of events and near misses
+        - Screening of industry and international operating experience for applicability
+        - Root-cause analysis for significant events
+        - Sharing through industry bodies, regulators and international networks
+        - Tracking actions to completion and checking effectiveness
+      common_pitfalls:
+        - Dismissing others' events as not applicable without careful review
+        - Reporting systems that are slow, burdensome or discourage candour
+        - Lessons that are read but not translated into changes
+      related_requirements:
+        - NRC event reporting requirements (10 CFR 50.72 and 50.73)
+        - IAEA and OECD Nuclear Energy Agency incident reporting system
+    sources: [nrc-event-reports, iaea, oecd-nea]
+    related: ["safety:corrective-action-program", "incident:davis-besse-head-2002", "incident:three-mile-island-1979", "org:wano", "org:inpo"]
+    last_verified: 2026-12-20
+
+  - slug: corrective-action-program
+    name: Corrective action program
+    category: Operations and organisation
+    summary: The process a nuclear facility uses to find, record, prioritise and fix problems, and to make sure the fixes work.
+    details:
+      what_it_is: Anyone at the facility can enter a condition report describing a problem, from a minor equipment issue to a procedural weakness. Reports are screened for significance, investigated in proportion to their importance, assigned corrective actions and tracked until closed.
+      why_it_matters: NRC quality assurance requirements call for conditions adverse to quality to be promptly identified and corrected, and for the cause of significant conditions to be determined and corrective action taken to prevent recurrence. A strong program is a visible sign of healthy safety culture.
+      key_elements:
+        - Low threshold for raising condition reports
+        - Screening by significance and trending of repeated issues
+        - Cause analysis proportional to significance
+        - Corrective actions with owners, due dates and effectiveness reviews
+        - Management oversight of backlog and timeliness
+      common_pitfalls:
+        - Repeated extensions of due dates that let problems persist
+        - Closing actions on paper without verifying the condition was fixed
+        - Treating the program as an administrative burden rather than a learning tool
+      related_requirements:
+        - Quality assurance criteria in 10 CFR Part 50, Appendix B (Criterion XVI, Corrective Action)
+        - NRC problem identification and resolution inspections under the reactor oversight process
+    sources: [ecfr, nrc, nrc-glossary]
+    related: ["safety:safety-culture", "safety:operating-experience", "safety:reactor-oversight-process", "REGULATED_BY regulation:10-cfr-50", "incident:davis-besse-head-2002"]
+    last_verified: 2026-12-20
+
+  - slug: human-performance
+    name: Human performance
+    category: Operations and organisation
+    summary: Designing work, tools, training and procedures so that people can do the right thing reliably, and so that inevitable mistakes are caught before they cause harm.
+    details:
+      what_it_is: A discipline that combines human factors engineering, training and practical error-prevention techniques. It recognises that people make errors and that organisational conditions - workload, procedures, interface design, fatigue - shape how often and with what consequences.
+      why_it_matters: The 1979 Three Mile Island accident highlighted confusing control room indications and training gaps, prompting major changes in control room design, operator training on simulators and emergency procedures.
+      key_elements:
+        - Human factors engineering of control rooms and interfaces
+        - Simulator-based training and qualification of licensed operators
+        - Clear, usable procedures and a culture of following them
+        - Error-prevention tools such as pre-job briefings, self-checking, peer checking and three-way communication
+        - Managing fatigue and fitness for duty
+      common_pitfalls:
+        - Blaming individuals instead of examining the conditions that set them up to fail
+        - Procedures that are hard to use, leading to informal workarounds
+        - Over-reliance on vigilance rather than design to prevent errors
+      related_requirements:
+        - NRC operator licensing requirements (10 CFR Part 55)
+        - NRC fitness-for-duty requirements (10 CFR Part 26)
+        - NRC human factors engineering review guidance
+    sources: [nrc-backgrounders, nrc-glossary, iaea-safety-standards]
+    related: ["incident:three-mile-island-1979", "technology:plant-simulators", "safety:safety-culture", "org:inpo", "course:nuclear-safety-principles"]
+    last_verified: 2026-12-20
+
+  - slug: configuration-management
+    name: Configuration management
+    category: Operations and organisation
+    summary: Making sure the plant as built, as documented and as analysed all match, and that every change is reviewed before it is made.
+    details:
+      what_it_is: A set of processes that keep design requirements, physical equipment and documentation consistent. Proposed changes to hardware, software, procedures or analyses are evaluated for safety impact and, where required, regulatory approval before implementation.
+      why_it_matters: Safety analyses only protect people if they describe the real plant. Unreviewed changes can quietly invalidate safety margins, and the same discipline is a foundation of cybersecurity for digital systems.
+      key_elements:
+        - Controlled design basis documentation
+        - Engineering change process with safety evaluation
+        - Evaluation of whether a change needs prior regulatory approval
+        - Updating drawings, procedures, training and simulators after changes
+        - Control of software and digital system configurations
+      common_pitfalls:
+        - Temporary modifications that become permanent without full review
+        - Documentation lagging behind field changes
+        - Software or firmware updates applied without the same rigour as hardware changes
+      related_requirements:
+        - NRC change process (10 CFR 50.59)
+        - Quality assurance criteria in 10 CFR Part 50, Appendix B
+        - Cyber security program requirements for power reactors (10 CFR 73.54)
+    sources: [ecfr, nrc-glossary]
+    related: ["control:configuration-baselines", "REGULATED_BY regulation:10-cfr-50", "REGULATED_BY regulation:10-cfr-73-54", "incident:hatch-2008-update", "safety:aging-management"]
+    last_verified: 2026-12-20
+
+  - slug: aging-management
+    name: Aging management
+    category: Operations and organisation
+    summary: Monitoring and maintaining structures, systems and components as they age, so that a plant stays safe throughout a long operating life.
+    details:
+      what_it_is: Materials degrade over time through mechanisms such as corrosion, fatigue, radiation embrittlement and wear. Aging management programs identify which components are affected, inspect and test them, and repair or replace them before their safety function is compromised.
+      why_it_matters: In the United States, power reactors receive initial operating licences of up to 40 years and may apply for renewals of up to 20 years each. Licence renewal reviews focus on demonstrating that the effects of aging will be managed.
+      key_elements:
+        - Identification of passive, long-lived components subject to aging
+        - Inspection, surveillance and monitoring programs, including reactor vessel material surveillance
+        - Trending of results and acceptance criteria
+        - Repair and replacement planning
+        - Learning from operating experience across the fleet
+      common_pitfalls:
+        - Inspections that miss degradation in hard-to-reach locations
+        - Obsolescence of spare parts and digital components
+        - Loss of knowledge as experienced staff retire
+      related_requirements:
+        - NRC licence renewal requirements (10 CFR Part 54)
+        - NRC maintenance rule (10 CFR 50.65)
+        - IAEA specific safety guides on ageing management and long-term operation
+    sources: [nrc-backgrounders, nrc-reactors, iaea-safety-standards]
+    related: ["guidance:long-term-operation", "incident:davis-besse-head-2002", "material:reactor-grade-steels", "REGULATED_BY regulation:10-cfr-50"]
+    last_verified: 2026-12-20
+
+  - slug: severe-accident-management
+    name: Severe accident management
+    category: Operations and organisation
+    summary: Plans, equipment and training for responding to accidents that go beyond the design basis, with the aim of protecting containment and limiting releases.
+    details:
+      what_it_is: Severe accident management guidelines give plant staff strategies for situations where fuel damage has occurred or is imminent. Since the 2011 Fukushima Daiichi accident, U.S. plants have also put in place diverse and flexible coping strategies with portable equipment and regional support.
+      why_it_matters: Design basis analyses cannot anticipate every combination of events. Having pre-planned, practised strategies and equipment for extreme situations reduces the chance that a severe accident leads to a large release.
+      key_elements:
+        - Severe accident management guidelines integrated with emergency operating procedures
+        - Portable pumps, generators and connection points stored to survive external hazards
+        - Strategies for maintaining core, containment and spent fuel pool cooling
+        - Reliable instrumentation, including spent fuel pool level monitoring
+        - Training, drills and command-and-control arrangements
+      common_pitfalls:
+        - Guidelines that are not exercised realistically
+        - Equipment stored where the same hazard could disable it
+        - Underestimating the challenge of multi-unit events
+      related_requirements:
+        - Mitigation of beyond-design-basis events (10 CFR 50.155)
+        - IAEA safety guides on accident management programmes
+    sources: [nrc-backgrounders, ecfr, iaea-safety-standards]
+    related: ["guidance:diverse-flexible-coping", "incident:fukushima-daiichi-2011", "safety:containment-concept", "REGULATED_BY regulation:10-cfr-50"]
+    last_verified: 2026-12-20
+
+  - slug: reactor-oversight-process
+    name: NRC reactor oversight process
+    category: Operations and organisation
+    summary: The NRC's framework for inspecting and assessing operating reactors, using inspection findings and performance indicators to decide how much regulatory attention each plant needs.
+    details:
+      what_it_is: Introduced in 2000, the reactor oversight process (ROP) organises oversight around cornerstones of safety - initiating events, mitigating systems, barrier integrity, emergency preparedness, public radiation safety, occupational radiation safety and security. Inspection findings and performance indicators are assigned a colour reflecting safety significance (green, white, yellow or red), and an action matrix sets the NRC's response.
+      why_it_matters: It makes regulatory oversight more objective, predictable and risk-informed, and the NRC publishes plant assessment results so the public can see how each operating reactor is performing.
+      key_elements:
+        - Resident inspectors at each operating site and regional specialist inspections
+        - Performance indicators reported quarterly
+        - Significance determination process for inspection findings
+        - Action matrix escalating oversight as performance declines
+        - Cross-cutting areas such as human performance and problem identification and resolution
+      common_pitfalls:
+        - Reading a green rating as meaning no problems exist
+        - Indicators that lag behind actual declines in performance
+      related_requirements:
+        - NRC Inspection Manual and ROP program documents
+        - Licensee reporting under 10 CFR Part 50
+    sources: [nrc-reactors, nrc-backgrounders, nrc]
+    related: ["org:nrc", "safety:probabilistic-risk-assessment", "safety:corrective-action-program", "REGULATED_BY regulation:10-cfr-50", "segment:civilian-nuclear-power"]
+    last_verified: 2026-12-20

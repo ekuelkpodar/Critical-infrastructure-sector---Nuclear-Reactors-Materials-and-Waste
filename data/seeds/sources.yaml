@@ -1,0 +1,125 @@
+# Source registry, dataset registry and metric definitions.
+# Every statistical observation and every content record must reference a slug defined here
+# (content files may define additional sources in their own top-level `sources:` list).
+sources:
+  - {slug: census-naics, name: North American Industry Classification System (2022), publisher: U.S. Census Bureau, url: "https://www.census.gov/naics/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-sectors, name: Critical Infrastructure Sectors, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-cpg, name: Cross-Sector Cybersecurity Performance Goals, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-ics, name: Industrial Control Systems resources, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/industrial-control-systems", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-stopransomware, name: StopRansomware Guide, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/stopransomware", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-csf-2, name: Cybersecurity Framework 2.0, publisher: National Institute of Standards and Technology, url: "https://www.nist.gov/cyberframework", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-82r3, name: "SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-61, name: "SP 800-61, Incident Response Recommendations", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: mitre-attack-ics, name: ATT&CK for ICS (defensive knowledge base), publisher: The MITRE Corporation, url: "https://attack.mitre.org/matrices/ics/", license: MITRE ATT&CK terms of use, access_method: manual}
+  - {slug: openalex, name: OpenAlex, publisher: OurResearch, url: "https://openalex.org/", license: CC0, access_method: api, notes: "Keyless requests share a small daily budget per IP address; set OPENALEX_API_KEY for reliable use."}
+  - {slug: isa-62443, name: ISA/IEC 62443 series, publisher: International Society of Automation / IEC, url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: us-atlas, name: "us-atlas (U.S. Census Bureau cartographic boundary files, pre-built TopoJSON)", publisher: Mike Bostock / U.S. Census Bureau, url: "https://github.com/topojson/us-atlas", license: ISC (data public domain), access_method: bulk_download}
+  - {slug: applied-insight-editorial, name: Applied Insight editorial content, publisher: Applied Insight, url: "", license: Educational content written for this platform, access_method: manual, notes: "Explanatory text written for the Atlas. Not a statistical source."}
+  - {slug: applied-insight-synthetic, name: Applied Insight synthetic data, publisher: Applied Insight, url: "", license: Fictional data, access_method: generated, notes: "Fictional networks and parameters used only by the Simulation Laboratory."}
+  - {slug: cisa-nuclear-sector, name: "Nuclear Reactors, Materials, and Waste Sector", publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/nuclear-reactors-materials-and-waste-sector", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc, name: U.S. Nuclear Regulatory Commission, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-reading-room, name: NRC Library and Electronic Reading Room, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-reactors, name: NRC - Nuclear Reactors, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reactors.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-materials, name: NRC - Nuclear Materials, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/materials.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-waste, name: NRC - Radioactive Waste, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/waste.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-security, name: NRC - Nuclear Security and Safeguards, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/security.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-cyber, name: NRC - Cybersecurity, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/security/cybersecurity.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-backgrounders, name: NRC Basic References (backgrounders and fact sheets), publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/basic-ref.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-glossary, name: NRC Basic References - Glossary, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/basic-ref/glossary.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-event-reports, name: NRC Event Notification Reports, publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ecfr, name: Electronic Code of Federal Regulations, publisher: U.S. Government Publishing Office / Office of the Federal Register, url: "https://www.ecfr.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: federal-register, name: Federal Register, publisher: Office of the Federal Register, url: "https://www.federalregister.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: congress-gov, name: Congress.gov, publisher: Library of Congress, url: "https://www.congress.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-ne, name: Office of Nuclear Energy, publisher: U.S. Department of Energy, url: "https://www.energy.gov/ne/office-nuclear-energy", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-em, name: Office of Environmental Management, publisher: U.S. Department of Energy, url: "https://www.energy.gov/em/office-environmental-management", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-osti, name: Office of Scientific and Technical Information, publisher: U.S. Department of Energy, url: "https://www.osti.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nnsa, name: National Nuclear Security Administration, publisher: U.S. Department of Energy, url: "https://www.energy.gov/nnsa/national-nuclear-security-administration", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-radiation, name: Radiation Protection, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/radiation", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-radtown, name: RadTown radiation education, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/radtown", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-rep, name: Radiological Emergency Preparedness Program, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/practitioners/hazardous-response-capabilities/radiological", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fda-radiation, name: Radiation-Emitting Products, publisher: U.S. Food and Drug Administration, url: "https://www.fda.gov/radiation-emitting-products", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: gao, name: U.S. Government Accountability Office reports, publisher: U.S. Government Accountability Office, url: "https://www.gao.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: crs, name: Congressional Research Service reports, publisher: Congressional Research Service, url: "https://crsreports.congress.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nwtrb, name: U.S. Nuclear Waste Technical Review Board, publisher: U.S. Nuclear Waste Technical Review Board, url: "https://www.nwtrb.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: iaea, name: International Atomic Energy Agency, publisher: International Atomic Energy Agency, url: "https://www.iaea.org/", license: IAEA terms of use (summarised only), access_method: manual}
+  - {slug: iaea-safety-standards, name: IAEA Safety Standards, publisher: International Atomic Energy Agency, url: "https://www.iaea.org/resources/safety-standards", license: IAEA terms of use (summarised only), access_method: manual}
+  - {slug: iaea-nuclear-security-series, name: IAEA Nuclear Security Series, publisher: International Atomic Energy Agency, url: "https://www.iaea.org/resources/nuclear-security-series", license: IAEA terms of use (summarised only), access_method: manual}
+  - {slug: iaea-pris, name: Power Reactor Information System (PRIS), publisher: International Atomic Energy Agency, url: "https://pris.iaea.org/PRIS/home.aspx", license: IAEA terms of use, access_method: manual}
+  - {slug: iaea-livechart, name: LiveChart of Nuclides, publisher: IAEA Nuclear Data Section, url: "https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html", license: IAEA terms of use, access_method: manual, notes: "Half-lives and decay modes are physical constants recorded from evaluated nuclear data."}
+  - {slug: iaea-ines, name: International Nuclear and Radiological Event Scale (INES), publisher: International Atomic Energy Agency, url: "https://www.iaea.org/resources/databases/international-nuclear-and-radiological-event-scale", license: IAEA terms of use, access_method: manual}
+  - {slug: oecd-nea, name: OECD Nuclear Energy Agency, publisher: OECD Nuclear Energy Agency, url: "https://www.oecd-nea.org/", license: OECD terms and conditions, access_method: manual}
+  - {slug: nndc, name: National Nuclear Data Center, publisher: Brookhaven National Laboratory, url: "https://www.nndc.bnl.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: unscear, name: United Nations Scientific Committee on the Effects of Atomic Radiation, publisher: United Nations, url: "https://www.unscear.org/", license: UN terms of use, access_method: manual}
+  - {slug: icrp, name: International Commission on Radiological Protection, publisher: ICRP, url: "https://www.icrp.org/", license: Copyrighted (summarised only), access_method: manual}
+  - {slug: ncrp, name: National Council on Radiation Protection and Measurements, publisher: NCRP, url: "https://ncrponline.org/", license: Copyrighted (summarised only), access_method: manual}
+  - {slug: snmmi, name: Society of Nuclear Medicine and Molecular Imaging, publisher: SNMMI, url: "https://snmmi.org/", license: Copyrighted (summarised only), access_method: manual}
+  - {slug: world-nuclear-association, name: World Nuclear Association information library, publisher: World Nuclear Association, url: "https://world-nuclear.org/", license: Copyrighted (summarised only), access_method: manual}
+  - {slug: ipcc-ar6-wg3, name: "IPCC Sixth Assessment Report, Working Group III: Mitigation of Climate Change", publisher: Intergovernmental Panel on Climate Change, url: "https://www.ipcc.ch/report/ar6/wg3/", license: IPCC terms of use, access_method: manual}
+  - {slug: eia, name: U.S. Energy Information Administration Open Data (API v2), publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/opendata/", license: U.S. Government work (public domain), access_method: api, notes: "API v2. The public DEMO_KEY works for small requests; set ATLAS_EIA_API_KEY (free registration) for regular use."}
+  - {slug: ember, name: Ember Yearly Electricity Data, publisher: Ember, url: "https://ember-energy.org/data/yearly-electricity-data/", license: CC BY 4.0, access_method: bulk_download, notes: "Global yearly generation file downloaded from files.ember-energy.org."}
+  - {slug: bls-qcew, name: Quarterly Census of Employment and Wages, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/cew/", license: U.S. Government work (public domain), access_method: api, notes: "QCEW Open Data Access CSV slices (data.bls.gov/cew/data/api), no key required."}
+
+datasets:
+  - slug: eia-generation
+    source: eia
+    name: EIA net generation by state and energy source
+    description: Annual net electricity generation from nuclear and from all sources for every state and the nation, the national generation mix by energy source, and monthly national nuclear generation.
+    methodology: "Retrieved from the EIA Open Data API v2 (electricity/electric-power-operational-data), all sectors combined (sectorid 99). Values converted from thousand MWh to GWh (identical magnitude). The nuclear share of generation is computed by the Atlas as nuclear net generation divided by net generation from all sources for the same state and year."
+    limitations: "Net generation excludes the electricity plants use themselves. The national mix shows selected energy sources only, so the parts do not sum exactly to the total (other gases, pumped storage, biomass and others are omitted). Small-scale (rooftop) solar is not included in 'all sources'. The most recent year can be preliminary and revised by EIA."
+    coverage: "United States and 50 states plus DC; annual from 2001; monthly national nuclear generation from January 2015"
+    update_frequency: Monthly (EIA Electric Power Monthly); annual values final about ten months after year end
+  - slug: eia-nuclear-capacity
+    source: eia
+    name: EIA nuclear net summer capacity by state
+    description: Net summer generating capacity of nuclear generators in each state and the nation.
+    methodology: "Retrieved from the EIA Open Data API v2 (electricity/state-electricity-profiles/capability), energy source NUC, all producer types (TOT)."
+    limitations: "Net summer capacity is the maximum output in summer peak conditions and is lower than nameplate capacity. A state with no nuclear generators reports no row rather than zero."
+    coverage: "United States and states with nuclear capacity; annual from 2001"
+    update_frequency: Annual
+  - slug: eia-nuclear-outages
+    source: eia
+    name: EIA U.S. nuclear fleet capacity and outages (monthly means)
+    description: Fleet-wide nuclear capacity and the capacity out of service (refuelling, maintenance and other outages), averaged by calendar month.
+    methodology: "Daily fleet-wide values from the EIA Open Data API v2 (nuclear-outages/us-nuclear-outages) averaged by the Atlas to calendar months. Months with fewer than 20 daily values are not published. EIA's unit-level outage series is deliberately not used."
+    limitations: "A monthly mean hides day-to-day variation. Capacity out of service includes planned refuelling outages, which are a normal part of operation, as well as unplanned outages; the data does not distinguish them."
+    coverage: "United States, monthly from January 2007"
+    update_frequency: Daily at source; refreshed in the Atlas on ingestion
+  - slug: ember-global-nuclear
+    source: ember
+    name: Ember national nuclear generation, share and capacity
+    description: Annual nuclear electricity generation, its share of total generation and installed nuclear capacity for countries that have operated nuclear power, with world, EU and OECD totals.
+    methodology: "Downloaded from Ember's yearly global generation file; rows for the 'Nuclear' source kept for listed countries and three aggregates, values stored as published."
+    limitations: "Ember harmonises national statistics from many sources; values for the United States can differ slightly from EIA's series. Capacity definitions vary by country. National totals only."
+    coverage: "Countries listed in the Atlas region registry plus World, EU and OECD; 2000 to the latest Ember release"
+    update_frequency: Annual (Ember Yearly Electricity Data)
+  - slug: bls-qcew-nuclear
+    source: bls-qcew
+    name: BLS QCEW - nuclear electric power generation (NAICS 221113) by state
+    description: Annual average establishments, employment, total wages and average annual pay for NAICS 221113, by state and for the nation, separately for private and federal ownership.
+    methodology: "Annual-average CSV slices from the QCEW Open Data Access service. Ownership kept separate (private; federal government, which includes the Tennessee Valley Authority). Values withheld by BLS (disclosure code N) are stored as missing."
+    limitations: "NAICS 221113 counts establishments classified as nuclear electric power generation. It does not include fuel-cycle, medical, industrial, research or waste activities, and some employees supporting nuclear plants may be classified under other utility codes. Many state cells are withheld for confidentiality."
+    coverage: "United States and states; annual averages for the years retrieved"
+    update_frequency: Quarterly at source; annual averages published about six months after year end
+  - slug: openalex-nuclear-sector-works
+    source: openalex
+    name: OpenAlex research works on nuclear energy, materials and waste
+    description: Bibliographic metadata for highly cited works retrieved with fixed topical queries.
+    methodology: "Ten fixed OpenAlex search queries, ranked by citation count, articles, reviews and book chapters since 2005."
+    limitations: "Automated keyword retrieval; some works are only loosely related. Citation counts change continuously. Inclusion is not an endorsement."
+    coverage: "Global literature, 2005 onward"
+    update_frequency: On ingestion
+
+metrics:
+  - {slug: net-generation, name: Net electricity generation, unit: GWh, domain: production, definition: "Electricity produced by power plants minus the electricity they use themselves, over the period.", methodology: "EIA electric power operational data, all sectors; thousand MWh = GWh.", limitations: "Excludes small-scale solar. Latest year may be preliminary."}
+  - {slug: nuclear-share-of-generation, name: Nuclear share of net generation, unit: percent, domain: production, definition: "Nuclear net generation as a percentage of net generation from all sources in the same state (or the nation) and year.", methodology: "Computed by the Atlas from two published EIA values.", limitations: "A state's generation share is not the share of the electricity its residents use: states trade electricity across the grid."}
+  - {slug: net-summer-capacity, name: Net summer generating capacity, unit: MW, domain: production, definition: "The maximum electrical output generators can supply to the grid under summer peak conditions.", methodology: "EIA State Electricity Profiles, energy source nuclear, all producer types.", limitations: "Lower than nameplate capacity; not a measure of output (see net generation)."}
+  - {slug: fleet-capacity, name: Fleet nuclear capacity (monthly mean), unit: MW, domain: production, definition: "Mean daily nuclear generating capacity of the U.S. fleet over the month, as reported by EIA.", methodology: "Monthly mean of EIA daily fleet-wide values computed by the Atlas.", limitations: "Fleet-wide only; no unit-level information."}
+  - {slug: fleet-outage-capacity, name: Nuclear capacity out of service (monthly mean), unit: MW, domain: production, definition: "Mean daily nuclear capacity unavailable because of planned or unplanned outages over the month.", methodology: "Monthly mean of EIA daily fleet-wide values computed by the Atlas.", limitations: "Does not distinguish planned refuelling outages from unplanned outages."}
+  - {slug: fleet-outage-percent, name: Share of nuclear capacity out of service (monthly mean), unit: percent, domain: production, definition: "Mean daily percentage of U.S. nuclear capacity out of service over the month.", methodology: "Monthly mean of EIA daily percentOutage values computed by the Atlas.", limitations: "Seasonal: refuelling outages are usually scheduled in spring and autumn when electricity demand is lower."}
+  - {slug: international-nuclear-generation, name: Nuclear electricity generation (national), unit: TWh, domain: production, definition: "Annual electricity generated by nuclear power plants in the country or group.", methodology: "Ember yearly data as published.", limitations: "Harmonised by Ember from national sources; may differ slightly from national statistical offices."}
+  - {slug: international-nuclear-share, name: Nuclear share of electricity generation (national), unit: percent, domain: production, definition: "Nuclear generation as a percentage of total electricity generation in the country or group.", methodology: "Ember yearly data as published.", limitations: "Share of generation, not of consumption; countries that import electricity can rely on nuclear power generated elsewhere."}
+  - {slug: international-nuclear-capacity, name: Nuclear generating capacity (national), unit: GW, domain: production, definition: "Installed nuclear generating capacity at the end of the year as reported by Ember.", methodology: "Ember yearly data as published.", limitations: "Capacity definitions (gross or net, year-end or average) vary by country."}
+  - {slug: establishments, name: Establishments, unit: establishments, domain: economic, definition: "Annual average number of establishments (single physical business locations) covered by unemployment insurance, as counted by BLS QCEW.", methodology: "BLS QCEW annual averages.", limitations: "Counts establishments classified in the industry; a large site counts once. Not a count of reactors or plants."}
+  - {slug: employment, name: Employment, unit: employees, domain: economic, definition: "Annual average of monthly employment covered by unemployment insurance (QCEW).", methodology: "BLS QCEW annual averages.", limitations: "Contractors employed by other firms (for example during refuelling outages) are counted in their employer's industry."}
+  - {slug: total-annual-wages, name: Total annual wages, unit: USD, domain: economic, definition: "Total wages paid to covered employees during the year, in current dollars.", methodology: "BLS QCEW annual totals.", limitations: "Not adjusted for inflation."}
+  - {slug: average-annual-pay, name: Average annual pay, unit: USD, domain: economic, definition: "Total annual wages divided by annual average employment, in current dollars.", methodology: "Published by BLS QCEW.", limitations: "Not adjusted for inflation; averages hide the wide range of occupations."}

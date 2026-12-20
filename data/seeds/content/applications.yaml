@@ -1,0 +1,808 @@
+# Applications of radiation and radionuclides. Conceptual descriptions only.
+table: applications
+items:
+- slug: pet-imaging
+  name: Positron emission tomography (PET)
+  category: Diagnostic imaging
+  summary: A diagnostic scan that images how organs and tissues function, using short-lived positron-emitting tracers.
+    It is widely used to stage and monitor cancer and in cardiology and neurology.
+  domain: medicine
+  details:
+    what_it_is: A patient receives a small amount of a radiopharmaceutical, most often a glucose analogue labelled
+      with fluorine-18, that collects where tissue is metabolically active.
+    how_it_works: Positrons emitted by the tracer annihilate with electrons, producing pairs of gamma rays travelling
+      in opposite directions. A ring of detectors records them and a computer reconstructs a 3D image, usually fused
+      with CT or MRI for anatomy.
+    radionuclides_or_sources:
+    - F-18 (fluorodeoxyglucose and other tracers)
+    - Ga-68 (prostate and neuroendocrine tracers)
+    - Rb-82 (cardiac perfusion)
+    benefits:
+    - Finds disease based on function, often before structural change
+    - Guides treatment decisions and monitors response
+    - Pairs with targeted therapies in theranostics
+    radiation_safety: Patient doses are justified and optimised; tracers decay within hours. Staff use shielding,
+      distance and dosimetry under 10 CFR Part 20 and Part 35.
+    regulation:
+    - 10 CFR Part 35 (medical use)
+    - FDA approval of radiopharmaceuticals
+    - State regulation of PET and CT equipment
+    scale_and_access: Short half-lives mean many tracers are made at cyclotrons and delivered regionally by nuclear
+      pharmacies the same day.
+  sources: &id001
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  related:
+  - isotope:f-18
+  - isotope:ga-68
+  - isotope:rb-82
+  - technology:cyclotrons
+  - technology:medical-imaging-systems
+  - facility:nuclear-medicine-department
+  last_verified: '2026-12-20'
+- slug: spect-imaging
+  name: Single-photon emission computed tomography (SPECT)
+  category: Diagnostic imaging
+  summary: 'The workhorse of nuclear medicine: gamma cameras image tracers - most often technetium-99m - to study
+    bone, heart, thyroid, kidneys, brain and other organs.'
+  domain: medicine
+  details:
+    what_it_is: Tens of millions of nuclear medicine procedures are performed worldwide each year, and most use
+      technetium-99m, obtained in hospitals from molybdenum-99 generators.
+    how_it_works: The tracer emits single gamma photons that a rotating gamma camera detects from many angles. Software
+      reconstructs cross-sectional images showing where the tracer collected.
+    radionuclides_or_sources:
+    - Tc-99m (from Mo-99 generators)
+    - I-123 (thyroid)
+    - Tl-201 (cardiac)
+    benefits:
+    - Low-cost, widely available functional imaging
+    - Broad range of procedures from one generator system
+    radiation_safety: Diagnostic doses are small; hospitals manage generators, waste decay-in-storage and staff
+      exposure under NRC or Agreement State licences.
+    regulation:
+    - 10 CFR Part 35
+    - 10 CFR Part 20
+    - FDA approval of radiopharmaceuticals
+    scale_and_access: Dependence on a small number of research reactors for Mo-99 makes supply fragile; see the
+      isotope supply resilience topic.
+  sources:
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  - oecd-nea
+  related:
+  - isotope:tc-99m
+  - isotope:mo-99
+  - isotope:i-123
+  - guidance:isotope-supply-resilience
+  - incident:mo-99-shortage-2009
+  last_verified: '2026-12-20'
+- slug: cardiac-perfusion-imaging
+  name: Myocardial perfusion imaging
+  category: Diagnostic imaging
+  summary: Nuclear imaging of blood flow to the heart muscle at rest and under stress, used to diagnose coronary
+    artery disease and guide treatment.
+  domain: medicine
+  details:
+    what_it_is: One of the most common nuclear medicine procedures, performed with SPECT or PET tracers.
+    how_it_works: Images taken after a tracer is injected at rest and during exercise or drug-induced stress are
+      compared; areas with reduced uptake under stress indicate narrowed arteries.
+    radionuclides_or_sources:
+    - Tc-99m perfusion agents
+    - Tl-201
+    - Rb-82 (PET, generator produced)
+    benefits:
+    - Non-invasive risk assessment
+    - Helps decide who needs invasive procedures
+    radiation_safety: Dose optimisation, including stress-only protocols and PET tracers, reduces patient exposure.
+    regulation:
+    - 10 CFR Part 35
+    - FDA drug and device approvals
+    scale_and_access: Available in hospitals and cardiology practices with nuclear licences.
+  sources: *id001
+  related:
+  - isotope:tc-99m
+  - isotope:tl-201
+  - isotope:rb-82
+  - application:spect-imaging
+  - application:pet-imaging
+  last_verified: '2026-12-20'
+- slug: radioiodine-therapy
+  name: Radioactive iodine therapy
+  category: Therapy
+  summary: 'One of the oldest targeted radiation treatments: iodine-131 taken by mouth is absorbed by thyroid tissue,
+    treating overactive thyroid and thyroid cancer.'
+  domain: medicine
+  details:
+    what_it_is: The thyroid concentrates iodine, so a radioactive form delivers radiation directly to thyroid cells
+      with little effect on the rest of the body.
+    how_it_works: Beta particles from I-131 destroy nearby thyroid tissue; its gamma emission also allows imaging.
+    radionuclides_or_sources:
+    - I-131
+    benefits:
+    - Effective treatment for hyperthyroidism and differentiated thyroid cancer
+    - Avoids or complements surgery
+    radiation_safety: Patients may be released under criteria in 10 CFR 35.75 with written instructions to limit
+      dose to others.
+    regulation:
+    - 10 CFR Part 35
+    - 10 CFR 35.75 (patient release)
+    scale_and_access: Given in hospitals and outpatient clinics; I-131 is reactor-produced.
+  sources: *id001
+  related:
+  - isotope:i-131
+  - guidance:potassium-iodide
+  - guidance:medical-exposure-justification
+  last_verified: '2026-12-20'
+- slug: radioligand-therapy
+  name: Radioligand therapy and theranostics
+  category: Therapy
+  summary: Treatment that attaches a radionuclide to a molecule that seeks out specific cancer cells, paired with
+    a matching diagnostic scan - the 'theranostic' approach.
+  domain: medicine
+  details:
+    what_it_is: Lutetium-177 labelled agents are approved for some neuroendocrine tumours and prostate cancers;
+      this is one of the fastest-growing areas of nuclear medicine.
+    how_it_works: A targeting molecule binds receptors on tumour cells. A Ga-68 or F-18 version is used first to
+      confirm the target with PET; the Lu-177 version then delivers beta radiation to the same cells.
+    radionuclides_or_sources:
+    - Lu-177
+    - Ga-68 (companion diagnostic)
+    benefits:
+    - Treats disease spread through the body
+    - Selects patients most likely to benefit
+    radiation_safety: Patients receive therapy in shielded rooms or outpatient settings with release criteria; waste
+      is held for decay.
+    regulation:
+    - 10 CFR Part 35
+    - FDA approval
+    scale_and_access: Growing demand is driving new production capacity for Lu-177 and other isotopes.
+  sources: *id001
+  related:
+  - isotope:lu-177
+  - isotope:ga-68
+  - org:novartis
+  - application:targeted-alpha-therapy
+  - guidance:isotope-supply-resilience
+  last_verified: '2026-12-20'
+- slug: targeted-alpha-therapy
+  name: Targeted alpha therapy
+  category: Therapy
+  summary: An emerging class of cancer treatment that uses alpha-emitting radionuclides, whose short-range, high-energy
+    particles damage cancer cells while sparing nearby tissue.
+  domain: medicine
+  details:
+    what_it_is: Radium-223 is approved for prostate cancer that has spread to bone; actinium-225 agents are in clinical
+      trials.
+    how_it_works: Alpha particles travel only a few cell diameters, so they deliver intense, localised damage where
+      the carrier molecule concentrates.
+    radionuclides_or_sources:
+    - Ra-223
+    - Ac-225
+    benefits:
+    - Highly potent and localised
+    - Possible option after other treatments fail
+    radiation_safety: Low external radiation but careful contamination control is required when handling.
+    regulation:
+    - 10 CFR Part 35
+    - FDA approval and clinical trial oversight
+    scale_and_access: Supply of Ac-225 is limited and is a DOE Isotope Program priority.
+  sources:
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  - doe-ne
+  related:
+  - isotope:ra-223
+  - isotope:ac-225
+  - application:radioligand-therapy
+  - facility:isotope-production-facility
+  last_verified: '2026-12-20'
+- slug: radioembolization
+  name: Radioembolization (selective internal radiation therapy)
+  category: Therapy
+  summary: Tiny microspheres containing yttrium-90 are delivered through the hepatic artery to treat liver tumours
+    from the inside.
+  domain: medicine
+  details:
+    what_it_is: Liver tumours draw most of their blood supply from the hepatic artery, so microspheres lodge preferentially
+      in tumour vessels.
+    how_it_works: An interventional radiologist guides a catheter to the arteries feeding the tumour and releases
+      the microspheres; Y-90 beta radiation acts over a few millimetres.
+    radionuclides_or_sources:
+    - Y-90
+    benefits:
+    - Treats tumours that cannot be removed surgically
+    - Minimally invasive
+    radiation_safety: Licensed under specific NRC licensing guidance for microsphere brachytherapy.
+    regulation:
+    - 10 CFR 35.1000 (emerging technologies)
+    - FDA device approval
+    scale_and_access: Performed at hospitals with interventional radiology and nuclear medicine programmes.
+  sources: *id001
+  related:
+  - isotope:y-90
+  - application:brachytherapy
+  - regulation:10-cfr-35
+  last_verified: '2026-12-20'
+- slug: brachytherapy
+  name: Brachytherapy
+  category: Therapy
+  summary: Radiation therapy using sealed sources placed inside or next to a tumour, used for prostate, cervical,
+    breast and other cancers.
+  domain: medicine
+  details:
+    what_it_is: Placing the source close to the tumour delivers a high dose there with rapid fall-off in surrounding
+      healthy tissue.
+    how_it_works: Low-dose-rate seeds may be implanted permanently; high-dose-rate systems move a single source
+      temporarily into place by remote afterloading.
+    radionuclides_or_sources:
+    - Ir-192 (high-dose-rate)
+    - I-125 and Pd-103 seeds (low-dose-rate)
+    - Cs-137 (historical)
+    benefits:
+    - Precise dose to the tumour
+    - Short treatment courses for some cancers
+    radiation_safety: High-activity sources require security under 10 CFR Part 37, source accountability and leak
+      testing.
+    regulation:
+    - 10 CFR Part 35
+    - 10 CFR Part 37
+    scale_and_access: Common in cancer centres; sources are periodically replaced and returned to suppliers.
+  sources:
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  - nrc-security
+  related:
+  - isotope:ir-192
+  - regulation:10-cfr-37
+  - facility:radiation-therapy-center
+  - guidance:radioactive-source-security
+  last_verified: '2026-12-20'
+- slug: teletherapy
+  name: External beam radiation therapy
+  category: Therapy
+  summary: Radiation aimed at a tumour from outside the body. Most treatment today uses linear accelerators, which
+    make radiation only when switched on; cobalt-60 units are still used in some places.
+  domain: medicine
+  details:
+    what_it_is: About half of cancer patients receive radiation therapy at some point in their care.
+    how_it_works: Beams are shaped and aimed from many angles so doses overlap on the tumour; imaging and planning
+      software target treatment precisely.
+    radionuclides_or_sources:
+    - Linear accelerators (no radioactive source)
+    - Co-60 (gamma knife and teletherapy units)
+    - Proton therapy accelerators
+    benefits:
+    - Curative and palliative treatment for many cancers
+    - Non-invasive
+    radiation_safety: Co-60 units fall under NRC Part 35 and Part 37 security; linear accelerators are regulated
+      by states and the FDA as radiation-producing machines.
+    regulation:
+    - 10 CFR Part 35
+    - 10 CFR Part 37
+    - State radiation control programmes
+    scale_and_access: Replacing high-activity cobalt and caesium sources with accelerators where practical reduces
+      security risk.
+  sources:
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  - nrc-security
+  related:
+  - technology:linear-accelerators
+  - isotope:co-60
+  - facility:radiation-therapy-center
+  - org:astro
+  - org:aapm
+  last_verified: '2026-12-20'
+- slug: blood-irradiation
+  name: Blood irradiation
+  category: Medical support
+  summary: Irradiating blood products before transfusion prevents a rare but serious complication in vulnerable
+    patients.
+  domain: medicine
+  details:
+    what_it_is: Radiation stops donor white blood cells from multiplying and attacking the recipient (transfusion-associated
+      graft-versus-host disease).
+    how_it_works: Bags of blood are exposed in a self-shielded irradiator; historically these used caesium-137,
+      now increasingly X-ray devices.
+    radionuclides_or_sources:
+    - Cs-137 (legacy)
+    - X-ray irradiators
+    benefits:
+    - Protects immunocompromised patients
+    radiation_safety: Caesium chloride sources are a security concern; federal programmes have supported replacing
+      them with X-ray units.
+    regulation:
+    - 10 CFR Part 37
+    - 10 CFR Part 36 (irradiators)
+    scale_and_access: Found in hospital blood banks and blood centres.
+  sources:
+  - nrc-materials
+  - snmmi
+  - fda-radiation
+  - nnsa
+  related:
+  - isotope:cs-137
+  - guidance:radioactive-source-security
+  - org:nnsa
+  - technology:gamma-irradiators
+  last_verified: '2026-12-20'
+- slug: industrial-radiography
+  name: Industrial radiography
+  category: Non-destructive testing
+  summary: Using gamma sources or X-rays to image welds, castings and structures to find flaws without damaging
+    them, essential for pipelines, pressure vessels and aircraft.
+  domain: industry
+  details:
+    what_it_is: Radiation passes through the object onto film or digital detectors; voids and cracks show as differences
+      in exposure.
+    how_it_works: Portable cameras hold sealed sources that are cranked out to make an exposure and retracted into
+      shielding.
+    radionuclides_or_sources:
+    - Ir-192
+    - Co-60
+    - Se-75
+    - X-ray tubes
+    benefits:
+    - Assures integrity of critical welds and components
+    radiation_safety: Radiography has historically produced a notable share of overexposure events; strict training,
+      surveys, alarming dosimeters and source security are required.
+    regulation:
+    - 10 CFR Part 34
+    - 10 CFR Part 37
+    - 10 CFR Part 71 (transport)
+    scale_and_access: Performed by licensed radiography firms in the field and in fixed facilities.
+  sources: &id002
+  - nrc-materials
+  - iaea
+  related:
+  - isotope:ir-192
+  - technology:radiography-devices
+  - threat:radioactive-source-theft-loss
+  - regulation:10-cfr-37
+  last_verified: '2026-12-20'
+- slug: nuclear-gauges
+  name: Nuclear gauges
+  category: Measurement
+  summary: Devices with small sealed sources that measure density, moisture, thickness or fill level, used in road
+    construction, mining, paper, steel and packaging.
+  domain: industry
+  details:
+    what_it_is: Radiation passing through or scattering from a material changes with its properties, which a detector
+      measures.
+    how_it_works: Portable moisture-density gauges check soil compaction at construction sites; fixed gauges monitor
+      process lines.
+    radionuclides_or_sources:
+    - Cs-137
+    - Am-241/Be
+    - Kr-85
+    - Sr-90
+    benefits:
+    - Fast, non-contact, continuous measurement
+    radiation_safety: Portable gauges are a common source of theft and loss reports; licensees must secure them
+      with two independent physical controls.
+    regulation:
+    - 10 CFR Part 30
+    - 10 CFR Part 31 (general licences)
+    - Agreement State rules
+    scale_and_access: Thousands of licensees use gauges.
+  sources:
+  - nrc-materials
+  - iaea
+  - nrc-event-reports
+  related:
+  - technology:nuclear-gauge-devices
+  - isotope:cs-137
+  - isotope:am-241
+  - threat:radioactive-source-theft-loss
+  last_verified: '2026-12-20'
+- slug: medical-device-sterilization
+  name: Sterilisation of medical devices
+  category: Irradiation
+  summary: A large share of single-use medical devices - syringes, gloves, implants - are sterilised with gamma
+    rays, electron beams or X-rays.
+  domain: industry
+  details:
+    what_it_is: Radiation kills microorganisms in sealed packaging without heat or chemical residues.
+    how_it_works: Pallets of product pass around a shielded source or through a beam; dose is measured to confirm
+      sterility.
+    radionuclides_or_sources:
+    - Co-60
+    - Electron beam accelerators
+    - X-ray
+    benefits:
+    - Penetrates packaging
+    - No residues; product can be used immediately
+    radiation_safety: Large irradiators use thick concrete shielding and interlocks; the public is not exposed.
+    regulation:
+    - 10 CFR Part 36
+    - FDA device rules
+    scale_and_access: Cobalt-60 supply depends on production in power reactors; accelerator alternatives are growing.
+  sources:
+  - nrc-materials
+  - iaea
+  - fda-radiation
+  related:
+  - isotope:co-60
+  - facility:industrial-irradiator
+  - technology:gamma-irradiators
+  last_verified: '2026-12-20'
+- slug: food-irradiation
+  name: Food irradiation
+  category: Irradiation
+  summary: Treating food with ionising radiation to kill pathogens and insects and extend shelf life; the food does
+    not become radioactive.
+  domain: industry
+  details:
+    what_it_is: Approved uses include spices, fresh produce for phytosanitary treatment, meat and poultry.
+    how_it_works: Food is exposed to gamma rays, electron beams or X-rays at controlled doses.
+    radionuclides_or_sources:
+    - Co-60
+    - Electron beams
+    - X-rays
+    benefits:
+    - Reduces foodborne illness
+    - Replaces some chemical fumigants
+    radiation_safety: Irradiated food is labelled in the United States; facilities follow the same irradiator safety
+      rules as other uses.
+    regulation:
+    - FDA food additive rules
+    - USDA rules
+    - 10 CFR Part 36
+    scale_and_access: Used selectively; consumer acceptance varies.
+  sources:
+  - nrc-materials
+  - iaea
+  - fda-radiation
+  related:
+  - facility:industrial-irradiator
+  - isotope:co-60
+  - sector:food-and-agriculture
+  last_verified: '2026-12-20'
+- slug: well-logging
+  name: Well logging
+  category: Measurement
+  summary: Lowering tools with radioactive sources into boreholes to characterise rock formations for oil, gas,
+    water and mineral exploration.
+  domain: industry
+  details:
+    what_it_is: Neutron and gamma measurements reveal porosity, density and rock type.
+    how_it_works: Logging tools combine sources and detectors; data are recorded as the tool moves through the well.
+    radionuclides_or_sources:
+    - Am-241/Be neutron sources
+    - Cs-137
+    - Cf-252
+    benefits:
+    - Informs drilling decisions
+    - Characterises groundwater aquifers
+    radiation_safety: Sources must be retrievable or abandoned under strict rules if lost downhole.
+    regulation:
+    - 10 CFR Part 39
+    scale_and_access: Performed by licensed service companies.
+  sources: *id002
+  related:
+  - isotope:am-241
+  - isotope:cs-137
+  - isotope:cf-252
+  - waste:norm-tenorm
+  last_verified: '2026-12-20'
+- slug: smoke-detectors
+  name: Ionisation smoke detectors
+  category: Consumer products
+  summary: Many household smoke alarms contain a tiny americium-241 source that ionises air; smoke disrupts the
+    current and triggers the alarm.
+  domain: industry
+  details:
+    what_it_is: Alpha particles from Am-241 ionise air in a chamber, allowing a small current to flow between electrodes.
+    how_it_works: Smoke particles absorb ions and reduce the current, which sounds the alarm.
+    radionuclides_or_sources:
+    - Am-241
+    benefits:
+    - Inexpensive, effective fire warning that saves lives
+    radiation_safety: The source is sealed and the external dose is negligible; manufacturers are licensed and consumers
+      are exempt.
+    regulation:
+    - 10 CFR Part 30 exemptions
+    - 10 CFR Part 32
+    scale_and_access: Distributed to the public under an exempt distribution licence.
+  sources:
+  - nrc-materials
+  - epa-radtown
+  related:
+  - isotope:am-241
+  - guidance:natural-background-radiation
+  last_verified: '2026-12-20'
+- slug: tritium-lighting
+  name: Tritium self-luminous lighting
+  category: Consumer and safety products
+  summary: Sealed glass tubes containing tritium gas and phosphor glow without electricity, used in exit signs,
+    watches and instrument dials.
+  domain: industry
+  details:
+    what_it_is: Low-energy beta particles from tritium strike a phosphor coating, which emits light.
+    how_it_works: No power supply is needed, so signs keep working in power outages.
+    radionuclides_or_sources:
+    - H-3
+    benefits:
+    - Reliable emergency signage without power
+    radiation_safety: Exit signs must not be thrown away as ordinary trash; general licensees must account for them
+      and return them for disposal.
+    regulation:
+    - 10 CFR Part 31 (general licence)
+    - 10 CFR Part 32
+    scale_and_access: Widely used in buildings and aircraft.
+  sources:
+  - nrc-materials
+  - epa-radtown
+  related:
+  - isotope:h-3
+  - waste:class-a-llw
+  last_verified: '2026-12-20'
+- slug: sterile-insect-technique
+  name: Sterile insect technique
+  category: Agriculture and health
+  summary: Releasing large numbers of insects sterilised by radiation to suppress pest populations without pesticides.
+  domain: industry
+  details:
+    what_it_is: Sterile males mate with wild females, which then produce no offspring, so the population declines.
+    how_it_works: Insects are reared and irradiated at controlled doses, then released over target areas.
+    radionuclides_or_sources:
+    - Co-60 or Cs-137 irradiators
+    - X-ray irradiators
+    benefits:
+    - Eradicated screwworm from North America
+    - Environmentally friendly pest control
+    radiation_safety: Irradiation takes place in shielded facilities; released insects are not radioactive.
+    regulation:
+    - National agricultural programmes
+    - IAEA/FAO Joint Division guidance
+    scale_and_access: Operated by government agricultural programmes, often with IAEA and FAO support.
+  sources:
+  - iaea
+  related:
+  - sector:food-and-agriculture
+  - org:iaea
+  - technology:gamma-irradiators
+  last_verified: '2026-12-20'
+- slug: neutron-scattering
+  name: Neutron scattering
+  category: Materials science
+  summary: Beams of neutrons from research reactors or accelerators reveal the atomic structure and motion of materials,
+    from batteries to proteins.
+  domain: research
+  details:
+    what_it_is: Neutrons interact with atomic nuclei and magnetic moments, and are sensitive to light elements such
+      as hydrogen and lithium.
+    how_it_works: Scientists measure how neutrons scatter off a sample to infer structure and dynamics; facilities
+      serve thousands of visiting researchers.
+    radionuclides_or_sources:
+    - Research reactors
+    - Spallation neutron sources
+    benefits:
+    - Insights into batteries, magnets, polymers, biology and engineering materials
+    radiation_safety: Facilities are heavily shielded; users receive radiation safety training.
+    regulation:
+    - DOE orders at DOE user facilities
+    - 10 CFR Part 50 for licensed research reactors
+    scale_and_access: DOE national laboratory user facilities offer competitive, peer-reviewed access.
+  sources: &id003
+  - doe-osti
+  - oecd-nea
+  - iaea
+  related:
+  - reactor:research-pool-reactor
+  - org:oak-ridge-national-laboratory
+  - facility:national-laboratory
+  - segment:scientific-research
+  last_verified: '2026-12-20'
+- slug: neutron-activation-analysis
+  name: Neutron activation analysis
+  category: Analytical chemistry
+  summary: A highly sensitive technique that measures trace elements by making a sample briefly radioactive and
+    analysing the gamma rays it emits.
+  domain: research
+  details:
+    what_it_is: Neutrons convert some atoms into radioactive isotopes whose gamma energies identify the elements
+      present.
+    how_it_works: Used in archaeology, forensics, environmental science and materials certification.
+    radionuclides_or_sources:
+    - Research reactor neutrons
+    - Cf-252 sources
+    benefits:
+    - Non-destructive multi-element analysis
+    - Parts-per-billion sensitivity
+    radiation_safety: Activated samples are handled until they decay; most activity is short-lived.
+    regulation:
+    - Research reactor licence conditions
+    scale_and_access: Offered at university and national laboratory research reactors.
+  sources: *id003
+  related:
+  - reactor:research-pool-reactor
+  - facility:research-test-reactor
+  - isotope:cf-252
+  last_verified: '2026-12-20'
+- slug: isotope-production
+  name: Isotope production
+  category: Production
+  summary: Making radioisotopes for medicine, industry and research in reactors and accelerators, then processing
+    them into usable forms.
+  domain: research
+  details:
+    what_it_is: Reactor irradiation adds neutrons to target materials; cyclotrons and linear accelerators bombard
+      targets with charged particles.
+    how_it_works: Targets are irradiated, then chemically processed in hot cells to extract and purify the desired
+      isotope.
+    radionuclides_or_sources:
+    - Research reactors
+    - Cyclotrons
+    - Linear accelerators
+    - Power reactors (Co-60)
+    benefits:
+    - Supplies diagnostics, therapies, sources and research materials
+    radiation_safety: Hot-cell processing and transport of high-activity products require shielding, contamination
+      control and Type B packaging.
+    regulation:
+    - 10 CFR Parts 30, 32, 50 and 71
+    - DOE Isotope Program
+    scale_and_access: Supply chains are global and concentrated; the DOE Isotope Program produces isotopes in short
+      supply.
+  sources:
+  - doe-osti
+  - oecd-nea
+  - iaea
+  - doe-ne
+  related:
+  - facility:isotope-production-facility
+  - material:enriched-stable-isotopes
+  - isotope:mo-99
+  - guidance:isotope-supply-resilience
+  - technology:cyclotrons
+  last_verified: '2026-12-20'
+- slug: materials-irradiation-testing
+  name: Fuel and materials irradiation testing
+  category: Engineering research
+  summary: Exposing fuels and structural materials to intense neutron fields in test reactors to qualify them for
+    current and advanced reactors.
+  domain: research
+  details:
+    what_it_is: Test reactors compress years of power-reactor exposure into shorter periods to see how materials
+      swell, embrittle or release fission products.
+    how_it_works: Specimens are irradiated, then examined in hot cells (post-irradiation examination).
+    radionuclides_or_sources:
+    - Materials test reactors
+    benefits:
+    - Qualifies accident-tolerant and advanced fuels
+    - Supports licence renewal and ageing management
+    radiation_safety: Conducted in national laboratory facilities with extensive controls.
+    regulation:
+    - DOE orders
+    - NRC review of data used in licensing
+    scale_and_access: Limited test reactor capacity worldwide is a constraint for advanced reactor development.
+  sources:
+  - doe-osti
+  - oecd-nea
+  - iaea
+  - doe-ne
+  related:
+  - org:idaho-national-laboratory
+  - technology:accident-tolerant-fuel
+  - material:triso-fuel
+  - safety:aging-management
+  last_verified: '2026-12-20'
+- slug: radiocarbon-dating
+  name: Radiocarbon dating
+  category: Dating and provenance
+  summary: Measuring carbon-14 in once-living material to estimate its age, up to about 50,000 years.
+  domain: research
+  details:
+    what_it_is: Living organisms exchange carbon with the atmosphere; after death, their C-14 decays with a half-life
+      of about 5,700 years.
+    how_it_works: Accelerator mass spectrometry counts C-14 atoms directly in milligram samples; results are calibrated
+      against tree-ring and other records.
+    radionuclides_or_sources:
+    - C-14 (naturally occurring)
+    benefits:
+    - Foundational tool in archaeology, geology and climate science
+    radiation_safety: No radiation hazard to users; the natural C-14 concentration is tiny.
+    regulation:
+    - Not specifically regulated
+    scale_and_access: Offered by university and commercial laboratories.
+  sources:
+  - iaea
+  - epa-radtown
+  related:
+  - isotope:c-14
+  - application:environmental-tracers
+  last_verified: '2026-12-20'
+- slug: environmental-tracers
+  name: Isotope hydrology and environmental tracers
+  category: Earth and environmental science
+  summary: Using natural and introduced isotopes to trace groundwater age, ocean circulation, sediment movement
+    and pollution sources.
+  domain: research
+  details:
+    what_it_is: Isotopes such as tritium, carbon-14 and stable isotopes act as fingerprints and clocks in water
+      and soils.
+    how_it_works: Samples are measured in laboratories to estimate water age, recharge rates and mixing.
+    radionuclides_or_sources:
+    - H-3
+    - C-14
+    - Stable isotopes
+    benefits:
+    - Informs water resource management
+    - Tracks environmental change
+    radiation_safety: Tracer studies use natural or very low levels of radioactivity.
+    regulation:
+    - National and IAEA programmes
+    scale_and_access: The IAEA supports isotope hydrology in many countries.
+  sources:
+  - iaea
+  - epa-radiation
+  related:
+  - isotope:h-3
+  - isotope:c-14
+  - guidance:groundwater-protection
+  last_verified: '2026-12-20'
+- slug: radioisotope-power-systems
+  name: Radioisotope power systems
+  category: Space and remote power
+  summary: Systems that convert heat from the decay of plutonium-238 into electricity, powering spacecraft and rovers
+    where sunlight is weak.
+  domain: energy_space
+  details:
+    what_it_is: Pu-238 produces steady heat for decades; thermocouples convert part of it to electricity.
+    how_it_works: Fuel in robust ceramic form is encased in layers designed to contain it in launch accidents.
+    radionuclides_or_sources:
+    - Pu-238
+    benefits:
+    - Decades-long power for deep-space missions
+    radiation_safety: Launches undergo extensive safety analysis and interagency review.
+    regulation:
+    - DOE production and fuelling
+    - Presidential memorandum on space nuclear systems
+    scale_and_access: DOE has restarted limited domestic Pu-238 production.
+  sources:
+  - doe-ne
+  - iaea
+  related:
+  - isotope:pu-238
+  - org:oak-ridge-national-laboratory
+  - org:idaho-national-laboratory
+  last_verified: '2026-12-20'
+- slug: nuclear-process-heat
+  name: Nuclear process heat and cogeneration
+  category: Energy
+  summary: Using reactor heat directly - not only for electricity - to supply industry, district heating, desalination
+    or hydrogen production.
+  domain: energy_space
+  details:
+    what_it_is: Some advanced reactors operate at higher temperatures suited to industrial processes.
+    how_it_works: Heat is transferred through intermediate loops to an industrial user, separating the reactor from
+      the process.
+    radionuclides_or_sources:
+    - Light-water reactors (lower temperature)
+    - High-temperature gas and molten salt reactors (higher temperature)
+    benefits:
+    - Could decarbonise industrial heat
+    - Improves overall plant efficiency
+    radiation_safety: Co-location raises siting, emergency planning and hazard-interaction questions that regulators
+      are examining.
+    regulation:
+    - 10 CFR Parts 50 and 52
+    - Proposed Part 53
+    scale_and_access: Demonstrations of hydrogen production at operating plants have been supported by DOE.
+  sources:
+  - doe-ne
+  - iaea
+  - oecd-nea
+  related:
+  - technology:nuclear-hydrogen-cogeneration
+  - reactor:htgr
+  - reactor:msr
+  - segment:advanced-reactors
+  last_verified: '2026-12-20'

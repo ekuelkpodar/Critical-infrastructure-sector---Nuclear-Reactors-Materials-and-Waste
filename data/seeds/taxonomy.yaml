@@ -1,0 +1,41 @@
+# NAICS 2022 codes relevant to the Nuclear Reactors, Materials and Waste Sector.
+# Titles from the U.S. Census Bureau NAICS 2022 manual. Only 221113 is a nuclear-specific code; the others
+# contain nuclear activity alongside unrelated activity, so statistics for them are NOT nuclear statistics.
+system: NAICS2022
+industries:
+  - {code: "22", title: Utilities, level: 2}
+  - {code: "2211", title: "Electric Power Generation, Transmission and Distribution", level: 4, parent: "22"}
+  - {code: "221113", title: Nuclear Electric Power Generation, level: 6, parent: "2211",
+     description: "Establishments primarily engaged in operating nuclear electric power generation facilities. This is the only NAICS code dedicated to the nuclear sector and the basis of the BLS QCEW series in this atlas.",
+     examples: [Nuclear power plants operated by utilities and merchant generators]}
+  - {code: "21", title: "Mining, Quarrying, and Oil and Gas Extraction", level: 2}
+  - {code: "212290", title: Other Metal Ore Mining, level: 6, parent: "21",
+     description: "Includes uranium-radium-vanadium ore mining alongside other metal ores.", examples: [Uranium mining and in-situ recovery]}
+  - {code: "31-33", title: Manufacturing, level: 2}
+  - {code: "325180", title: Other Basic Inorganic Chemical Manufacturing, level: 6, parent: "31-33",
+     description: "Includes uranium conversion and enrichment services classified with inorganic chemicals.", examples: [Uranium hexafluoride conversion, Isotope enrichment]}
+  - {code: "325412", title: Pharmaceutical Preparation Manufacturing, level: 6, parent: "31-33",
+     description: "Includes in-vivo diagnostic substances such as radiopharmaceuticals.", examples: [Radiopharmaceutical manufacture]}
+  - {code: "332410", title: Power Boiler and Heat Exchanger Manufacturing, level: 6, parent: "31-33",
+     description: "Includes nuclear reactor steam supply system components and reactor vessels.", examples: [Reactor pressure vessels, Steam generators]}
+  - {code: "334517", title: Irradiation Apparatus Manufacturing, level: 6, parent: "31-33",
+     description: "Includes medical and industrial irradiation equipment.", examples: [Irradiators, Radiation therapy equipment]}
+  - {code: "334519", title: Other Measuring and Controlling Device Manufacturing, level: 6, parent: "31-33",
+     description: "Includes radiation detection and monitoring instruments.", examples: [Radiation detectors and survey meters]}
+  - {code: "54", title: "Professional, Scientific, and Technical Services", level: 2}
+  - {code: "541330", title: Engineering Services, level: 6, parent: "54", examples: [Nuclear engineering and design services]}
+  - {code: "541380", title: Testing Laboratories and Services, level: 6, parent: "54", examples: [Industrial radiography and non-destructive testing]}
+  - {code: "541715", title: "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)", level: 6, parent: "54",
+     examples: [Nuclear research and development]}
+  - {code: "56", title: "Administrative and Support and Waste Management and Remediation Services", level: 2}
+  - {code: "562112", title: Hazardous Waste Collection, level: 6, parent: "56", examples: [Collection of radioactive waste]}
+  - {code: "562211", title: Hazardous Waste Treatment and Disposal, level: 6, parent: "56", examples: [Low-level radioactive waste treatment and disposal]}
+  - {code: "562910", title: Remediation Services, level: 6, parent: "56", examples: [Nuclear site decontamination and remediation]}
+  - {code: "62", title: Health Care and Social Assistance, level: 2}
+  - {code: "621512", title: Diagnostic Imaging Centers, level: 6, parent: "62", examples: [Outpatient PET and SPECT imaging]}
+  - {code: "622110", title: General Medical and Surgical Hospitals, level: 6, parent: "62", examples: [Hospital nuclear medicine and radiation oncology departments]}
+  - {code: "48-49", title: Transportation and Warehousing, level: 2}
+  - {code: "484230", title: "Specialized Freight (except Used Goods) Trucking, Long-Distance", level: 6, parent: "48-49", examples: [Hazardous materials trucking including radioactive shipments]}
+  - {code: "482111", title: Line-Haul Railroads, level: 6, parent: "48-49", examples: [Rail transport of large casks]}
+  - {code: "23", title: Construction, level: 2}
+  - {code: "238910", title: Site Preparation Contractors, level: 6, parent: "23", examples: [Demolition during decommissioning]}

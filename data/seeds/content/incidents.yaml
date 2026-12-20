@@ -1,0 +1,495 @@
+table: incidents
+# Historical nuclear, radiological, supply and cyber events summarised from official investigations and
+# peer-reviewed or official public reporting, as lessons for safety, security and governance.
+# Educational content only; not legal or engineering advice. Facts were checked on 2026-12-20 against the
+# cited sources; anything not established by an official investigation is listed under `unknowns` or marked
+# preliminary or unverified. No attack techniques, exploit details, process parameters or step-by-step causal
+# sequences are given. Plants are named only where official investigations name them.
+sources:
+  - {slug: nrc-bg-three-mile-island, name: "Backgrounder on the Three Mile Island Accident", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-bg-chernobyl, name: "Backgrounder on Chernobyl Nuclear Power Plant Accident", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/chernobyl-bg.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-bg-fire-protection, name: "Backgrounder on Fire Protection for Nuclear Power Plants", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/fire-protection-fs.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-davis-besse-head-page, name: "Davis-Besse Reactor Vessel Head Degradation", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reactors/operating/ops-experience/vessel-head-degradation.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-post-fukushima-enhancements, name: "Plant-Specific Safety Enhancements After Fukushima", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reactors/operating/ops-experience/japan-dashboard.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-in-2003-14, name: "NRC Information Notice 2003-14, Potential Vulnerability of Plant Computer Network to Worm Infection (29 Aug 2003)", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/docs/ML0324/ML032410430.pdf", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-in-2007-15, name: "NRC Information Notice 2007-15, Effects of Ethernet-based, Non-safety Related Controls on the Safe and Continued Operation of Nuclear Power Stations (17 Apr 2007)", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/docs/ML0710/ML071010303.pdf", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: unscear-chernobyl-page, name: "The Chornobyl Accident", publisher: United Nations Scientific Committee on the Effects of Atomic Radiation, url: "https://www.unscear.org/unscear/en/areas-of-work/chernobyl.html", license: UN terms of use, access_method: manual}
+items:
+  - slug: windscale-1957
+    name: Windscale Pile No. 1 fire (1957)
+    category: Reactor accidents
+    summary: A fire in the graphite core of an air-cooled plutonium production reactor at Windscale in north-west England released radioactive material, mainly iodine-131, leading to a temporary ban on milk from the surrounding area.
+    date: "1957-10-10"
+    incident_category: reactor_accident
+    investigation_status: Investigated by a UK government committee of inquiry in 1957; later reassessed by UK authorities and researchers
+    official_url: null
+    details:
+      ines_level: "Level 5 (accident with wider consequences), rated retrospectively"
+      documented_facts:
+        - The fire occurred in October 1957 in Windscale Pile No. 1, a graphite-moderated, air-cooled reactor built for the UK defence programme.
+        - The fire began during a planned operation to release energy stored in the graphite and spread to fuel channels.
+        - The fire was extinguished after several days of effort, ultimately using water.
+        - Filters installed at the top of the cooling stack retained part of the radioactive material.
+        - Milk from farms in the surrounding area was withheld from distribution for several weeks because of iodine-131.
+      consequences: Release of radioactive material to the environment, a temporary milk ban and permanent closure of both Windscale piles.
+      findings:
+        - The inquiry identified weaknesses in instrumentation used to monitor the core during the operation.
+        - The inquiry found that organisation, operating instructions and technical support for the operation were inadequate.
+      unknowns:
+        - Estimates of the long-term health consequences have been revised over time and carry uncertainty.
+      remediation: The piles were shut down permanently. The event contributed to the creation of an independent nuclear safety regulator in the UK and to stronger emphasis on monitoring and operating procedures.
+    lessons:
+      - {lesson: "Operators need reliable instrumentation that shows the true state of the core during unusual operations, not only during normal power operation.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Clear written procedures, adequate staffing and expert technical support are needed before infrequent, higher-risk operations.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Independent safety regulation separated from production pressures strengthens oversight.", kind: safety_lesson, evidence_status: verified}
+    sources: [iaea-ines, world-nuclear-association]
+    related: ["safety:defense-in-depth", "safety:human-performance", "material:nuclear-graphite", "isotope:i-131", "reactor:magnox"]
+    last_verified: 2026-12-20
+
+  - slug: sl-1-1961
+    name: SL-1 reactor accident (1961)
+    category: Reactor accidents
+    summary: A small U.S. Army experimental reactor at the National Reactor Testing Station in Idaho suffered a sudden power excursion and steam explosion during maintenance, killing its three operators.
+    date: "1961-01-03"
+    incident_category: reactor_accident
+    investigation_status: Investigated by the U.S. Atomic Energy Commission and the U.S. Army; reports published in the early 1960s
+    official_url: null
+    details:
+      ines_level: Not rated (predates INES)
+      documented_facts:
+        - The accident occurred on 3 January 1961 at the Stationary Low-Power Reactor Number One (SL-1).
+        - Three military personnel performing maintenance were killed.
+        - Investigators concluded that the reactor went prompt critical when the central control rod was withdrawn well beyond its normal position.
+        - The reactor building contained most of the radioactive material released from the core.
+      consequences: Three deaths, destruction of the reactor and a lengthy cleanup of the site.
+      findings:
+        - The reactor design allowed a single control rod to bring the core to criticality.
+        - Investigators noted problems with control rod sticking, maintenance practices and oversight before the accident.
+      unknowns:
+        - Why the rod was withdrawn so far could not be determined with certainty because there were no surviving witnesses.
+      remediation: Later reactor designs adopted the principle that the reactor must remain shut down even if the most effective control rod is fully withdrawn, together with stronger administrative controls on maintenance.
+    lessons:
+      - {lesson: "Reactor designs should keep the core subcritical even with the single most effective control rod fully withdrawn.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Equipment degradation such as sticking rods should trigger formal evaluation and correction, not workarounds.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Maintenance on safety-significant components needs written procedures, supervision and independent verification.", kind: safety_lesson, evidence_status: verified}
+    sources: [doe-osti, applied-insight-editorial]
+    related: ["safety:criticality-safety", "safety:single-failure-criterion", "safety:corrective-action-program", "material:control-rod-materials", "org:idaho-national-laboratory"]
+    last_verified: 2026-12-20
+
+  - slug: browns-ferry-fire-1975
+    name: Browns Ferry cable fire (1975)
+    category: Reactor accidents
+    summary: A fire in electrical cables at the Browns Ferry Nuclear Plant in Alabama disabled several safety systems at one unit for hours. Operators kept the core cooled with other equipment, and the event reshaped U.S. fire protection rules.
+    date: "1975-03-22"
+    incident_category: equipment_degradation
+    investigation_status: Investigated by the NRC; recommendations published in 1976 led to fire protection rules in 1980
+    official_url: "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/fire-protection-fs.html"
+    details:
+      ines_level: Not rated (predates INES)
+      documented_facts:
+        - The fire started on 22 March 1975 when a worker using a candle flame to check for air leaks ignited flammable sealing material in a cable penetration.
+        - The fire burned for several hours and damaged a large number of electrical cables, including cables for safety systems.
+        - Operators maintained cooling of the reactor core using available equipment, and no radioactive release resulted.
+      consequences: Extensive cable damage, an extended outage and a fundamental reassessment of fire protection at U.S. plants.
+      findings:
+        - Redundant safety system cables were not adequately separated, so one fire could affect multiple trains.
+        - Materials and work practices did not adequately control ignition sources and combustibles.
+      unknowns: []
+      remediation: The NRC issued fire protection requirements (10 CFR 50.48 and Appendix R) in 1980, and later allowed a risk-informed, performance-based alternative.
+    lessons:
+      - {lesson: "Redundant safety trains need physical separation or protection so that a single fire cannot disable them all.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Control of ignition sources and combustible materials is part of nuclear safety, not just industrial safety.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Operators benefit from procedures and training for maintaining core cooling with degraded equipment.", kind: safety_lesson, evidence_status: verified}
+    sources: [nrc-bg-fire-protection, nrc]
+    related: ["safety:redundancy-diversity-independence", "safety:defense-in-depth", "regulation:10-cfr-50", "org:tva", "safety:human-performance"]
+    last_verified: 2026-12-20
+
+  - slug: three-mile-island-1979
+    name: Three Mile Island Unit 2 accident (1979)
+    category: Reactor accidents
+    summary: A combination of equipment malfunction, design-related problems and operator errors led to partial melting of the reactor core at Three Mile Island Unit 2 in Pennsylvania, the most serious accident in U.S. commercial nuclear power history.
+    date: "1979-03-28"
+    incident_category: reactor_accident
+    investigation_status: Investigated by the President's Commission (Kemeny Commission), an NRC special inquiry and others; reports published 1979-1980
+    official_url: "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html"
+    details:
+      ines_level: "Level 5 (accident with wider consequences)"
+      documented_facts:
+        - The accident began on 28 March 1979 at Unit 2 of the Three Mile Island plant.
+        - A relief valve stuck open while instruments led operators to believe it had closed, and operators reduced emergency cooling, contributing to core damage.
+        - About half of the reactor core melted, but the reactor vessel and containment largely held the damaged fuel.
+        - Small releases of radioactive gases occurred. The NRC reports that studies found no detectable health effects on the public.
+      consequences: Permanent shutdown of Unit 2, a long and costly cleanup, loss of public confidence and sweeping regulatory and industry changes.
+      findings:
+        - Investigators found deficiencies in operator training, control room design and human factors, and emergency procedures.
+        - The Kemeny Commission emphasised attitudes and organisational issues across industry and regulator, not only equipment.
+        - Emergency planning and communication with the public were found to be inadequate.
+      unknowns: []
+      remediation: Changes included upgraded operator training and licensing, control room human factors reviews, new emergency planning requirements with a federal role for FEMA, resident inspectors at every plant, and the industry's creation of INPO.
+    lessons:
+      - {lesson: "Control room design and instrumentation must help operators understand the true plant state, especially during transients.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Operating experience from other plants must be collected, analysed and acted on; earlier similar events had not been fully learned from.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Off-site emergency planning and clear public communication are needed before an accident occurs.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Industry self-regulation and peer review, as through INPO, complement government oversight.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [nrc-bg-three-mile-island, nrc]
+    related: ["safety:human-performance", "safety:operating-experience", "guidance:emergency-planning-zones", "org:inpo", "org:fema", "reactor:pwr"]
+    last_verified: 2026-12-20
+
+  - slug: chernobyl-1986
+    name: Chornobyl (Chernobyl) Unit 4 accident (1986)
+    category: Reactor accidents
+    summary: During a test at the Chornobyl plant in the then Soviet Union, a power surge destroyed the Unit 4 RBMK reactor, causing a steam explosion and graphite fire that released large amounts of radioactive material across Europe.
+    date: "1986-04-26"
+    incident_category: reactor_accident
+    investigation_status: Investigated by Soviet authorities and reviewed by the IAEA International Nuclear Safety Advisory Group (INSAG-1, 1986; INSAG-7, 1992); health effects assessed by UNSCEAR
+    official_url: "https://www.unscear.org/unscear/en/areas-of-work/chernobyl.html"
+    details:
+      ines_level: "Level 7 (major accident)"
+      documented_facts:
+        - The accident occurred on 26 April 1986 at Unit 4, an RBMK graphite-moderated, water-cooled reactor.
+        - The reactor was destroyed by a sudden power increase during a test, followed by explosions and a graphite fire.
+        - UNSCEAR reports that two plant workers died on the night of the accident and 28 more died within months from acute radiation syndrome among 134 confirmed cases.
+        - More than 100,000 people were evacuated in 1986, and many more were relocated later.
+        - UNSCEAR reports a substantial increase in thyroid cancer among people exposed as children or adolescents, largely attributed to radioiodine in milk.
+      consequences: Deaths among workers and emergency responders, widespread contamination in Ukraine, Belarus and Russia, long-term relocation, an exclusion zone and major social and economic impacts.
+      findings:
+        - INSAG-7 concluded that reactor design features, including a positive void coefficient and control rod design, combined with operating violations and test planning deficiencies to cause the accident.
+        - INSAG identified weaknesses in safety culture across the operating organisation and the wider system.
+      unknowns:
+        - Estimates of eventual cancer deaths among exposed populations vary widely and remain uncertain.
+      remediation: RBMK reactors were modified to address design weaknesses, a shelter was built over the destroyed unit in 1986 and a New Safe Confinement was moved into place over it in 2016. Internationally, the accident led to new conventions on early notification and assistance, the founding of WANO and wide adoption of the safety culture concept.
+    lessons:
+      - {lesson: "Reactor designs should have inherently stabilising feedback so that power falls, not rises, when conditions degrade.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Safety culture, including a questioning attitude and strict adherence to approved procedures, is as important as engineered barriers.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Tests and unusual operations require independent safety review and must not bypass protective systems.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "International notification, assistance and peer review arrangements help manage accidents with cross-border effects.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [unscear-chernobyl-page, nrc-bg-chernobyl, unscear, iaea]
+    related: ["reactor:rbmk", "safety:safety-culture", "safety:containment-concept", "org:wano", "isotope:cs-137", "regulation:convention-nuclear-safety"]
+    last_verified: 2026-12-20
+
+  - slug: goiania-1987
+    name: Goiânia radiological accident (1987)
+    category: Radiological source incidents
+    summary: A caesium-137 source from a radiotherapy unit left in an abandoned clinic in Goiânia, Brazil, was removed and broken open by people unaware of the hazard, spreading contamination through the city and causing four deaths.
+    date: "1987"
+    incident_category: radiological_source
+    investigation_status: Reviewed by the IAEA with Brazilian authorities; IAEA report published 1988
+    official_url: null
+    details:
+      ines_level: "Level 5 (accident with wider consequences)"
+      documented_facts:
+        - The source was in a teletherapy unit left behind when a private radiotherapy clinic moved.
+        - In September 1987 the unit was taken and the source capsule damaged, and contamination spread through homes and a scrapyard over about two weeks before the hazard was recognised.
+        - The IAEA reports that four people died, and that about 112,000 people were monitored, of whom about 249 were found to be contaminated.
+        - Several homes were demolished and large volumes of radioactive waste were produced during cleanup.
+      consequences: Loss of life, radiation injuries, widespread contamination, a large waste disposal effort and social stigma for affected residents.
+      findings:
+        - Regulatory control of the disused source was lost when the clinic closed.
+        - Members of the public had no way to recognise the hazard, and medical staff initially did not identify radiation injuries.
+      unknowns: []
+      remediation: Brazil strengthened source control, and the accident shaped international guidance on control of radioactive sources, including the later IAEA Code of Conduct on the Safety and Security of Radioactive Sources.
+    lessons:
+      - {lesson: "Regulators and licensees must keep control of high-activity sources from acquisition to final disposal, including when a facility closes.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Medical professionals should be trained to recognise possible radiation injuries so that hidden source accidents are detected early.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Inventories, periodic verification and secure storage of disused sources help prevent orphan sources.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [iaea, iaea-ines]
+    related: ["isotope:cs-137", "application:teletherapy", "guidance:radioactive-source-security", "threat:radioactive-source-theft-loss", "regulation:10-cfr-37", "guidance:medical-radiological-emergencies"]
+    last_verified: 2026-12-20
+
+  - slug: tokaimura-1999
+    name: Tokaimura JCO criticality accident (1999)
+    category: Criticality accidents
+    summary: Workers at a JCO fuel conversion facility in Tokai-mura, Japan, handled uranium solution in a way that departed from approved methods, causing an uncontrolled nuclear chain reaction that killed two workers.
+    date: "1999-09-30"
+    incident_category: criticality
+    investigation_status: Investigated by Japanese authorities; IAEA fact-finding mission report published 1999
+    official_url: null
+    details:
+      ines_level: "Level 4 (accident with local consequences)"
+      documented_facts:
+        - The criticality occurred on 30 September 1999 at a conversion test facility operated by JCO Co. Ltd.
+        - Three workers received high radiation doses; two of them later died.
+        - The chain reaction continued intermittently for many hours before it was stopped.
+        - Nearby residents were evacuated and people in a wider area were advised to stay indoors.
+      consequences: Two worker deaths, exposure of other workers and members of the public at low levels, and revocation of the operator's licence.
+      findings:
+        - Workers used an unapproved procedure that bypassed criticality safety controls built into the licensed process.
+        - Investigators cited inadequate safety culture, training and management, and weaknesses in regulatory oversight.
+      unknowns: []
+      remediation: Japan strengthened inspection of fuel cycle facilities and criticality safety requirements, and the operator lost its licence.
+    lessons:
+      - {lesson: "Criticality safety controls must be built into equipment design where possible, rather than depending only on procedures.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Changes to approved procedures need formal safety review; production pressure must not lead to informal shortcuts.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Regulators should inspect fuel cycle facilities with attention to how work is actually done, not only to documents.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [iaea, iaea-ines]
+    related: ["safety:criticality-safety", "safety:safety-culture", "safety:configuration-management", "fuelcycle:conversion", "facility:conversion-facility"]
+    last_verified: 2026-12-20
+
+  - slug: davis-besse-head-2002
+    name: Davis-Besse reactor vessel head degradation (2002)
+    category: Equipment degradation
+    summary: During a 2002 refuelling outage at the Davis-Besse plant in Ohio, workers found that leaking borated water had corroded a large cavity in the reactor vessel head, leaving only a thin stainless steel liner as the pressure boundary.
+    date: "2002"
+    incident_category: equipment_degradation
+    investigation_status: Investigated by the licensee and the NRC, including an NRC Lessons Learned Task Force (2002); NRC enforcement followed
+    official_url: "https://www.nrc.gov/reactors/operating/ops-experience/vessel-head-degradation.html"
+    details:
+      ines_level: Not stated in the sources reviewed
+      documented_facts:
+        - The degradation was discovered in March 2002 during inspections prompted by cracking found at other plants.
+        - Boric acid from leaking control rod drive mechanism nozzles had corroded the carbon steel vessel head over an extended period.
+        - The plant remained shut down for about two years while the head was replaced and organisational problems were addressed.
+      consequences: An extended outage, head replacement, major NRC enforcement action and industry-wide changes to inspection of vessel heads.
+      findings:
+        - Earlier indications such as boric acid deposits and filter clogging were not fully investigated.
+        - The NRC task force found weaknesses in both licensee and NRC processes for detecting and acting on degradation.
+        - Production priorities were found to have influenced safety decisions.
+      unknowns: []
+      remediation: The NRC issued orders requiring vessel head inspections at pressurised water reactors, revised its oversight processes, and required improvements in the licensee's safety culture before restart.
+    lessons:
+      - {lesson: "Small, persistent anomalies such as boric acid deposits must be fully investigated through the corrective action program.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Safety culture assessments should look for production pressure affecting technical decisions.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Regulators need processes that integrate operating experience and detect slowly developing degradation.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [nrc-davis-besse-head-page, nrc]
+    related: ["safety:aging-management", "safety:corrective-action-program", "safety:safety-culture", "safety:reactor-oversight-process", "reactor:pwr"]
+    last_verified: 2026-12-20
+
+  - slug: davis-besse-slammer-2003
+    name: Davis-Besse plant network worm infection (2003)
+    category: Cyber incidents
+    summary: The SQL Slammer internet worm reached the plant computer network at Davis-Besse, which was already shut down, and made a safety parameter display system and the plant process computer unavailable for several hours.
+    date: "2003-01-25"
+    incident_category: cyber
+    investigation_status: Described by the NRC in Information Notice 2003-14 (August 2003)
+    official_url: "https://www.nrc.gov/docs/ML0324/ML032410430.pdf"
+    details:
+      ines_level: Not rated
+      documented_facts:
+        - The worm entered the site's business network through a contractor's network connection that was not protected by the corporate firewall, and then reached the plant network.
+        - The safety parameter display system and plant process computer became unavailable for several hours; backup indications remained available.
+        - The plant was in an extended shutdown at the time.
+        - A software patch for the vulnerability the worm used had been available months earlier but had not been applied to the affected server.
+      consequences: Temporary loss of monitoring computers; no effect on plant safety was reported because the plant was shut down and other indications were available.
+      findings:
+        - Connections between business and plant networks, and third-party connections, created paths around perimeter defences.
+        - Patch management did not cover all relevant systems.
+      unknowns: []
+      remediation: The NRC shared the event with all reactor licensees. It informed later work that led to the NRC cyber security rule in 2009.
+    lessons:
+      - {lesson: "Map and control every connection between business, vendor and plant networks; a single unmanaged link can bypass perimeter protection.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Apply security patches through a managed process that covers plant-connected systems, with testing appropriate to operational technology.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Keep diverse backup indications so that loss of a monitoring computer does not leave operators without key information.", kind: safety_lesson, evidence_status: verified}
+    sources: [nrc-in-2003-14, nrc-cyber]
+    related: ["control:network-segmentation", "control:patch-management", "control:secure-remote-access", "threat:supply-chain-compromise", "technology:plant-process-computer", "regulation:10-cfr-73-54"]
+    last_verified: 2026-12-20
+
+  - slug: browns-ferry-2006-network
+    name: Browns Ferry Unit 3 manual scram after network traffic overload (2006)
+    category: Cyber incidents
+    summary: Operators manually shut down Browns Ferry Unit 3 after both reactor recirculation pumps were lost. The pumps' variable-frequency drive controllers had stopped responding because of excessive traffic on a plant control network.
+    date: "2006-08-19"
+    incident_category: cyber
+    investigation_status: Described by the NRC in Information Notice 2007-15 (April 2007)
+    official_url: "https://www.nrc.gov/docs/ML0710/ML071010303.pdf"
+    details:
+      ines_level: Not rated
+      documented_facts:
+        - On 19 August 2006 operators manually scrammed Unit 3 following loss of both recirculation pumps.
+        - The NRC reported that the pump drive controllers malfunctioned because of excessive data traffic on the plant's Ethernet-based network.
+        - The event was a malfunction, not a deliberate attack.
+      consequences: A reactor shutdown and recognition that non-safety digital networks can cause plant transients.
+      findings:
+        - Non-safety digital controllers on a shared network were vulnerable to traffic overload from other devices.
+        - Network behaviour had not been fully considered in design and testing of the connected devices.
+      unknowns: []
+      remediation: The NRC alerted licensees to review Ethernet-based non-safety controls for susceptibility to network disturbances.
+    lessons:
+      - {lesson: "Segment control networks and limit what devices share a network so that one malfunction cannot overload critical controllers.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Test digital equipment for resilience to abnormal network conditions before connecting it to plant networks.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Monitor operational network traffic so that abnormal conditions are detected before they affect equipment.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [nrc-in-2007-15, nrc-cyber]
+    related: ["control:network-segmentation", "control:ot-network-monitoring", "technology:programmable-logic-controllers", "technology:distributed-control-system", "org:tva", "reactor:bwr"]
+    last_verified: 2026-12-20
+
+  - slug: hatch-2008-update
+    name: Hatch Unit 2 shutdown after a software update (2008)
+    category: Cyber incidents
+    summary: Hatch Unit 2 in Georgia shut down automatically after a software update on a computer on the business network, which exchanged data with a plant control system, caused data to reset in a way that safety systems interpreted as low reactor water level.
+    date: "2008-03-07"
+    incident_category: cyber
+    investigation_status: Reported as a plant event; details are mainly from public reporting in 2008 rather than a published investigation report
+    official_url: null
+    details:
+      ines_level: Not rated
+      documented_facts:
+        - Unit 2 shut down automatically in March 2008.
+        - Public reporting stated that a software update on a business-network computer that collected data from a plant control system triggered the shutdown when the computer restarted.
+        - The event was not a deliberate attack.
+      consequences: An unplanned shutdown and attention to the risks of two-way connections between business and control networks.
+      findings:
+        - The business-network computer could affect data used by the control system, which was not anticipated by the people performing the update.
+      unknowns:
+        - Detailed technical findings were not published in an official investigation report that was found for this summary.
+      remediation: The licensee reportedly addressed the network connection. The event is widely cited in discussions of change management for connected systems.
+    lessons:
+      - {lesson: "Treat software changes on any system connected to plant controls as plant changes requiring review and testing.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Prefer one-way data flows from control systems to business networks so that business systems cannot affect plant operation.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Maintain an accurate inventory of data connections so that the consequences of changes can be understood.", kind: defensive_recommendation, evidence_status: preliminary}
+    sources: [nrc-event-reports, applied-insight-editorial]
+    related: ["control:one-way-data-transfer", "control:configuration-baselines", "control:critical-digital-asset-inventory", "safety:configuration-management", "org:southern-company"]
+    last_verified: 2026-12-20
+
+  - slug: mo-99-shortage-2009
+    name: Global molybdenum-99 medical isotope shortage (2009-2010)
+    category: Supply disruptions
+    summary: Simultaneous outages at two ageing research reactors, Canada's NRU and the Netherlands' High Flux Reactor, caused a worldwide shortage of molybdenum-99, the parent of technetium-99m used in tens of millions of diagnostic scans each year.
+    date: "2009"
+    incident_category: supply
+    investigation_status: Reviewed by the OECD Nuclear Energy Agency High-Level Group on the Security of Supply of Medical Radioisotopes and by national authorities
+    official_url: null
+    details:
+      ines_level: Not applicable (supply disruption)
+      documented_facts:
+        - The NRU reactor in Canada shut down unexpectedly in May 2009 because of a heavy water leak and did not return to service until August 2010.
+        - The High Flux Reactor in the Netherlands also had extended outages in this period.
+        - Hospitals postponed or substituted procedures because technetium-99m generators were in short supply.
+        - The OECD Nuclear Energy Agency formed a High-Level Group on the Security of Supply of Medical Radioisotopes in 2009.
+      consequences: Delayed diagnoses, use of alternative tests and higher costs for patients and health systems worldwide.
+      findings:
+        - Supply depended on a few old reactors without enough reserve capacity.
+        - Pricing had not covered the full cost of production, discouraging investment in new capacity.
+      unknowns: []
+      remediation: Governments and industry adopted principles such as full cost recovery and outage reserve capacity, invested in new and non-reactor production, and continued conversion from highly enriched to low-enriched uranium targets. In the United States, the American Medical Isotopes Production Act of 2012 supported domestic production. NRU permanently shut down in 2018.
+    lessons:
+      - {lesson: "Critical medical isotope supply needs diverse producers, coordinated maintenance schedules and reserve capacity.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Health systems should have contingency plans, including alternative imaging and generator allocation, for isotope shortages.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Market structures must support investment in reliable production infrastructure.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [oecd-nea, snmmi, nnsa]
+    related: ["isotope:mo-99", "isotope:tc-99m", "guidance:isotope-supply-resilience", "facility:research-test-reactor", "sector:healthcare-and-public-health", "application:spect-imaging"]
+    last_verified: 2026-12-20
+
+  - slug: stuxnet-2010
+    name: Stuxnet malware (discovered 2010)
+    category: Cyber incidents
+    summary: Stuxnet was a sophisticated piece of malware designed to manipulate specific industrial controllers. Security researchers concluded that it targeted uranium enrichment centrifuges in Iran. It showed that cyber attacks can cause physical damage to industrial equipment.
+    date: "2010"
+    incident_category: cyber
+    investigation_status: Analysed publicly by security researchers and government ICS response teams; no official attribution has been confirmed by any government
+    official_url: null
+    details:
+      ines_level: Not applicable
+      documented_facts:
+        - The malware was publicly identified in mid-2010.
+        - U.S. ICS response teams issued advisories on the malware and on affected industrial control software.
+        - The malware could spread through removable media and networks, including into systems not connected to the internet.
+        - It was designed to alter controller behaviour while hiding the changes from operators.
+      consequences: Reported damage to centrifuges and a global rethinking of industrial control system security, including the limits of isolation alone.
+      findings:
+        - Air-gapping alone did not prevent infection, because removable media and engineering workstations provided paths.
+        - Integrity of controller logic and the data shown to operators could not be taken for granted.
+      unknowns:
+        - Responsibility for the malware has been widely reported but not officially confirmed; attribution is treated as unverified.
+        - The precise extent of physical damage has not been officially documented.
+      remediation: Vendors issued fixes and industry and governments expanded ICS security guidance, monitoring and information sharing.
+    lessons:
+      - {lesson: "Control removable media and engineering workstations as carefully as network connections, because isolated systems can still be reached.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Monitor the integrity of controller logic and configurations against known-good baselines.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Use independent, diverse indications of physical process behaviour so that falsified displays can be detected.", kind: defensive_recommendation, evidence_status: verified}
+      - {lesson: "Claims about who was responsible should be treated as unverified unless confirmed by official sources.", kind: defensive_recommendation, evidence_status: unverified}
+    sources: [cisa-ics, mitre-attack-ics]
+    related: ["threat:ot-targeted-malware", "threat:removable-media-malware", "threat:advanced-persistent-threat", "control:removable-media-controls", "control:integrity-monitoring", "fuelcycle:enrichment"]
+    last_verified: 2026-12-20
+
+  - slug: fukushima-daiichi-2011
+    name: Fukushima Daiichi accident (2011)
+    category: Reactor accidents
+    summary: The Great East Japan Earthquake and the tsunami that followed caused a prolonged loss of power and cooling at the Fukushima Daiichi plant, leading to core damage in three reactors, hydrogen explosions and large radioactive releases.
+    date: "2011-03-11"
+    incident_category: reactor_accident
+    investigation_status: Investigated by Japanese government and parliamentary commissions (2012), the IAEA (Director General report, 2015) and others; health effects assessed by UNSCEAR
+    official_url: "https://www.nrc.gov/reactors/operating/ops-experience/japan-dashboard.html"
+    details:
+      ines_level: "Level 7 (major accident)"
+      documented_facts:
+        - The earthquake on 11 March 2011 caused the operating units to shut down automatically, and the tsunami then flooded the site.
+        - Loss of off-site and on-site power disabled cooling, leading to core damage in Units 1 to 3.
+        - Hydrogen explosions damaged reactor buildings at several units.
+        - More than 100,000 people were evacuated from surrounding areas.
+        - UNSCEAR concluded that no adverse health effects among residents have been documented that are directly attributable to radiation exposure from the accident.
+      consequences: Large releases of radioactive material, long-term evacuation and contamination of land, decommissioning expected to take decades, and worldwide safety reviews.
+      findings:
+        - Investigations found that tsunami hazards had been underestimated and that safety measures had not been updated with new information.
+        - Japan's parliamentary commission concluded that the accident was preventable and resulted from failures by the operator, regulators and government.
+        - Preparations for prolonged station blackout and multi-unit events were inadequate.
+      unknowns:
+        - Detailed conditions inside the damaged reactors are still being investigated during decommissioning.
+      remediation: Japan created a new independent regulator. In the United States, the NRC required mitigation strategies for beyond-design-basis events, spent fuel pool instrumentation and other enhancements, later codified in 10 CFR 50.155 (2019). Internationally, stress tests and the Vienna Declaration on Nuclear Safety followed.
+    lessons:
+      - {lesson: "Natural hazard assessments must be revisited as new evidence emerges, and plants upgraded accordingly.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Plants need diverse and flexible coping capability, including portable equipment, for extended loss of power affecting several units.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Regulators must be independent and willing to require upgrades when hazards are better understood.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Emergency plans should address evacuation of vulnerable populations and long-term recovery, not only the acute phase.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [nrc-post-fukushima-enhancements, iaea, unscear]
+    related: ["threat:natural-hazards", "threat:loss-of-offsite-power", "guidance:diverse-flexible-coping", "safety:severe-accident-management", "safety:decay-heat-removal", "guidance:recovery-and-reentry"]
+    last_verified: 2026-12-20
+
+  - slug: wipp-2014
+    name: Waste Isolation Pilot Plant fire and radiological release (2014)
+    category: Waste facility incidents
+    summary: In February 2014 the U.S. deep geologic repository for defence transuranic waste in New Mexico had an underground vehicle fire and, nine days later, an unrelated release of radioactive material from a waste drum. Disposal operations stopped for nearly three years.
+    date: "2014-02-14"
+    incident_category: waste_facility
+    investigation_status: Investigated by DOE Accident Investigation Boards; reports published in 2014 and 2015
+    official_url: null
+    details:
+      ines_level: Not stated in the sources reviewed
+      documented_facts:
+        - On 5 February 2014 a salt haul truck caught fire underground; workers were evacuated and some were treated for smoke inhalation.
+        - On 14 February 2014 a drum of transuranic waste breached underground, releasing radioactive material; a small amount reached the surface.
+        - Investigators traced the breach to a chemical reaction within the drum's contents, linked to the choice of absorbent material during packaging at another DOE site.
+        - Some workers had small, detectable internal contamination.
+        - Waste emplacement resumed in January 2017.
+      consequences: Contamination of parts of the underground, a long shutdown, costly recovery and delays to cleanup programmes across the DOE complex.
+      findings:
+        - Investigators identified weaknesses in safety culture, maintenance, emergency response and oversight at the facility.
+        - Waste characterisation and packaging controls at the generator site did not prevent incompatible materials being combined.
+      unknowns: []
+      remediation: DOE and its contractors implemented corrective actions on waste acceptance, chemical compatibility reviews, maintenance, emergency management and ventilation before resuming operations.
+    lessons:
+      - {lesson: "Waste acceptance must verify chemical compatibility of contents, and changes to packaging materials need formal review.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Routine maintenance and fire prevention underground are safety-significant at waste facilities.", kind: safety_lesson, evidence_status: verified}
+      - {lesson: "Emergency response and filtration systems should be tested and ready for radiological events, even when such events are considered unlikely.", kind: defensive_recommendation, evidence_status: verified}
+    sources: [doe-em, nwtrb, gao]
+    related: ["waste:transuranic-waste", "facility:geologic-repository", "regulation:40-cfr-191", "org:doe-em", "org:los-alamos-national-laboratory", "safety:safety-culture"]
+    last_verified: 2026-12-20
+
+  - slug: khnp-2014
+    name: Korea Hydro & Nuclear Power data leak and threats (2014)
+    category: Cyber incidents
+    summary: In December 2014 an attacker posted internal documents and employee data stolen from Korea Hydro & Nuclear Power online and made threats against its plants. The company and the government said reactor control systems were not affected.
+    date: "2014"
+    incident_category: cyber
+    investigation_status: Investigated by South Korean authorities, who publicly attributed the intrusion in 2015; attribution has not been independently verified
+    official_url: null
+    details:
+      ines_level: Not applicable
+      documented_facts:
+        - Internal documents and employee information were published online in several releases in December 2014.
+        - The person or group behind the releases demanded shutdowns of reactors and made threats.
+        - KHNP and South Korean officials stated that control systems were separate from the affected business networks and were not compromised.
+        - KHNP conducted drills and increased security measures in response.
+      consequences: Loss of sensitive business information, public concern and costly response, without reported effects on plant operation.
+      findings:
+        - South Korean investigators reported that the intrusion involved phishing emails sent to employees.
+      unknowns:
+        - Attribution stated by South Korean authorities has not been independently verified.
+        - The full extent of data accessed has not been published.
+      remediation: KHNP strengthened information security, and the case prompted broader attention to protecting nuclear information and to public communication during cyber incidents.
+    lessons:
+      - {lesson: "Phishing awareness training and email protections are essential for nuclear operators, whose business data can itself be sensitive.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Separation between business and control networks limits the operational impact of business network compromises.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Crisis communication plans should address leaks and threats designed to cause public alarm.", kind: defensive_recommendation, evidence_status: preliminary}
+      - {lesson: "Public attributions should be treated as unverified unless independently confirmed.", kind: defensive_recommendation, evidence_status: unverified}
+    sources: [applied-insight-editorial, cisa-ics]
+    related: ["threat:phishing-social-engineering", "threat:data-theft-ip", "threat:disinformation", "control:workforce-training", "control:incident-response-plan", "control:network-segmentation"]
+    last_verified: 2026-12-20
