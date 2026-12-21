@@ -1,0 +1,1113 @@
+table: regulatory_documents
+# Laws, regulations, guidance and international instruments for the Nuclear Reactors, Materials and Waste Sector.
+# Educational summaries written in plain language for this Atlas. Nothing here is legal advice and nothing
+# reproduces the official text. Statuses were checked against official pages (eCFR, Federal Register, GovInfo,
+# U.S. Code, NRC) on 2026-12-20. Rules, guidance and policy change; always confirm against the official source
+# and with qualified counsel before relying on any provision. No safeguards information, design-basis-threat
+# detail or security-sensitive content is included.
+sources:
+  - {slug: nrc-governing-laws-page, name: "NRC Governing Legislation", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/about-nrc/governing-laws.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-hlw-disposal-page, name: "NRC High-Level Waste Disposal", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/waste/hlw-disposal.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-llw-disposal-page, name: "NRC Low-Level Waste Disposal", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/waste/llw-disposal.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-spent-fuel-storage-page, name: "NRC Storage of Spent Nuclear Fuel", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/waste/spent-fuel-storage.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-materials-transportation-page, name: "NRC Materials Transportation", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/materials/transportation.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-medical-uses-page, name: "NRC Medical Uses of Nuclear Materials", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/materials/miau/med-use.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-cybersecurity-page, name: "NRC Cybersecurity", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/security/cybersecurity.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nrc-part-53-page, name: "Part 53 - Risk-Informed, Technology-Inclusive Regulatory Framework for Commercial Nuclear Plants", publisher: U.S. Nuclear Regulatory Commission, url: "https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53.html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-part-53-proposed-2024, name: "Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors (proposed rule, 31 Oct 2024)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2024/10/31/2024-23434/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-part-53-final-2026, name: "Risk-Informed, Technology-Inclusive Regulatory Framework for Advanced Reactors (final rule, 30 Mar 2026)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2026/03/30/2026-06048/risk-informed-technology-inclusive-regulatory-framework-for-advanced-reactors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-power-reactor-security-2009, name: "Power Reactor Security Requirements (final rule, 27 Mar 2009)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2009/03/27/E9-6102/power-reactor-security-requirements", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-cyber-event-notifications-2015, name: "Cyber Security Event Notifications (final rule, 2 Nov 2015)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2015/11/02/2015-27855/cyber-security-event-notifications", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-rg-5-71-rev1, name: "Regulatory Guide 5.71 Revision 1, Cyber Security Programs for Nuclear Power Reactors (notice of issuance, 13 Feb 2023)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2023/02/13/2023-02941/cyber-security-programs-for-nuclear-power-reactors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-part-37-2013, name: "Physical Protection of Byproduct Material (final rule, 19 Mar 2013)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2013/03/19/2013-05895/physical-protection-of-byproduct-material", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-part-35-2018, name: "Medical Use of Byproduct Material - Medical Event Definitions, Training and Experience (final rule, 16 Jul 2018)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2018/07/16/2018-14852/medical-use-of-byproduct-material-medical-event-definitions-training-and-experience-and-clarifying", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-part-52-2007, name: "Licenses, Certifications, and Approvals for Nuclear Power Plants (final rule, 28 Aug 2007)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2007/08/28/07-3861/licenses-certifications-and-approvals-for-nuclear-power-plants", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-mitigation-bdbe-2019, name: "Mitigation of Beyond-Design-Basis Events (final rule, 9 Aug 2019)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2019/08/09/2019-16600/mitigation-of-beyond-design-basis-events", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-modernizing-security-2026, name: "Modernizing Security Requirements (proposed rule, 26 Jun 2026)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2026/06/26/2026-12989/modernizing-security-requirements", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-radiation-protection-2026, name: "Reforming and Modernizing the NRC's Radiation Protection Framework (proposed rule, 15 Jul 2026)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2026/07/15/2026-14208/reforming-and-modernizing-the-nrcs-radiation-protection-framework", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-materials-licensing-2026, name: "Modernizing Materials Licensing (proposed rule, 24 Jun 2026)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2026/06/24/2026-12702/modernizing-materials-licensing", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-nrc-sunset-rule-2025, name: "The Sunset Rule (direct final rule, 3 Dec 2025)", publisher: Federal Register / U.S. Nuclear Regulatory Commission, url: "https://www.federalregister.gov/documents/2025/12/03/2025-21784/the-sunset-rule", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-eo-14299, name: "Executive Order 14299, Deploying Advanced Nuclear Reactor Technologies for National Security", publisher: Federal Register / Executive Office of the President, url: "https://www.federalregister.gov/documents/2025/05/29/2025-09796/deploying-advanced-nuclear-reactor-technologies-for-national-security", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-eo-14300, name: "Executive Order 14300, Ordering the Reform of the Nuclear Regulatory Commission", publisher: Federal Register / Executive Office of the President, url: "https://www.federalregister.gov/documents/2025/05/29/2025-09798/ordering-the-reform-of-the-nuclear-regulatory-commission", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-eo-14301, name: "Executive Order 14301, Reforming Nuclear Reactor Testing at the Department of Energy", publisher: Federal Register / Executive Office of the President, url: "https://www.federalregister.gov/documents/2025/05/29/2025-09799/reforming-nuclear-reactor-testing-at-the-department-of-energy", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fr-eo-14302, name: "Executive Order 14302, Reinvigorating the Nuclear Industrial Base", publisher: Federal Register / Executive Office of the President, url: "https://www.federalregister.gov/documents/2025/05/29/2025-09801/reinvigorating-the-nuclear-industrial-base", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: govinfo-pl-118-62, name: "Public Law 118-62, Prohibiting Russian Uranium Imports Act", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/app/details/PLAW-118publ62", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: govinfo-pl-118-67, name: "Public Law 118-67 (Division B, ADVANCE Act of 2024)", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/app/details/PLAW-118publ67", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: govinfo-pl-117-169, name: "Public Law 117-169 (Inflation Reduction Act of 2022)", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/app/details/PLAW-117publ169", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: govinfo-pl-119-21, name: "Public Law 119-21 (reconciliation act of 4 July 2025)", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/app/details/PLAW-119publ21", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-26-45u, name: "26 U.S.C. 45U, Zero-emission nuclear power production credit", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/link/uscode/26/45U?link-type=html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: uscode-42-2210, name: "42 U.S.C. 2210, Indemnification and limitation of liability (Price-Anderson)", publisher: U.S. Government Publishing Office (GovInfo), url: "https://www.govinfo.gov/link/uscode/42/2210?link-type=html", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: iec-62645-2019, name: "IEC 62645:2019 publication page", publisher: International Electrotechnical Commission, url: "https://webstore.iec.ch/en/publication/32904", license: Copyrighted standard (summarised only), access_method: manual}
+items:
+  # ------------------------------------------------------------------ laws
+  - slug: atomic-energy-act
+    name: Atomic Energy Act of 1954
+    category: Federal law
+    summary: The foundational U.S. law for civilian and defense uses of nuclear material. It allows private ownership and licensing of nuclear facilities and materials and gives the federal government authority to set safety and security requirements.
+    issuing_authority: U.S. Congress (administered by the NRC and the Department of Energy)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1954-08-30"
+    revision_date: null
+    effective_date: "1954-08-30"
+    legal_status: "In force as amended many times. Codified at 42 U.S.C. 2011 and following. Status as verified 2026-12-20; amendments continue, so check the current U.S. Code."
+    official_url: "https://www.nrc.gov/about-nrc/governing-laws.html"
+    versions:
+      - {label: Atomic Energy Act of 1946, date: "1946", change_summary: "Created the civilian Atomic Energy Commission and placed nuclear technology under strict government control."}
+      - {label: Atomic Energy Act of 1954, date: "1954-08-30", change_summary: "Opened nuclear technology to private industry under federal licensing, enabling commercial nuclear power."}
+      - {label: Price-Anderson amendments, date: "1957-09-02", change_summary: "Added the nuclear liability and indemnification framework as section 170."}
+      - {label: Energy Reorganization Act, date: "1974-10-11", change_summary: "Split the Atomic Energy Commission's functions between a new independent regulator (NRC) and a development agency."}
+    details:
+      scope: Licensing of reactors and of source, byproduct and special nuclear material; federal authority over nuclear safety, common defense and security; export controls; the Agreement State program; and liability provisions.
+      applicability: Applies to anyone possessing, using or transferring licensed nuclear material or operating production and utilization facilities in the United States. Section 274 lets states take over certain materials regulation through agreements with the NRC.
+      relevant_controls:
+        - Licensing and inspection by the regulator
+        - Radiation protection and safety programs
+        - Physical protection and material control and accounting
+        - Export and import controls
+    sources: [nrc-governing-laws-page, nrc]
+    related: ["org:nrc", "org:doe", "regulation:energy-reorganization-act", "regulation:price-anderson-act", "regulation:10-cfr-50", "org:organization-of-agreement-states"]
+    last_verified: 2026-12-20
+
+  - slug: energy-reorganization-act
+    name: Energy Reorganization Act of 1974
+    category: Federal law
+    summary: Abolished the Atomic Energy Commission and created the Nuclear Regulatory Commission as an independent safety regulator, separating regulation from promotion of nuclear energy.
+    issuing_authority: U.S. Congress
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1974-10-11"
+    revision_date: null
+    effective_date: "1975-01-19"
+    legal_status: "In force as amended. Status as verified 2026-12-20; check the current U.S. Code for later amendments."
+    official_url: "https://www.nrc.gov/about-nrc/governing-laws.html"
+    versions:
+      - {label: Act signed, date: "1974-10-11", change_summary: "Created the NRC and the Energy Research and Development Administration from the former Atomic Energy Commission."}
+      - {label: NRC begins operations, date: "1975-01-19", change_summary: "The NRC took over the licensing and regulatory functions of the Atomic Energy Commission."}
+      - {label: Employee protection added, date: "1978", change_summary: "Amendments added protections for workers who raise nuclear safety concerns (now section 211)."}
+    details:
+      scope: Organization of federal nuclear regulation, the NRC's structure as a five-member commission, and protections for employees who report safety concerns.
+      applicability: Governs the NRC itself and gives protections to employees of NRC licensees and contractors who raise safety issues.
+      relevant_controls:
+        - Independent regulatory oversight
+        - Employee concerns and whistleblower protection programs
+        - Safety-conscious work environment
+    sources: [nrc-governing-laws-page, nrc]
+    related: ["org:nrc", "regulation:atomic-energy-act", "safety:safety-culture", "safety:corrective-action-program"]
+    last_verified: 2026-12-20
+
+  - slug: nwpa
+    name: Nuclear Waste Policy Act of 1982
+    category: Federal law
+    summary: Sets national policy for permanent disposal of spent nuclear fuel and high-level waste in deep geologic repositories, makes the federal government responsible for disposal and created the Nuclear Waste Fund paid by nuclear electricity customers.
+    issuing_authority: U.S. Congress (administered by DOE, with NRC licensing and EPA standards)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1983-01-07"
+    revision_date: "1987"
+    effective_date: "1983-01-07"
+    legal_status: "In force. The 1987 amendments name Yucca Mountain, Nevada as the only site to be characterized. DOE filed a license application in 2008, but NRC review was suspended for lack of appropriations and no repository has been licensed. The Nuclear Waste Fund fee has been set to zero since 2014. Status as verified 2026-12-20; check NRC and DOE for later developments."
+    official_url: "https://www.nrc.gov/waste/hlw-disposal.html"
+    versions:
+      - {label: Act signed, date: "1983-01-07", change_summary: "Established the federal disposal program, siting process, Nuclear Waste Fund and standard contracts with reactor owners."}
+      - {label: 1987 amendments, date: "1987", change_summary: "Directed DOE to characterize only Yucca Mountain and created the Nuclear Waste Technical Review Board."}
+      - {label: Site approval, date: "2002", change_summary: "Congress approved the Yucca Mountain site for development of a repository, allowing a license application."}
+      - {label: License application, date: "2008", change_summary: "DOE submitted a construction authorization application to the NRC; review was later suspended."}
+      - {label: Fee set to zero, date: "2014", change_summary: "Following a court decision, the Nuclear Waste Fund fee collected from utilities was reduced to zero."}
+    details:
+      scope: Disposal of commercial spent fuel and high-level waste, monitored retrievable storage, the Nuclear Waste Fund, and the roles of DOE, NRC and EPA.
+      applicability: Applies to DOE as the disposal agency, to reactor owners through their standard disposal contracts, and to the NRC and EPA as regulator and standard setter.
+      relevant_controls:
+        - Long-term safety standards for repositories
+        - Independent technical review
+        - Public and state participation in siting
+    sources: [nrc-hlw-disposal-page, nrc-governing-laws-page, nwtrb]
+    related: ["org:doe", "org:nwtrb", "waste:spent-nuclear-fuel", "guidance:nuclear-waste-fund", "guidance:deep-geologic-repository-concept", "REGULATED_BY regulation:10-cfr-63"]
+    last_verified: 2026-12-20
+
+  - slug: llrwpa
+    name: Low-Level Radioactive Waste Policy Act (as amended)
+    category: Federal law
+    summary: Makes each state responsible for disposal capacity for commercial low-level radioactive waste generated within its borders and encourages states to form regional compacts to share disposal facilities.
+    issuing_authority: U.S. Congress
+    jurisdiction: United States (federal and state)
+    doc_type: law
+    publication_date: "1980-12-22"
+    revision_date: "1986"
+    effective_date: null
+    legal_status: "In force as amended in 1985. A 1992 Supreme Court decision (New York v. United States) struck down the provision that would have forced states to take title to waste. Status as verified 2026-12-20."
+    official_url: "https://www.nrc.gov/waste/llw-disposal.html"
+    versions:
+      - {label: Original act, date: "1980-12-22", change_summary: "Made states responsible for low-level waste disposal and authorized interstate compacts with congressional consent."}
+      - {label: Low-Level Radioactive Waste Policy Amendments Act of 1985, date: "1986", change_summary: "Set milestones and incentives for states and compacts to develop disposal capacity."}
+      - {label: New York v. United States, date: "1992", change_summary: "Supreme Court invalidated the take-title provision; the rest of the framework remained."}
+    details:
+      scope: Commercial low-level radioactive waste from reactors, hospitals, universities and industry, excluding federal defense waste and greater-than-Class-C waste, which are federal responsibilities.
+      applicability: Applies to states and compacts, and indirectly to generators whose access to disposal sites depends on compact membership.
+      relevant_controls:
+        - Waste classification and manifesting
+        - Waste minimization by generators
+        - Compact and state disposal agreements
+    sources: [nrc-llw-disposal-page, nrc-governing-laws-page]
+    related: ["guidance:llw-compacts", "waste:class-a-llw", "waste:class-c-llw", "regulation:10-cfr-61", "facility:llw-disposal-facility"]
+    last_verified: 2026-12-20
+
+  - slug: price-anderson-act
+    name: Price-Anderson Nuclear Industries Indemnity Act
+    category: Federal law
+    summary: Provides a framework for compensating the public after a nuclear incident. Reactor licensees carry primary insurance and share a second, industry-wide layer of coverage, and DOE indemnifies its contractors.
+    issuing_authority: U.S. Congress (administered by the NRC and DOE)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1957-09-02"
+    revision_date: "2024"
+    effective_date: "1957-09-02"
+    legal_status: "In force as section 170 of the Atomic Energy Act (42 U.S.C. 2210). Public Law 118-47 (2024) extended the indemnification authority through 31 December 2065. Status as verified 2026-12-20 against the U.S. Code."
+    official_url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section2210"
+    versions:
+      - {label: Original act, date: "1957-09-02", change_summary: "Created the nuclear liability and government indemnity system to encourage private investment while protecting the public."}
+      - {label: Price-Anderson Amendments Act of 1988, date: "1988-08-20", change_summary: "Extended the act and expanded coverage and the industry retrospective premium system."}
+      - {label: Energy Policy Act of 2005, date: "2005-08-08", change_summary: "Extended coverage to 31 December 2025 and updated amounts."}
+      - {label: Extension in Public Law 118-47, date: "2024", change_summary: "Extended the authority to 31 December 2065 and updated certain amounts."}
+    details:
+      scope: Public liability from nuclear incidents at licensed facilities and DOE contractor activities, financial protection requirements and claims procedures.
+      applicability: Applies to NRC licensees required to maintain financial protection (notably power reactors) and to DOE contractors covered by indemnity agreements.
+      relevant_controls:
+        - Financial protection and insurance
+        - Emergency planning that supports orderly claims and compensation
+    sources: [uscode-42-2210, nrc-governing-laws-page]
+    related: ["BELONGS_TO regulation:atomic-energy-act", "org:nrc", "org:doe", "segment:civilian-nuclear-power"]
+    last_verified: 2026-12-20
+
+  - slug: umtrca
+    name: Uranium Mill Tailings Radiation Control Act of 1978
+    category: Federal law
+    summary: Addresses the radiological hazards of uranium mill tailings. It directed cleanup of abandoned mill sites and brought tailings at active mills under NRC or Agreement State licensing.
+    issuing_authority: U.S. Congress (administered by DOE, NRC and EPA)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "1978-11-08"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force as amended. EPA sets the environmental standards, DOE manages long-term stewardship of remediated sites, and the NRC licenses active sites. In September 2026 the NRC proposed rules on monitoring at uranium in situ recovery facilities; check the Federal Register for outcome. Status as verified 2026-12-20."
+    official_url: "https://www.nrc.gov/about-nrc/governing-laws.html"
+    versions:
+      - {label: Act signed, date: "1978-11-08", change_summary: "Title I covered remediation of inactive processing sites; Title II covered tailings at licensed active sites."}
+      - {label: EPA tailings standards, date: "1983", change_summary: "EPA issued health and environmental standards for uranium and thorium mill tailings (40 CFR Part 192), implemented by DOE and the NRC."}
+    details:
+      scope: Uranium and thorium mill tailings, remediation of legacy sites and nearby properties, and long-term custody of disposal cells.
+      applicability: Applies to licensed uranium recovery operations and to federal remediation and stewardship programs for legacy sites.
+      relevant_controls:
+        - Tailings containment and radon control
+        - Groundwater protection and monitoring
+        - Long-term surveillance and stewardship
+    sources: [nrc-governing-laws-page, epa-radiation, nrc]
+    related: ["waste:mill-tailings", "fuelcycle:mining-and-milling", "guidance:uranium-mining-legacy", "org:epa", "facility:uranium-mine-mill"]
+    last_verified: 2026-12-20
+
+  - slug: advance-act-2024
+    name: ADVANCE Act of 2024
+    category: Federal law
+    summary: The Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy Act directs the NRC to modernize licensing for advanced reactors, reduce certain application fees, improve timeliness and update its mission statement, among other measures.
+    issuing_authority: U.S. Congress
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2024-07-09"
+    revision_date: null
+    effective_date: "2024-07-09"
+    legal_status: "Enacted 9 July 2024 as Division B of Public Law 118-67. Implementation is ongoing through NRC rulemakings, guidance and reports; in 2026 the NRC issued final rules on mandatory hearings and contested adjudications citing the act. Status as verified 2026-12-20; check the NRC for implementation progress."
+    official_url: "https://www.govinfo.gov/app/details/PLAW-118publ67"
+    versions:
+      - {label: Enacted, date: "2024-07-09", change_summary: "Signed as part of S. 870, which also reauthorized federal fire programs."}
+      - {label: NRC implementing rules, date: "2026", change_summary: "NRC procedural rules on mandatory hearings (April 2026) and contested adjudications (November 2026) responded to the act and to Executive Order 14300."}
+    details:
+      scope: Advanced reactor application fees and prizes, licensing timeliness and performance metrics, microreactor and brownfield siting considerations, fusion regulation, environmental review modernization, foreign ownership, workforce and international nuclear export leadership.
+      applicability: Directs the NRC and DOE; affects applicants and licensees through resulting NRC rules, fees and guidance.
+      relevant_controls:
+        - Risk-informed, performance-based licensing
+        - Regulatory timeliness metrics
+        - Workforce development
+    sources: [govinfo-pl-118-67, federal-register, nrc]
+    related: ["org:nrc", "regulation:10-cfr-53", "segment:advanced-reactors", "reactor:microreactor", "regulation:executive-orders-2025-nuclear"]
+    last_verified: 2026-12-20
+
+  - slug: russian-uranium-import-ban
+    name: Prohibiting Russian Uranium Imports Act
+    category: Federal law
+    summary: Bans imports of unirradiated low-enriched uranium produced in Russia, with a limited waiver process, to reduce U.S. dependence on Russian enrichment services.
+    issuing_authority: U.S. Congress (waivers administered by the Department of Energy)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2024-05-13"
+    revision_date: null
+    effective_date: "2024-08-11"
+    legal_status: "Enacted 13 May 2024 as Public Law 118-62. The prohibition began 90 days after enactment. DOE may issue waivers, which must end no later than 1 January 2028, and the prohibition terminates on 31 December 2040. Status as verified 2026-12-20; check DOE for current waiver decisions and any later trade measures."
+    official_url: "https://www.govinfo.gov/app/details/PLAW-118publ62"
+    versions:
+      - {label: Enacted, date: "2024-05-13", change_summary: "Prohibited imports of Russian unirradiated low-enriched uranium, with a DOE waiver process, and made previously appropriated funds available for domestic fuel supply programs."}
+      - {label: Prohibition begins, date: "2024-08-11", change_summary: "The import ban took effect 90 days after enactment."}
+      - {label: Waiver authority ends, date: "2028-01-01", change_summary: "Latest date on which any waiver may remain in effect (scheduled)."}
+    details:
+      scope: Imports of unirradiated low-enriched uranium produced in Russia or by a Russian entity.
+      applicability: Applies to importers and U.S. utilities that buy enrichment services or enriched uranium product.
+      relevant_controls:
+        - Supplier diversification and fuel supply planning
+        - Supply chain due diligence
+    sources: [govinfo-pl-118-62, doe-ne]
+    related: ["fuelcycle:enrichment", "guidance:fuel-supply-security", "material:low-enriched-uranium", "material:haleu", "org:doe"]
+    last_verified: 2026-12-20
+
+  - slug: ira-45u
+    name: Zero-emission nuclear power production credit (IRC section 45U)
+    category: Federal law
+    summary: A federal tax credit, created by the Inflation Reduction Act of 2022, for electricity produced and sold by existing nuclear power plants, designed to support their continued operation when power prices are low.
+    issuing_authority: U.S. Congress (administered by the Internal Revenue Service and Treasury)
+    jurisdiction: United States (federal)
+    doc_type: law
+    publication_date: "2022-08-16"
+    revision_date: "2025-07-04"
+    effective_date: "2024-01-01"
+    legal_status: "In force for electricity produced and sold after 31 December 2023. Under the U.S. Code as verified 2026-12-20, the credit does not apply to taxable years beginning after 31 December 2032, and Public Law 119-21 (4 July 2025) added restrictions for specified foreign and foreign-influenced entities. Check IRS guidance and the current Internal Revenue Code before relying on details."
+    official_url: "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section45U"
+    versions:
+      - {label: Enacted in the Inflation Reduction Act, date: "2022-08-16", change_summary: "Created section 45U as part of Public Law 117-169."}
+      - {label: Credit period begins, date: "2024-01-01", change_summary: "Applies to electricity produced and sold after 31 December 2023."}
+      - {label: Amended by Public Law 119-21, date: "2025-07-04", change_summary: "Added prohibited foreign entity restrictions."}
+    details:
+      scope: Electricity produced at qualifying existing nuclear facilities and sold to unrelated persons, with a credit that phases down as gross receipts rise and with prevailing wage requirements for the full rate.
+      applicability: Applies to taxpayers owning qualifying nuclear plants placed in service before the law's enactment. Eligibility details are set in the statute and Treasury guidance.
+      relevant_controls:
+        - Tax compliance and recordkeeping
+        - Prevailing wage documentation
+    sources: [uscode-26-45u, govinfo-pl-117-169, govinfo-pl-119-21]
+    related: ["segment:civilian-nuclear-power", "guidance:long-term-operation", "sector:energy", "category:power-generation-utilities"]
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------------------ NRC regulations
+  - slug: 10-cfr-20
+    name: 10 CFR Part 20 - Standards for protection against radiation
+    category: NRC regulation
+    summary: Sets the NRC's basic radiation protection requirements, including dose limits for workers and the public, the requirement to keep doses as low as reasonably achievable (ALARA), surveys, monitoring, signage and waste disposal.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal; Agreement States adopt compatible rules)
+    doc_type: regulation
+    publication_date: "1991-05-21"
+    revision_date: null
+    effective_date: "1994-01-01"
+    legal_status: "In force. The last major revision dates from 1991. On 15 July 2026 the NRC proposed a broad revision of its radiation protection framework in response to Executive Order 14300, which asked the NRC to reconsider reliance on the linear no-threshold model and ALARA; that proposal is not final as verified 2026-12-20. Check the Federal Register and eCFR for the outcome."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-20"
+    versions:
+      - {label: Major revision, date: "1991-05-21", change_summary: "Adopted risk-based dose limits and dose concepts based on international recommendations; mandatory compliance from 1 January 1994."}
+      - {label: Proposed framework revision (not final), date: "2026-07-15", change_summary: "Proposed modernizing the radiation protection framework in response to Executive Order 14300. Proposal only."}
+    details:
+      scope: Occupational dose limits (an annual total effective dose limit of 50 mSv, or 5 rem), public dose limits (1 mSv, or 0.1 rem, per year), ALARA programs, surveys and monitoring, control of radioactive material, records, reports and waste disposal.
+      applicability: All NRC licensees. Agreement States apply equivalent rules to the licensees they regulate.
+      relevant_controls:
+        - ALARA program and dose planning
+        - Personnel dosimetry and area monitoring
+        - Contamination control and posting
+        - Effluent monitoring and reporting
+    sources: [ecfr, fr-nrc-radiation-protection-2026, nrc]
+    related: ["org:nrc", "guidance:dose-limits", "guidance:dosimetry", "guidance:time-distance-shielding", "guidance:effluent-monitoring", "regulation:iaea-gsr-part-3"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-35
+    name: 10 CFR Part 35 - Medical use of byproduct material
+    category: NRC regulation
+    summary: Governs the medical use of radioactive material in diagnosis and therapy, including training of authorized users, written directives, dose calibration, patient release and reporting of medical events.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal; Agreement States adopt compatible rules)
+    doc_type: regulation
+    publication_date: "2002-04-24"
+    revision_date: "2018-07-16"
+    effective_date: "2002-10-24"
+    legal_status: "In force. Amendments published in July 2018 took effect in January 2019. A June 2026 NRC proposal to modernize materials licensing and a July 2026 radiation protection proposal touch related parts; check the Federal Register for outcomes. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-35"
+    versions:
+      - {label: Risk-informed revision, date: "2002-04-24", change_summary: "Restructured Part 35 to focus on higher-risk procedures; effective 24 October 2002."}
+      - {label: Medical event and training amendments, date: "2018-07-16", change_summary: "Updated medical event definitions for permanent implant brachytherapy, training and experience requirements and other provisions; effective 14 January 2019."}
+    details:
+      scope: Licensing and use of byproduct material in nuclear medicine, radiopharmaceutical therapy, brachytherapy and gamma stereotactic radiosurgery.
+      applicability: Hospitals, clinics, nuclear pharmacies supplying them, and physicians and physicists working under NRC or Agreement State licenses.
+      relevant_controls:
+        - Authorized user, physicist and radiation safety officer qualifications
+        - Written directives and procedures to verify patient identity and dose
+        - Dose calibrator checks and survey instrument calibration
+        - Medical event reporting
+    sources: [ecfr, fr-nrc-part-35-2018, nrc-medical-uses-page]
+    related: ["org:nrc", "application:radioligand-therapy", "application:brachytherapy", "facility:nuclear-medicine-department", "guidance:medical-exposure-justification", "isotope:tc-99m"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-37
+    name: 10 CFR Part 37 - Physical protection of category 1 and category 2 quantities of radioactive material
+    category: NRC regulation
+    summary: Requires licensees holding the most hazardous quantities of radioactive sources to protect them against theft or sabotage through access controls, background checks, monitoring and coordination with law enforcement.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal; Agreement States adopt compatible rules)
+    doc_type: regulation
+    publication_date: "2013-03-19"
+    revision_date: null
+    effective_date: "2013-05-20"
+    legal_status: "In force. NRC licensees had to comply by 19 March 2014; Agreement States adopted compatible rules on their own schedules. A June 2026 NRC proposal to modernize materials licensing would amend Part 37; check the Federal Register for its outcome. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-37"
+    versions:
+      - {label: Increased controls orders, date: "2005", change_summary: "Post-2001 NRC orders imposed increased controls on high-activity sources before a rule existed."}
+      - {label: Final rule, date: "2013-03-19", change_summary: "Codified source security requirements; effective 20 May 2013 with compliance by March 2014."}
+      - {label: Materials licensing proposal (not final), date: "2026-06-24", change_summary: "Proposed changes across materials licensing parts, including Part 37. Proposal only."}
+    details:
+      scope: Category 1 and 2 quantities of radioactive material (thresholds based on IAEA source categorization), including in use, storage and transport.
+      applicability: Industrial radiographers, irradiator operators, well loggers, medical facilities with high-activity sources and others holding these quantities.
+      relevant_controls:
+        - Trustworthiness and reliability determinations for unescorted access
+        - Security programs with detection, assessment and response
+        - Coordination with local law enforcement
+        - Protection of security-related information
+    sources: [ecfr, fr-nrc-part-37-2013, nrc-materials]
+    related: ["org:nrc", "guidance:radioactive-source-security", "guidance:trustworthiness-reliability", "threat:radioactive-source-theft-loss", "isotope:cs-137", "isotope:co-60"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-50
+    name: 10 CFR Part 50 - Domestic licensing of production and utilization facilities
+    category: NRC regulation
+    summary: The long-standing two-step licensing framework (construction permit, then operating license) for nuclear power and research reactors, with requirements on design criteria, quality assurance, emergency planning, fire protection and reporting.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1956"
+    revision_date: "2026"
+    effective_date: null
+    legal_status: "In force and amended frequently. Several 2026 rules amended Part 50 (for example on reviews of designs previously authorized by DOE or the Department of War, and on foreign ownership exceptions), and further proposed revisions under Executive Order 14300 were pending as verified 2026-12-20. Check eCFR for the current text."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-50"
+    versions:
+      - {label: Original regulation, date: "1956", change_summary: "Established licensing requirements for production and utilization facilities under the Atomic Energy Act of 1954."}
+      - {label: Appendix B quality assurance criteria, date: "1970", change_summary: "Added quality assurance criteria for nuclear power plants and fuel reprocessing plants."}
+      - {label: Appendix A general design criteria, date: "1971", change_summary: "Added general design criteria for nuclear power plants."}
+      - {label: Fire protection rule, date: "1980", change_summary: "Added fire protection requirements, shaped by lessons from the 1975 Browns Ferry fire."}
+      - {label: Mitigation of beyond-design-basis events, date: "2019-08-09", change_summary: "Codified post-Fukushima mitigation strategies and related requirements (10 CFR 50.155)."}
+    details:
+      scope: Construction permits, operating licenses, technical specifications, design criteria, quality assurance, emergency planning, fire protection, license renewal interfaces, event reporting and decommissioning funding.
+      applicability: Power reactors licensed under the two-step process, research and test reactors, and certain other production and utilization facilities.
+      relevant_controls:
+        - Defense in depth and general design criteria
+        - Quality assurance program
+        - Emergency preparedness
+        - Corrective action and operating experience programs
+    sources: [ecfr, fr-nrc-mitigation-bdbe-2019, nrc-reactors]
+    related: ["org:nrc", "safety:defense-in-depth", "safety:single-failure-criterion", "facility:light-water-power-plant", "facility:research-test-reactor", "incident:browns-ferry-fire-1975"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-52
+    name: 10 CFR Part 52 - Licenses, certifications and approvals for nuclear power plants
+    category: NRC regulation
+    summary: Provides an alternative licensing approach with early site permits, standard design certifications and combined construction and operating licenses, intended to resolve safety issues before construction begins.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1989-04-18"
+    revision_date: "2007-08-28"
+    effective_date: null
+    legal_status: "In force. Design certifications are issued as appendices to Part 52; a 2025 rule revised the duration of design certifications, and certification renewal rulemakings continue. Status as verified 2026-12-20; check eCFR."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-52"
+    versions:
+      - {label: Original rule, date: "1989-04-18", change_summary: "Created early site permits, standard design certifications and combined licenses."}
+      - {label: Comprehensive update, date: "2007-08-28", change_summary: "Revised Part 52 based on experience with early design certifications and in preparation for new applications."}
+      - {label: Design certification duration revised, date: "2025", change_summary: "NRC rule revising how long design certifications remain valid."}
+    details:
+      scope: Early site permits, standard design approvals and certifications, combined licenses and manufacturing licenses.
+      applicability: Applicants for new nuclear power plants choosing the one-step process and vendors seeking design certification.
+      relevant_controls:
+        - Inspections, tests, analyses and acceptance criteria before operation
+        - Standardized design and configuration control
+    sources: [ecfr, fr-nrc-part-52-2007, nrc-reactors]
+    related: ["org:nrc", "regulation:10-cfr-50", "regulation:10-cfr-53", "reactor:light-water-smr", "safety:configuration-management"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-53
+    name: 10 CFR Part 53 - Risk-informed, technology-inclusive regulatory framework for advanced reactors
+    category: NRC regulation
+    summary: A newer licensing framework, required by the Nuclear Energy Innovation and Modernization Act of 2019, that uses risk-informed, performance-based requirements suitable for any reactor technology rather than rules written mainly for light-water reactors.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "2026-03-30"
+    revision_date: "2026-07-28"
+    effective_date: "2026-04-29"
+    legal_status: "Final rule published 30 March 2026, effective 29 April 2026, with corrections published in April and July 2026. Implementing guidance and first applications under the new part are still developing as verified 2026-12-20; a separate microreactor licensing rule was proposed in May 2026. Check the NRC Part 53 page and eCFR for the current text."
+    official_url: "https://www.nrc.gov/reactors/new-reactors/advanced/modernizing/rulemaking/part-53.html"
+    versions:
+      - {label: Preliminary rule language, date: "2020-11-06", change_summary: "NRC began releasing preliminary proposed rule language for stakeholder comment."}
+      - {label: Proposed rule, date: "2024-10-31", change_summary: "Published the Part 53 proposed rule for public comment."}
+      - {label: Final rule, date: "2026-03-30", change_summary: "Added the technology-inclusive framework; effective 29 April 2026."}
+      - {label: Corrections, date: "2026-07-28", change_summary: "Corrected errors and conflicting amendatory instructions in the final rule (a first correction was published in April 2026)."}
+    details:
+      scope: Safety criteria, design and analysis, siting, construction, operation, programs and decommissioning for commercial nuclear plants of any technology, using performance objectives tied to risk.
+      applicability: Applicants for new commercial reactors, including advanced non-light-water designs, who choose this framework instead of Parts 50 or 52.
+      relevant_controls:
+        - Probabilistic and deterministic safety analysis
+        - Performance-based safety criteria
+        - Facility safety programs including security and cybersecurity
+    sources: [nrc-part-53-page, fr-nrc-part-53-final-2026, fr-nrc-part-53-proposed-2024]
+    related: ["org:nrc", "segment:advanced-reactors", "safety:probabilistic-risk-assessment", "regulation:advance-act-2024", "reactor:htgr", "reactor:sfr"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-61
+    name: 10 CFR Part 61 - Licensing requirements for land disposal of radioactive waste
+    category: NRC regulation
+    summary: Sets requirements for near-surface disposal facilities for low-level radioactive waste, including the Class A, B and C waste classification system and performance objectives to protect the public over the long term.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal; Agreement States license most commercial disposal sites)
+    doc_type: regulation
+    publication_date: "1982"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force. The NRC has considered updates, including site-specific analyses and greater-than-Class-C waste disposal, over many years; check the NRC low-level waste pages for the current rulemaking status. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-61"
+    versions:
+      - {label: Final rule, date: "1982", change_summary: "Established performance objectives, technical requirements and the waste classification system for near-surface disposal."}
+      - {label: Radiation protection framework proposal (not final), date: "2026-07-15", change_summary: "An NRC proposal to modernize radiation protection standards would also amend Part 61. Proposal only."}
+    details:
+      scope: Siting, design, operation, closure and institutional control of land disposal facilities; waste classification (Class A, B, C and greater than Class C) and waste form requirements.
+      applicability: Operators of low-level waste disposal facilities and, through classification and manifest rules, waste generators.
+      relevant_controls:
+        - Waste classification and characterization
+        - Performance assessment and intruder protection
+        - Environmental monitoring
+    sources: [ecfr, nrc-llw-disposal-page, fr-nrc-radiation-protection-2026]
+    related: ["org:nrc", "waste:class-a-llw", "waste:class-b-llw", "waste:class-c-llw", "waste:gtcc-waste", "facility:llw-disposal-facility"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-63
+    name: 10 CFR Part 63 - Disposal of high-level radioactive wastes in a geologic repository at Yucca Mountain, Nevada
+    category: NRC regulation
+    summary: Site-specific NRC licensing requirements for a proposed geologic repository at Yucca Mountain, implementing EPA's radiation protection standards in 40 CFR Part 197.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "2001"
+    revision_date: "2009"
+    effective_date: null
+    legal_status: "In force, but no repository has been licensed and the NRC's review of DOE's 2008 application was suspended. Status as verified 2026-12-20; check the NRC high-level waste page for any change."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-63"
+    versions:
+      - {label: Final rule, date: "2001", change_summary: "Adopted risk-informed, performance-based licensing criteria specific to Yucca Mountain."}
+      - {label: Revision for EPA standard, date: "2009", change_summary: "Updated to implement EPA's revised 40 CFR 197 standard covering the period up to one million years."}
+    details:
+      scope: Pre-closure and post-closure performance objectives, performance assessment, multiple barriers, monitoring and licensing procedures for a repository at Yucca Mountain.
+      applicability: Applies only to DOE as a potential applicant for that site. Other repositories would fall under different rules.
+      relevant_controls:
+        - Performance assessment over very long time frames
+        - Multiple engineered and natural barriers
+        - Performance confirmation monitoring
+    sources: [ecfr, nrc-hlw-disposal-page]
+    related: ["org:nrc", "regulation:nwpa", "regulation:40-cfr-197", "facility:geologic-repository", "waste:high-level-waste"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-71
+    name: 10 CFR Part 71 - Packaging and transportation of radioactive material
+    category: NRC regulation
+    summary: Sets NRC requirements for the design, certification and use of packages that carry radioactive material, including the tests that Type B packages must withstand, closely aligned with IAEA transport regulations.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: "2004-01-26"
+    effective_date: null
+    legal_status: "In force. NRC and the U.S. Department of Transportation share responsibility for radioactive material transport. Status as verified 2026-12-20; check eCFR for current text and any harmonization rulemaking."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-71"
+    versions:
+      - {label: Original packaging rules, date: null, change_summary: "Packaging and transport requirements first issued by the Atomic Energy Commission and later revised by the NRC."}
+      - {label: IAEA harmonization, date: "2004-01-26", change_summary: "Updated Part 71 for compatibility with the IAEA transport safety standards (TS-R-1), jointly with a DOT rule; effective 1 October 2004."}
+    details:
+      scope: Package approval standards, hypothetical accident condition tests, quality assurance for packaging, and operating controls for licensees who ship.
+      applicability: NRC licensees who deliver radioactive material to carriers and designers of packages needing NRC certification.
+      relevant_controls:
+        - Certified package designs
+        - Quality assurance for packaging
+        - Shipment preparation and documentation
+    sources: [ecfr, nrc-materials-transportation-page]
+    related: ["org:nrc", "regulation:dot-hmr-radioactive", "fuelcycle:transport", "segment:radioactive-materials-transport", "guidance:transport-security"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-72
+    name: 10 CFR Part 72 - Independent storage of spent nuclear fuel, high-level waste and reactor-related GTCC waste
+    category: NRC regulation
+    summary: Governs dry storage of spent fuel outside reactor pools, including site-specific licenses, certified cask designs used under a general license at reactor sites, and requirements for monitored retrievable storage.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1980"
+    revision_date: "2026"
+    effective_date: null
+    legal_status: "In force. Cask certificates of compliance are added and amended regularly. A June 2026 NRC proposal would amend storage rules to accommodate new and advanced fuels; check the Federal Register for its outcome. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-72"
+    versions:
+      - {label: Original rule, date: "1980", change_summary: "Established licensing of independent spent fuel storage installations."}
+      - {label: General license for cask storage, date: "1990", change_summary: "Allowed reactor licensees to store spent fuel in NRC-certified casks under a general license."}
+      - {label: Advanced fuels storage proposal (not final), date: "2026-06-24", change_summary: "Part of a proposed materials licensing modernization rule. Proposal only."}
+    details:
+      scope: Siting, design, operation, security interfaces, quality assurance and decommissioning for dry storage installations, and certification of storage casks.
+      applicability: Reactor licensees using cask storage, applicants for away-from-reactor storage, and cask vendors.
+      relevant_controls:
+        - Certified cask designs and aging management
+        - Radiation monitoring around storage pads
+        - Quality assurance
+    sources: [ecfr, nrc-spent-fuel-storage-page, fr-nrc-materials-licensing-2026]
+    related: ["org:nrc", "fuelcycle:dry-storage", "facility:spent-fuel-storage-installation", "waste:spent-nuclear-fuel", "guidance:interim-storage-policy", "safety:aging-management"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-73
+    name: 10 CFR Part 73 - Physical protection of plants and materials
+    category: NRC regulation
+    summary: Sets physical security requirements for nuclear power plants, fuel facilities and certain nuclear material in use and transit, including protection against the NRC's design basis threats, protection of safeguards information, and security event reporting.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: "2023-03-14"
+    effective_date: null
+    legal_status: "In force. Specific threat parameters are not public. A June 2026 NRC proposal to modernize security and fitness-for-duty requirements would amend Part 73 and related parts; it was not final as verified 2026-12-20. Check eCFR and the Federal Register."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-73"
+    versions:
+      - {label: Original physical protection rules, date: null, change_summary: "Established physical protection requirements for plants and materials."}
+      - {label: Design basis threat rule, date: "2007-03-19", change_summary: "Codified updated design basis threat requirements after post-2001 orders; details are not public."}
+      - {label: Power reactor security rule, date: "2009-03-27", change_summary: "Updated power reactor security requirements and added the cyber security requirement in 10 CFR 73.54."}
+      - {label: Enhanced weapons and security event notifications, date: "2023-03-14", change_summary: "Final rule on enhanced weapons authority, firearms background checks and security event notifications."}
+      - {label: Modernizing security requirements (not final), date: "2026-06-26", change_summary: "Proposed revisions under Executive Order 14300. Proposal only."}
+    details:
+      scope: Physical protection programs, access authorization, security organizations, protection of safeguards information, transport security, cyber security for power reactors (73.54) and event notifications.
+      applicability: Power reactors, certain research reactors, fuel cycle facilities, and shippers of special nuclear material and spent fuel, according to material category.
+      relevant_controls:
+        - Graded physical protection programs
+        - Access authorization and insider mitigation
+        - Information protection
+        - Security event reporting
+    sources: [ecfr, fr-nrc-power-reactor-security-2009, fr-nrc-modernizing-security-2026, nrc-security]
+    related: ["org:nrc", "guidance:graded-approach", "guidance:deter-detect-delay-respond", "guidance:insider-threat-mitigation", "regulation:10-cfr-73-54", "regulation:iaea-nss-13"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-73-54
+    name: 10 CFR 73.54 - Protection of digital computer and communication systems and networks
+    category: NRC regulation
+    summary: The NRC cyber security rule for nuclear power reactors. Licensees must protect digital systems that perform safety, security, emergency preparedness and important support functions against cyber attacks through an approved cyber security plan and program.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "2009-03-27"
+    revision_date: null
+    effective_date: "2009-05-26"
+    legal_status: "In force for operating power reactor licensees. Programs were implemented in phases and are inspected by the NRC. A separate 2015 rule (10 CFR 73.77) requires cyber security event notifications. Pending 2026 security modernization proposals could affect related requirements; status as verified 2026-12-20, check eCFR."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-73/section-73.54"
+    versions:
+      - {label: Rule issued, date: "2009-03-27", change_summary: "Added 10 CFR 73.54 in the power reactor security rule; effective 26 May 2009."}
+      - {label: Interim implementation milestones, date: "2012", change_summary: "Licensees completed early implementation milestones focused on the most significant digital assets."}
+      - {label: Cyber security event notification rule, date: "2015-11-02", change_summary: "Added related notification requirements in 10 CFR 73.77."}
+    details:
+      scope: Identifying critical digital assets, protecting them with defense-in-depth security controls, detecting and responding to attacks, mitigating consequences, training, configuration management and periodic program review.
+      applicability: Operating nuclear power reactor licensees. Other licensee types have separate or developing requirements.
+      relevant_controls:
+        - Critical digital asset identification
+        - Defensive architecture with protective levels
+        - Configuration management and vulnerability assessments
+        - Incident response and recovery
+        - Cyber security awareness training
+    sources: [ecfr, fr-nrc-power-reactor-security-2009, fr-nrc-cyber-event-notifications-2015, nrc-cybersecurity-page]
+    related: ["org:nrc", "GUIDED_BY regulation:nrc-rg-5-71", "GUIDED_BY regulation:nei-08-09", "control:critical-digital-asset-inventory", "control:defensive-architecture-levels", "control:incident-response-plan"]
+    last_verified: 2026-12-20
+
+  - slug: 10-cfr-110
+    name: 10 CFR Part 110 - Export and import of nuclear equipment and material
+    category: NRC regulation
+    summary: Governs NRC licensing of exports and imports of nuclear reactors, major components, nuclear material and certain radioactive sources, applying nonproliferation and security criteria.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "In force and amended periodically. Export licensing is coordinated with other agencies; DOE separately controls certain technology transfers. Status as verified 2026-12-20; check eCFR."
+    official_url: "https://www.ecfr.gov/current/title-10/chapter-I/part-110"
+    versions:
+      - {label: Nuclear Non-Proliferation Act, date: "1978", change_summary: "Added statutory export criteria to the Atomic Energy Act that Part 110 implements."}
+      - {label: Sunset Rule, date: "2025-12-03", change_summary: "Direct final rule, effective 8 January 2026, inserting conditional sunset dates into certain NRC regulations, including provisions in Part 110, in response to Executive Order 14270."}
+    details:
+      scope: General and specific export and import licenses for nuclear equipment, material and radioactive sources, and the review criteria applied.
+      applicability: Exporters and importers of items under NRC jurisdiction.
+      relevant_controls:
+        - Export classification and licensing
+        - End-use and end-user assurances
+        - Import and export notifications for high-activity sources
+    sources: [ecfr, nrc, fr-nrc-sunset-rule-2025]
+    related: ["org:nrc", "regulation:atomic-energy-act", "guidance:radioactive-source-security", "material:low-enriched-uranium"]
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------------------ other federal
+  - slug: 40-cfr-190
+    name: 40 CFR Part 190 - Environmental radiation protection standards for nuclear power operations
+    category: Federal regulation
+    summary: EPA standards that limit annual radiation doses to members of the public from normal operations of the uranium fuel cycle, including power plants, and limit releases of certain long-lived radionuclides.
+    issuing_authority: U.S. Environmental Protection Agency (implemented through NRC licensing)
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1977"
+    revision_date: null
+    effective_date: null
+    legal_status: "In force. EPA has considered updating the standard over the years; check EPA's radiation pages for current status. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-F/part-190"
+    versions:
+      - {label: Final standard, date: "1977", change_summary: "Set dose limits for members of the public from normal fuel cycle operations."}
+    details:
+      scope: Normal operations of uranium milling, conversion, enrichment, fuel fabrication, power reactors and reprocessing, excluding mining and waste disposal.
+      applicability: Implemented and enforced by the NRC and Agreement States through 10 CFR Part 20.
+      relevant_controls:
+        - Effluent monitoring and dose assessment
+        - Environmental monitoring programs
+    sources: [ecfr, epa-radiation]
+    related: ["org:epa", "regulation:10-cfr-20", "guidance:effluent-monitoring", "guidance:lifecycle-emissions"]
+    last_verified: 2026-12-20
+
+  - slug: 40-cfr-191
+    name: 40 CFR Part 191 - Standards for management and disposal of spent fuel, high-level and transuranic waste
+    category: Federal regulation
+    summary: EPA standards for the management and disposal of spent fuel, high-level waste and transuranic waste outside Yucca Mountain, including the standards used for the Waste Isolation Pilot Plant.
+    issuing_authority: U.S. Environmental Protection Agency
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "1985"
+    revision_date: "1993"
+    effective_date: null
+    legal_status: "In force. Yucca Mountain is covered instead by 40 CFR Part 197. Status as verified 2026-12-20."
+    official_url: "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-F/part-191"
+    versions:
+      - {label: Original standards, date: "1985", change_summary: "Issued disposal standards; parts were remanded by a federal court in 1987."}
+      - {label: Reissued standards, date: "1993", change_summary: "Reissued the disposal standards, including individual and groundwater protection requirements."}
+    details:
+      scope: Management and storage dose limits, containment requirements for disposal, individual protection and groundwater protection.
+      applicability: DOE disposal facilities for transuranic waste (such as WIPP, via EPA certification) and any non-Yucca repository.
+      relevant_controls:
+        - Long-term performance assessment
+        - Passive institutional controls and markers
+    sources: [ecfr, epa-radiation]
+    related: ["org:epa", "waste:transuranic-waste", "incident:wipp-2014", "facility:geologic-repository", "org:doe-em"]
+    last_verified: 2026-12-20
+
+  - slug: 40-cfr-197
+    name: 40 CFR Part 197 - Public health and environmental radiation protection standards for Yucca Mountain
+    category: Federal regulation
+    summary: EPA's site-specific radiation protection standards for a potential repository at Yucca Mountain, which the NRC implements through 10 CFR Part 63.
+    issuing_authority: U.S. Environmental Protection Agency
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: "2001"
+    revision_date: "2008"
+    effective_date: null
+    legal_status: "In force. Status as verified 2026-12-20; no repository has been licensed."
+    official_url: "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-F/part-197"
+    versions:
+      - {label: Original standard, date: "2001", change_summary: "Set individual protection, human intrusion and groundwater standards for a 10,000-year compliance period."}
+      - {label: Court remand, date: "2004", change_summary: "A federal appeals court found the compliance period inconsistent with National Academy of Sciences recommendations."}
+      - {label: Revised standard, date: "2008", change_summary: "Extended the standard to cover the period up to one million years."}
+    details:
+      scope: Individual protection, human intrusion and groundwater protection standards for the Yucca Mountain site.
+      applicability: Applies only to a repository at Yucca Mountain.
+      relevant_controls:
+        - Long-term dose assessment
+        - Groundwater protection
+    sources: [ecfr, epa-radiation]
+    related: ["org:epa", "regulation:10-cfr-63", "regulation:nwpa", "facility:geologic-repository"]
+    last_verified: 2026-12-20
+
+  - slug: dot-hmr-radioactive
+    name: DOT Hazardous Materials Regulations for radioactive material (49 CFR Parts 171-180, Class 7)
+    category: Federal regulation
+    summary: Department of Transportation rules for shipping radioactive material (hazard Class 7), covering classification, packaging, labeling, placarding, shipping papers, carrier requirements and training.
+    issuing_authority: U.S. Department of Transportation, Pipeline and Hazardous Materials Safety Administration
+    jurisdiction: United States (federal)
+    doc_type: regulation
+    publication_date: null
+    revision_date: "2004-01-26"
+    effective_date: null
+    legal_status: "In force and updated periodically, often to harmonize with IAEA transport regulations. The NRC and DOT coordinate under a memorandum of understanding. Status as verified 2026-12-20; check eCFR."
+    official_url: "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-I/subchapter-C/part-173/subpart-I"
+    versions:
+      - {label: IAEA harmonization rule, date: "2004-01-26", change_summary: "Revised Class 7 requirements for compatibility with the IAEA transport standards, issued alongside the NRC's Part 71 update."}
+    details:
+      scope: Transport of radioactive material by road, rail, air and water, including excepted, industrial, Type A and Type B packages, labels, placards, documentation, carrier duties and hazmat employee training.
+      applicability: Shippers, carriers and package users for commercial radioactive material shipments in the United States.
+      relevant_controls:
+        - Hazmat employee training
+        - Shipping papers and emergency response information
+        - Package selection and marking
+        - Security plans for certain shipments
+    sources: [ecfr, nrc-materials-transportation-page]
+    related: ["org:phmsa", "regulation:10-cfr-71", "fuelcycle:transport", "segment:radioactive-materials-transport", "sector:transportation-systems"]
+    last_verified: 2026-12-20
+
+  - slug: executive-orders-2025-nuclear
+    name: May 2025 executive orders on nuclear energy (EO 14299 to 14302)
+    category: Executive action
+    summary: Four executive orders signed on 23 May 2025 directing faster deployment of nuclear energy, reform of the NRC, changes to reactor testing at DOE and strengthening of the nuclear fuel and industrial base.
+    issuing_authority: President of the United States
+    jurisdiction: United States (federal executive branch)
+    doc_type: executive_order
+    publication_date: "2025-05-29"
+    revision_date: null
+    effective_date: "2025-05-23"
+    legal_status: "In effect as signed 23 May 2025 and published 29 May 2025. Implementation is through agency actions: by late 2026 the NRC had issued several proposed and final rules citing EO 14300. Whether the orders' goals and deadlines have been met must be checked against agency sources; this summary does not assert outcomes. Status as verified 2026-12-20."
+    official_url: "https://www.federalregister.gov/documents/2025/05/29/2025-09798/ordering-the-reform-of-the-nuclear-regulatory-commission"
+    versions:
+      - {label: EO 14299 Deploying Advanced Nuclear Reactor Technologies for National Security, date: "2025-05-23", change_summary: "Directed actions on advanced reactors at defense and DOE sites, including a goal for a reactor at a first site within 30 months."}
+      - {label: EO 14300 Ordering the Reform of the Nuclear Regulatory Commission, date: "2025-05-23", change_summary: "Set a policy of growing U.S. nuclear capacity from about 100 GW in 2024 to 400 GW by 2050, directed fixed licensing deadlines (18 months for new reactors), a wholesale revision of NRC rules within 18 months, and reconsideration of the linear no-threshold model and ALARA."}
+      - {label: EO 14301 Reforming Nuclear Reactor Testing at the Department of Energy, date: "2025-05-23", change_summary: "Directed DOE reactor testing reforms, including a pilot program aiming for criticality of at least three test reactors by 4 July 2026."}
+      - {label: EO 14302 Reinvigorating the Nuclear Industrial Base, date: "2025-05-23", change_summary: "Addressed fuel supply, enrichment and conversion, spent fuel policy and workforce, and set goals including 5 GW of uprates and 10 new large reactors under construction by 2030."}
+    details:
+      scope: Federal nuclear energy policy, NRC structure and rulemaking, DOE and defense reactor programs, fuel cycle capacity, and workforce.
+      applicability: Directs executive agencies. The NRC is an independent agency; the effect on its regulations comes through its own rulemakings, which follow notice-and-comment procedures.
+      relevant_controls:
+        - Regulatory change management and tracking
+        - Continued safety and security assurance during reform
+    sources: [fr-eo-14299, fr-eo-14300, fr-eo-14301, fr-eo-14302, fr-nrc-sunset-rule-2025]
+    related: ["org:nrc", "org:doe", "regulation:advance-act-2024", "regulation:10-cfr-53", "segment:advanced-reactors", "guidance:fuel-supply-security"]
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------------------ guidance and standards
+  - slug: nrc-rg-5-71
+    name: NRC Regulatory Guide 5.71 - Cyber security programs for nuclear power reactors
+    category: Cybersecurity guidance and standards
+    summary: NRC guidance describing an approach the staff finds acceptable for meeting the power reactor cyber security rule, including a template cyber security plan and a catalogue of technical, operational and management security controls.
+    issuing_authority: U.S. Nuclear Regulatory Commission
+    jurisdiction: United States (federal)
+    doc_type: guidance
+    publication_date: "2010"
+    revision_date: "2023"
+    effective_date: null
+    legal_status: "Current version is Revision 1 (February 2023). Regulatory guides are not requirements; licensees may propose other methods. Status as verified 2026-12-20."
+    official_url: "https://www.federalregister.gov/documents/2023/02/13/2023-02941/cyber-security-programs-for-nuclear-power-reactors"
+    versions:
+      - {label: Revision 0, date: "2010", change_summary: "Initial guidance for implementing 10 CFR 73.54."}
+      - {label: Revision 1, date: "2023", change_summary: "Referenced industry guidance on identifying and protecting critical digital assets, clarified cyber defense in depth and drew on updated NIST and IAEA guidance and inspection experience."}
+    details:
+      scope: Cyber security program elements, defensive architecture, security controls, training, incident response, configuration management and program review for power reactors.
+      applicability: Power reactor licensees and applicants implementing 10 CFR 73.54.
+      relevant_controls:
+        - Defensive architecture and protective levels
+        - Technical controls such as access control, audit and system integrity
+        - Operational and management controls
+        - Ongoing monitoring and assessment
+    sources: [fr-nrc-rg-5-71-rev1, nrc-cybersecurity-page]
+    related: ["org:nrc", "regulation:10-cfr-73-54", "control:defensive-architecture-levels", "control:configuration-baselines", "control:security-monitoring", "regulation:nist-sp-800-82r3"]
+    last_verified: 2026-12-20
+
+  - slug: nei-08-09
+    name: NEI 08-09 - Cyber security plan for nuclear power reactors
+    category: Cybersecurity guidance and standards
+    summary: An industry template cyber security plan developed by the Nuclear Energy Institute that many power reactor licensees used, as reviewed by the NRC, to meet 10 CFR 73.54.
+    issuing_authority: Nuclear Energy Institute
+    jurisdiction: United States (industry guidance)
+    doc_type: guidance
+    publication_date: null
+    revision_date: "2010"
+    effective_date: null
+    legal_status: "Industry guidance; Revision 6 (2010) was found acceptable by the NRC for use in licensee cyber security plans. Later industry documents address specific topics such as asset identification. Status as verified 2026-12-20; check NRC documents for the current endorsement status."
+    official_url: null
+    versions:
+      - {label: Revision 6, date: "2010", change_summary: "Version accepted by the NRC staff as a template for licensee cyber security plans."}
+    details:
+      scope: Template plan language and a set of technical, operational and management controls for protecting critical digital assets at power reactors.
+      applicability: U.S. power reactor licensees; voluntary.
+      relevant_controls:
+        - Cyber security plan structure
+        - Control sets for critical digital assets
+        - Program maintenance and review
+    sources: [nrc-cybersecurity-page, nrc]
+    related: ["org:nei", "regulation:10-cfr-73-54", "regulation:nrc-rg-5-71", "control:cyber-governance-program", "control:critical-digital-asset-inventory"]
+    last_verified: 2026-12-20
+
+  - slug: nist-csf-2
+    name: NIST Cybersecurity Framework 2.0
+    category: Cybersecurity guidance and standards
+    summary: A voluntary framework that organizes cybersecurity outcomes into six functions (Govern, Identify, Protect, Detect, Respond, Recover) for organizations of any size or sector.
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: United States (voluntary, used internationally)
+    doc_type: voluntary_standard
+    publication_date: "2024-02-26"
+    revision_date: null
+    effective_date: null
+    legal_status: "Current version 2.0 (26 February 2024). Voluntary. Status as verified 2026-12-20."
+    official_url: "https://www.nist.gov/cyberframework"
+    versions:
+      - {label: Version 1.0, date: "2014-02-12", change_summary: "Original framework for improving critical infrastructure cybersecurity."}
+      - {label: Version 1.1, date: "2018-04-16", change_summary: "Added supply chain risk management and refined identity and self-assessment content."}
+      - {label: Version 2.0, date: "2024-02-26", change_summary: "Added the Govern function and broadened scope to all organizations."}
+    details:
+      scope: Cybersecurity risk management outcomes, profiles and tiers, applicable to IT and operational technology.
+      applicability: Voluntary for nuclear organizations; complements but does not replace NRC requirements.
+      relevant_controls:
+        - Governance and risk strategy
+        - Asset management and risk assessment
+        - Protective, detective, response and recovery outcomes
+    sources: [nist-csf-2]
+    related: ["org:nist", "control:cyber-governance-program", "control:risk-management-strategy", "regulation:nist-sp-800-82r3", "sector:information-technology"]
+    last_verified: 2026-12-20
+
+  - slug: nist-sp-800-82r3
+    name: NIST SP 800-82 Revision 3 - Guide to operational technology (OT) security
+    category: Cybersecurity guidance and standards
+    summary: NIST guidance on securing operational technology such as industrial control systems, with attention to safety, reliability and performance needs that differ from business IT.
+    issuing_authority: National Institute of Standards and Technology
+    jurisdiction: United States (voluntary)
+    doc_type: guidance
+    publication_date: "2023"
+    revision_date: null
+    effective_date: null
+    legal_status: "Current version Revision 3 (final, 2023). Voluntary guidance. Status as verified 2026-12-20."
+    official_url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
+    versions:
+      - {label: Original, date: "2011", change_summary: "First NIST guide to industrial control systems security."}
+      - {label: Revision 2, date: "2015", change_summary: "Added tailored security control overlays for industrial control systems."}
+      - {label: Revision 3, date: "2023", change_summary: "Broadened scope to operational technology and aligned with NIST CSF and updated controls."}
+    details:
+      scope: OT architectures, risk management, security programs, defensive architecture and applying security controls in control environments.
+      applicability: Voluntary; widely used reference for control system security alongside sector-specific requirements.
+      relevant_controls:
+        - Network segmentation and defense in depth
+        - OT-aware monitoring and incident response
+        - Safe patching and configuration management
+    sources: [nist-sp-800-82r3]
+    related: ["org:nist", "control:network-segmentation", "control:ot-network-monitoring", "technology:distributed-control-system", "regulation:isa-iec-62443"]
+    last_verified: 2026-12-20
+
+  - slug: isa-iec-62443
+    name: ISA/IEC 62443 series - Security for industrial automation and control systems
+    category: Cybersecurity guidance and standards
+    summary: A family of consensus standards covering security programs for asset owners, system-level security requirements, and secure product development and component requirements for industrial automation and control systems.
+    issuing_authority: International Society of Automation and International Electrotechnical Commission
+    jurisdiction: International (voluntary)
+    doc_type: voluntary_standard
+    publication_date: null
+    revision_date: null
+    effective_date: null
+    legal_status: "Active series; parts are published and revised on different schedules. Check ISA and IEC for current editions. Status as verified 2026-12-20."
+    official_url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards"
+    versions:
+      - {label: IEC 62443-3-3, date: "2013", change_summary: "System security requirements and security levels."}
+      - {label: IEC 62443-4-1, date: "2018", change_summary: "Secure product development lifecycle requirements."}
+      - {label: IEC 62443-4-2, date: "2019", change_summary: "Technical security requirements for control system components."}
+    details:
+      scope: Concepts and models, policies and procedures, system requirements, zones and conduits, security levels, and component and development requirements.
+      applicability: Asset owners, integrators and product suppliers of industrial automation systems; used in nuclear for non-safety OT and supply chain expectations alongside nuclear-specific standards.
+      relevant_controls:
+        - Zones and conduits segmentation
+        - Secure development lifecycle
+        - Security level targets
+    sources: [isa-62443]
+    related: ["org:isa", "org:iec", "control:secure-development-lifecycle", "control:network-segmentation", "regulation:iec-62645"]
+    last_verified: 2026-12-20
+
+  - slug: iec-62645
+    name: IEC 62645 - Nuclear power plants, instrumentation and control systems cybersecurity requirements
+    category: Cybersecurity guidance and standards
+    summary: An international standard setting requirements for cybersecurity programmes protecting the instrumentation, control and electrical power systems of nuclear power plants, aligned with IAEA nuclear security guidance.
+    issuing_authority: International Electrotechnical Commission (Technical Committee 45, Subcommittee 45A)
+    jurisdiction: International (voluntary)
+    doc_type: voluntary_standard
+    publication_date: "2014"
+    revision_date: "2019"
+    effective_date: null
+    legal_status: "Edition 2 published 2019 is the edition verified on 2026-12-20. Check the IEC webstore for any later edition."
+    official_url: "https://webstore.iec.ch/en/publication/32904"
+    versions:
+      - {label: Edition 1, date: "2014", change_summary: "First IEC requirements for security programmes for computer-based nuclear I&C systems."}
+      - {label: Edition 2, date: "2019", change_summary: "Updated requirements and broadened scope to instrumentation, control and electrical power systems."}
+    details:
+      scope: Programme-level requirements for preventing and mitigating cyber attacks on nuclear plant I&C and electrical systems, including security degrees and lifecycle activities.
+      applicability: Plant operators, vendors and engineering organizations, especially outside the United States where IEC standards are commonly applied.
+      relevant_controls:
+        - Graded security degrees for systems
+        - Security lifecycle from design to decommissioning
+        - Coordination of safety and security
+    sources: [iec-62645-2019]
+    related: ["org:iec", "technology:digital-instrumentation-control", "regulation:iaea-nss-17-t", "control:defensive-architecture-levels", "regulation:isa-iec-62443"]
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------------------ international
+  - slug: iaea-sf-1
+    name: IAEA Safety Fundamentals SF-1 - Fundamental safety principles
+    category: International safety and security
+    summary: The top-level IAEA safety publication, stating the fundamental safety objective of protecting people and the environment from harmful effects of ionizing radiation and ten principles that underpin all IAEA safety standards.
+    issuing_authority: International Atomic Energy Agency (jointly sponsored with other international organizations)
+    jurisdiction: International (non-binding standard)
+    doc_type: voluntary_standard
+    publication_date: "2006"
+    revision_date: null
+    effective_date: null
+    legal_status: "Current. IAEA safety standards are not legally binding on member states but are widely adopted into national regulation. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/safety-standards"
+    versions:
+      - {label: SF-1 published, date: "2006", change_summary: "Consolidated earlier safety fundamentals into one set of ten principles."}
+    details:
+      scope: Principles covering responsibility for safety, government role, leadership and management, justification, optimization, limitation of risks to individuals, protection of present and future generations, accident prevention, emergency preparedness and protective actions for existing risks.
+      applicability: All facilities and activities that give rise to radiation risks.
+      relevant_controls:
+        - Leadership and management for safety
+        - Defense in depth and accident prevention
+        - Emergency preparedness and response
+    sources: [iaea-safety-standards]
+    related: ["org:iaea", "safety:defense-in-depth", "safety:safety-culture", "regulation:iaea-gsr-part-3", "regulation:convention-nuclear-safety"]
+    last_verified: 2026-12-20
+
+  - slug: iaea-gsr-part-3
+    name: IAEA GSR Part 3 - Radiation protection and safety of radiation sources (International Basic Safety Standards)
+    category: International safety and security
+    summary: International requirements for protecting workers, patients, the public and the environment in planned, emergency and existing exposure situations, co-sponsored by several international organizations.
+    issuing_authority: International Atomic Energy Agency (with co-sponsoring organizations)
+    jurisdiction: International (non-binding standard)
+    doc_type: voluntary_standard
+    publication_date: "2014"
+    revision_date: null
+    effective_date: null
+    legal_status: "Current edition 2014. Non-binding but widely adopted. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/safety-standards"
+    versions:
+      - {label: Earlier Basic Safety Standards, date: "1996", change_summary: "Safety Series No. 115 Basic Safety Standards."}
+      - {label: GSR Part 3, date: "2014", change_summary: "Revised standards reflecting ICRP Publication 103 recommendations and covering planned, emergency and existing exposure situations."}
+    details:
+      scope: Occupational, public and medical exposure, dose limits, optimization, source safety and security, and radon and other existing exposures.
+      applicability: Governments, regulators and users of radiation sources in industry, medicine and research.
+      relevant_controls:
+        - Justification and optimization of protection
+        - Dose limits and dose constraints
+        - Medical exposure safeguards for patients
+    sources: [iaea-safety-standards, icrp]
+    related: ["org:iaea", "regulation:10-cfr-20", "guidance:dose-limits", "guidance:medical-exposure-justification", "guidance:radon"]
+    last_verified: 2026-12-20
+
+  - slug: iaea-nss-17-t
+    name: IAEA Nuclear Security Series No. 17-T (Rev. 1) - Computer security techniques for nuclear facilities
+    category: International safety and security
+    summary: IAEA technical guidance on establishing computer security programmes at nuclear facilities, including graded protection of systems according to the significance of their functions.
+    issuing_authority: International Atomic Energy Agency
+    jurisdiction: International (non-binding guidance)
+    doc_type: guidance
+    publication_date: "2011"
+    revision_date: "2021"
+    effective_date: null
+    legal_status: "Current version Revision 1 (2021). Non-binding guidance. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/nuclear-security-series"
+    versions:
+      - {label: NSS 17 Computer Security at Nuclear Facilities, date: "2011", change_summary: "First IAEA technical guidance on computer security at nuclear facilities."}
+      - {label: NSS 17-T (Rev. 1), date: "2021", change_summary: "Revised and expanded guidance on computer security techniques, including defensive computer security architecture and security levels."}
+    details:
+      scope: Computer security programmes, risk management, defensive architectures with security levels and zones, and lifecycle considerations for facility systems.
+      applicability: Operators, regulators and vendors in nuclear facilities worldwide.
+      relevant_controls:
+        - Graded security levels and zones
+        - Computer security risk management
+        - Incident response integration
+    sources: [iaea-nuclear-security-series]
+    related: ["org:iaea", "regulation:iec-62645", "control:defensive-architecture-levels", "control:consequence-based-risk-assessment", "regulation:10-cfr-73-54"]
+    last_verified: 2026-12-20
+
+  - slug: iaea-nss-13
+    name: IAEA Nuclear Security Series No. 13 - Recommendations on physical protection of nuclear material and nuclear facilities (INFCIRC/225/Rev. 5)
+    category: International safety and security
+    summary: IAEA recommendations that help states establish physical protection regimes against theft of nuclear material and sabotage of facilities, using a graded approach.
+    issuing_authority: International Atomic Energy Agency
+    jurisdiction: International (non-binding recommendations)
+    doc_type: guidance
+    publication_date: "2011"
+    revision_date: null
+    effective_date: null
+    legal_status: "Current (fifth revision of INFCIRC/225). Non-binding but widely used to implement the amended CPPNM. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/nuclear-security-series"
+    versions:
+      - {label: INFCIRC/225 first issued, date: "1975", change_summary: "Original IAEA recommendations on physical protection."}
+      - {label: Revision 5 (NSS 13), date: "2011", change_summary: "Updated recommendations covering both theft and sabotage, published in the Nuclear Security Series."}
+    details:
+      scope: State physical protection regimes, categorization of nuclear material, requirements against unauthorized removal and sabotage, and transport security, at a recommendations level.
+      applicability: States, competent authorities and operators.
+      relevant_controls:
+        - Graded approach to physical protection
+        - Detection, delay and response
+        - Security culture
+    sources: [iaea-nuclear-security-series]
+    related: ["org:iaea", "regulation:cppnm-a", "regulation:10-cfr-73", "guidance:graded-approach", "guidance:security-culture"]
+    last_verified: 2026-12-20
+
+  - slug: cppnm-a
+    name: Convention on the Physical Protection of Nuclear Material and its 2005 Amendment
+    category: International safety and security
+    summary: The only legally binding international treaty on physical protection of nuclear material. The 2005 Amendment extended it to domestic use, storage and transport and to protection of facilities against sabotage.
+    issuing_authority: International Atomic Energy Agency (depositary)
+    jurisdiction: International (binding on states party)
+    doc_type: treaty
+    publication_date: "1980-03-03"
+    revision_date: "2005-07-08"
+    effective_date: "1987-02-08"
+    legal_status: "In force for its parties. The Amendment entered into force on 8 May 2016. Check the IAEA for current party lists. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/nuclear-security-series"
+    versions:
+      - {label: Opened for signature, date: "1980-03-03", change_summary: "Covered nuclear material in international transport."}
+      - {label: Entry into force, date: "1987-02-08", change_summary: "Convention became binding for its parties."}
+      - {label: Amendment adopted, date: "2005-07-08", change_summary: "Extended obligations to domestic use, storage and transport and to sabotage of facilities."}
+      - {label: Amendment entry into force, date: "2016-05-08", change_summary: "Amended obligations became binding for states that ratified them."}
+    details:
+      scope: Physical protection of nuclear material and facilities used for peaceful purposes, criminalization of certain offences and international cooperation.
+      applicability: States party, which implement obligations through national law and regulation.
+      relevant_controls:
+        - National physical protection regime
+        - International cooperation and information sharing
+    sources: [iaea, iaea-nuclear-security-series]
+    related: ["org:iaea", "regulation:iaea-nss-13", "regulation:10-cfr-73", "guidance:transport-security"]
+    last_verified: 2026-12-20
+
+  - slug: joint-convention
+    name: Joint Convention on the Safety of Spent Fuel Management and on the Safety of Radioactive Waste Management
+    category: International safety and security
+    summary: A legally binding international treaty in which parties commit to high safety standards for spent fuel and radioactive waste management and report on their programmes at regular review meetings.
+    issuing_authority: International Atomic Energy Agency (depositary)
+    jurisdiction: International (binding on contracting parties)
+    doc_type: treaty
+    publication_date: "1997-09-05"
+    revision_date: null
+    effective_date: "2001-06-18"
+    legal_status: "In force for its contracting parties. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/safety-standards"
+    versions:
+      - {label: Adopted, date: "1997-09-05", change_summary: "Adopted at a diplomatic conference convened by the IAEA."}
+      - {label: Entry into force, date: "2001-06-18", change_summary: "Convention became binding for its contracting parties."}
+    details:
+      scope: Safety of spent fuel and radioactive waste management, transboundary movements and disused sealed sources, with peer review through national reports.
+      applicability: Contracting parties, including the United States.
+      relevant_controls:
+        - National reporting and peer review
+        - Regulatory framework for waste safety
+    sources: [iaea, iaea-safety-standards]
+    related: ["org:iaea", "waste:spent-nuclear-fuel", "waste:iaea-waste-classes", "guidance:international-repository-programs", "regulation:convention-nuclear-safety"]
+    last_verified: 2026-12-20
+
+  - slug: convention-nuclear-safety
+    name: Convention on Nuclear Safety
+    category: International safety and security
+    summary: A legally binding international treaty committing parties operating land-based civil nuclear power plants to maintain high levels of safety, with obligations verified through national reports and peer review meetings.
+    issuing_authority: International Atomic Energy Agency (depositary)
+    jurisdiction: International (binding on contracting parties)
+    doc_type: treaty
+    publication_date: "1994-06-17"
+    revision_date: "2015"
+    effective_date: "1996-10-24"
+    legal_status: "In force for its contracting parties. The 2015 Vienna Declaration on Nuclear Safety set principles for implementing the convention's objective after Fukushima. Status as verified 2026-12-20."
+    official_url: "https://www.iaea.org/resources/safety-standards"
+    versions:
+      - {label: Adopted, date: "1994-06-17", change_summary: "Adopted at a diplomatic conference."}
+      - {label: Entry into force, date: "1996-10-24", change_summary: "Convention became binding for its contracting parties."}
+      - {label: Vienna Declaration on Nuclear Safety, date: "2015", change_summary: "Parties agreed principles for preventing accidents and mitigating releases, informed by Fukushima lessons."}
+    details:
+      scope: Legislative and regulatory frameworks, regulatory body independence, safety priority, siting, design, construction, operation and emergency preparedness for nuclear power plants.
+      applicability: Contracting parties with civil nuclear power plants, including the United States.
+      relevant_controls:
+        - Independent regulatory body
+        - Periodic safety assessment
+        - Emergency preparedness
+    sources: [iaea, iaea-safety-standards]
+    related: ["org:iaea", "regulation:iaea-sf-1", "incident:fukushima-daiichi-2011", "safety:operating-experience", "org:nrc"]
+    last_verified: 2026-12-20

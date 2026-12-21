@@ -1,0 +1,185 @@
+table: fuel_cycle_stages
+# The nuclear fuel cycle explained stage by stage at an educational level. No process parameters,
+# plant designs, material quantities or locations are given for any stage.
+items:
+  - slug: mining-and-milling
+    name: Uranium mining and milling
+    category: Front end
+    summary: Uranium is extracted from ore or from underground deposits by in-situ recovery and processed into a concentrate of uranium oxide known as yellowcake.
+    stage_order: 1
+    phase: front_end
+    details:
+      what_happens: "Uranium is recovered by open-pit or underground mining followed by milling, in which ore is crushed and treated chemically to dissolve the uranium, or by in-situ recovery, in which a solution is circulated through an underground ore body and pumped back to the surface. Either route ends with a uranium oxide concentrate (U3O8)."
+      inputs: [Uranium-bearing ore or groundwater-bearing deposits, Water and process chemicals, Energy]
+      outputs: [Uranium ore concentrate (yellowcake), Mill tailings or spent in-situ solutions that require long-term management]
+      key_materials: [Natural uranium (about 0.7% uranium-235)]
+      safety_and_environment: "The main hazards are radon gas, dust and long-lived decay products in tailings, plus groundwater protection at in-situ sites. Legacy Cold War-era mining left contamination that federal programmes are still cleaning up."
+      safeguards_and_security_notes: "Concentrate is a low-hazard material from a proliferation standpoint but is still accounted for and reported under international arrangements."
+      market_and_policy: "Most uranium used in U.S. reactors is imported; domestic production has been small in recent years and policymakers have sought to strengthen it."
+    sources: [nrc-materials, epa-radiation, world-nuclear-association]
+    related: ["material:uranium-ore-concentrate", "waste:mill-tailings", "facility:uranium-mine-mill", "facility:in-situ-recovery-facility", "isotope:rn-222", "REGULATED_BY regulation:umtrca", "guidance:uranium-mining-legacy"]
+    last_verified: 2026-12-20
+
+  - slug: conversion
+    name: Conversion
+    category: Front end
+    summary: Uranium concentrate is purified and turned into uranium hexafluoride (UF6), a compound that becomes a gas at modest temperatures and is the feed for enrichment.
+    stage_order: 2
+    phase: front_end
+    details:
+      what_happens: "Concentrate is purified and chemically converted to uranium hexafluoride. UF6 is solid at room temperature and is shipped in standardised steel cylinders, then heated to become a gas for enrichment."
+      inputs: [Uranium ore concentrate, Fluorine-containing chemicals]
+      outputs: [Natural uranium hexafluoride in cylinders]
+      key_materials: [Uranium hexafluoride]
+      safety_and_environment: "UF6 is chemically hazardous: if released it reacts with moisture to form hydrofluoric acid. Its chemical toxicity is a greater immediate hazard than its radioactivity, so conversion plants are regulated for chemical as well as radiological safety."
+      safeguards_and_security_notes: "Conversion output is accounted for and subject to international safeguards reporting."
+      market_and_policy: "Only a handful of commercial conversion providers exist worldwide, making this a concentrated step in the supply chain."
+    sources: [nrc-materials, world-nuclear-association]
+    related: ["material:uranium-hexafluoride", "facility:conversion-facility", "guidance:fuel-supply-security", "fuelcycle:enrichment"]
+    last_verified: 2026-12-20
+
+  - slug: enrichment
+    name: Enrichment
+    category: Front end
+    summary: Enrichment increases the share of uranium-235 from its natural level of about 0.7% to the few percent needed by most power reactors. Advanced reactors may need high-assay low-enriched uranium (HALEU), between 5% and 20%.
+    stage_order: 3
+    phase: front_end
+    details:
+      what_happens: "Commercial enrichment uses cascades of gas centrifuges that separate slightly lighter uranium-235 from uranium-238 in UF6 gas. The product is low-enriched uranium; the remainder is depleted uranium, which is stored as UF6 or converted to a more stable oxide."
+      inputs: [Natural uranium hexafluoride, Electricity]
+      outputs: [Low-enriched uranium hexafluoride, Depleted uranium hexafluoride]
+      key_materials: [Low-enriched uranium (LEU), HALEU, Depleted uranium]
+      safety_and_environment: "Hazards are mainly the chemical hazards of UF6 and the management of large depleted uranium inventories."
+      safeguards_and_security_notes: "Enrichment technology is sensitive because the same principle could produce weapons-usable material, so it is tightly controlled by export rules, national security requirements and IAEA safeguards. This Atlas does not describe enrichment equipment or processes beyond this level."
+      market_and_policy: "Enrichment capacity is concentrated in a few countries. A 2024 U.S. law banning imports of Russian enriched uranium (with waivers available through 2027) has made expanding domestic and allied enrichment, including HALEU, a policy priority."
+    sources: [nrc-materials, world-nuclear-association, doe-ne]
+    related: ["material:low-enriched-uranium", "material:haleu", "facility:enrichment-facility", "regulation:russian-uranium-import-ban", "guidance:fuel-supply-security", "REGULATED_BY regulation:10-cfr-110"]
+    last_verified: 2026-12-20
+
+  - slug: fuel-fabrication
+    name: Fuel fabrication
+    category: Front end
+    summary: Enriched uranium is converted to uranium dioxide powder, pressed and baked into ceramic pellets, sealed in metal tubes and assembled into fuel assemblies designed for a specific reactor type.
+    stage_order: 4
+    phase: front_end
+    details:
+      what_happens: "Enriched UF6 is converted to uranium dioxide powder, pressed into pellets and sintered into a hard ceramic. Pellets are loaded into zirconium-alloy tubes (cladding), which are sealed and bundled into assemblies. Advanced reactor fuels such as TRISO particles or metallic fuel follow different routes."
+      inputs: [Enriched uranium, Zirconium alloys and structural metals, Burnable absorbers in some designs]
+      outputs: [Fuel assemblies, Small volumes of low-level waste]
+      key_materials: [Uranium dioxide, Zirconium alloys, TRISO fuel (advanced designs)]
+      safety_and_environment: "Criticality safety is the defining concern: plants control the mass, shape and moderation of uranium in every process step. Chemical safety also applies."
+      safeguards_and_security_notes: "Material control and accounting tracks enriched uranium throughout fabrication."
+      market_and_policy: "Fuel is specific to reactor designs, so qualification of new fuels (accident tolerant fuels, TRISO, metallic HALEU fuels) is a long process involving irradiation testing."
+    sources: [nrc-materials, world-nuclear-association, doe-ne]
+    related: ["facility:fuel-fabrication-plant", "material:zirconium-alloys", "material:triso-fuel", "safety:criticality-safety", "technology:accident-tolerant-fuel"]
+    last_verified: 2026-12-20
+
+  - slug: irradiation
+    name: Irradiation in the reactor
+    category: Power generation
+    summary: Fuel spends several years in the reactor, where fission releases heat to generate electricity. Afterwards it is intensely radioactive and hot, and is called spent or used nuclear fuel.
+    stage_order: 5
+    phase: service
+    details:
+      what_happens: "Uranium-235 atoms split, releasing energy and neutrons that sustain the chain reaction. Some uranium-238 captures neutrons and becomes plutonium, part of which also fissions. Fission products accumulate and absorb neutrons, so fuel is periodically replaced, typically after several years in the core."
+      inputs: [Fresh fuel assemblies, Coolant and reactor systems]
+      outputs: [Electricity and heat, Spent fuel containing fission products, plutonium and other actinides]
+      key_materials: [Uranium-235, Uranium-238, Plutonium-239 (formed in the fuel)]
+      safety_and_environment: "The fundamental safety functions are controlling reactivity, cooling the fuel (including decay heat after shutdown) and confining radioactive material."
+      safeguards_and_security_notes: "Fuel inventories at reactors are under material accounting and, where applicable, international safeguards."
+      market_and_policy: "Reactors in the United States have operated at high capacity factors for two decades; license renewals to 60 and 80 years extend the life of the fleet."
+    sources: [nrc-reactors, eia, iaea]
+    related: ["reactor:pwr", "reactor:bwr", "isotope:u-235", "isotope:pu-239", "safety:fundamental-safety-functions", "safety:decay-heat-removal", "waste:spent-nuclear-fuel"]
+    last_verified: 2026-12-20
+
+  - slug: wet-storage
+    name: Spent fuel pool storage
+    category: Back end
+    summary: Freshly discharged fuel is stored underwater in pools for several years. The water cools the fuel and shields workers from radiation while the most intense radioactivity and heat decay.
+    stage_order: 6
+    phase: back_end
+    details:
+      what_happens: "Fuel assemblies are moved underwater from the reactor to steel-lined concrete pools, where racks hold them in a configuration that prevents criticality. Circulating water removes decay heat."
+      inputs: [Discharged fuel assemblies]
+      outputs: [Cooled fuel ready for dry storage]
+      key_materials: [Spent nuclear fuel, Borated or neutron-absorbing racks]
+      safety_and_environment: "Pool cooling, water inventory and criticality control are maintained by redundant systems. After the 2011 Fukushima accident, regulators required improved instrumentation of spent fuel pool water levels."
+      safeguards_and_security_notes: "Pools are inside protected areas of the plant."
+      market_and_policy: "Because the United States has no operating disposal facility for spent fuel, pools filled up and plants added dry storage."
+    sources: [nrc-waste, nrc-backgrounders]
+    related: ["waste:spent-nuclear-fuel", "safety:decay-heat-removal", "safety:criticality-safety", "fuelcycle:dry-storage", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: dry-storage
+    name: Dry cask storage
+    category: Back end
+    summary: After cooling in pools, spent fuel is sealed in steel canisters inside heavily shielded concrete or steel casks that are cooled passively by air.
+    stage_order: 7
+    phase: back_end
+    details:
+      what_happens: "Fuel is loaded into a canister underwater, dried, filled with inert gas, welded or bolted shut and placed in a shielding cask or concrete module. Natural air circulation removes the remaining decay heat without pumps or power."
+      inputs: [Cooled spent fuel]
+      outputs: [Fuel in passively cooled storage awaiting transport and disposal]
+      key_materials: [Stainless steel canisters, Concrete and steel shielding]
+      safety_and_environment: "The NRC licenses cask designs and storage installations and has found dry storage safe for long periods. Ageing management programmes inspect canisters over extended licence terms."
+      safeguards_and_security_notes: "Storage installations are protected under NRC security requirements; this Atlas does not describe them."
+      market_and_policy: "Dry storage was intended as an interim step, but without a repository it has become the long-term reality at most U.S. reactor sites, including shut-down plants. The federal government pays utilities damages for not accepting fuel as contracted under the Nuclear Waste Policy Act."
+    sources: [nrc-waste, nrc-backgrounders, gao]
+    related: ["waste:spent-nuclear-fuel", "facility:spent-fuel-storage-installation", "REGULATED_BY regulation:10-cfr-72", "guidance:interim-storage-policy", "guidance:nuclear-waste-fund", "fuelcycle:transport"]
+    last_verified: 2026-12-20
+
+  - slug: reprocessing
+    name: Reprocessing and recycling
+    category: Back end
+    summary: Reprocessing separates reusable uranium and plutonium from spent fuel so they can be made into new fuel, leaving high-level waste to be immobilised in glass. The United States does not reprocess commercial spent fuel today.
+    stage_order: 8
+    phase: back_end
+    details:
+      what_happens: "Spent fuel is chemically separated into uranium, plutonium and a high-level waste stream containing fission products and minor actinides. The waste is vitrified (turned into glass) for disposal; recovered plutonium can be made into mixed-oxide (MOX) fuel."
+      inputs: [Spent nuclear fuel]
+      outputs: [Recovered uranium and plutonium, Vitrified high-level waste, Other waste streams]
+      key_materials: [Plutonium, Recovered uranium, Vitrified high-level waste]
+      safety_and_environment: "Reprocessing plants handle highly radioactive liquids and produce several waste streams; their environmental and safety record is a central part of the policy debate."
+      safeguards_and_security_notes: "Separated plutonium is weapons-usable, which is why reprocessing is subject to the strictest safeguards and security and is a long-standing U.S. non-proliferation concern. No process details are given here."
+      market_and_policy: "France, Russia and a few other countries reprocess commercially. U.S. commercial reprocessing ended in the 1970s amid proliferation and cost concerns; some advanced reactor developers propose new recycling approaches."
+    sources: [world-nuclear-association, nrc-waste, crs]
+    related: ["material:plutonium", "waste:high-level-waste", "guidance:reprocessing-policy", "reactor:sfr", "isotope:pu-239"]
+    last_verified: 2026-12-20
+
+  - slug: geologic-disposal
+    name: Geologic disposal
+    category: Back end
+    summary: The internationally favoured solution for spent fuel and high-level waste is permanent disposal deep underground in stable rock, using engineered and natural barriers to isolate it for many thousands of years.
+    stage_order: 9
+    phase: back_end
+    details:
+      what_happens: "Waste is placed in durable containers, surrounded by buffer materials such as clay, and emplaced hundreds of metres underground in a geologic formation chosen for stability and slow groundwater movement. The system is designed so no single barrier has to perform perfectly."
+      inputs: [Spent fuel or vitrified high-level waste in disposal containers]
+      outputs: [Permanently isolated waste with long-term monitoring of the closed repository]
+      key_materials: [Copper or steel containers, Bentonite clay buffer, Host rock]
+      safety_and_environment: "Safety cases evaluate performance over very long time frames using standards set by the EPA and implemented by the NRC in the United States."
+      safeguards_and_security_notes: "Safeguards continue to apply to spent fuel after disposal in countries under IAEA agreements."
+      market_and_policy: "Finland is closest to operating the world's first repository for spent fuel, and Sweden has approved one. In the United States the Yucca Mountain licence application has been stalled since funding ended around 2010, and the government has pursued consent-based siting for storage and disposal. The Waste Isolation Pilot Plant disposes of defence transuranic waste."
+    sources: [nrc-waste, doe-ne, nwtrb, oecd-nea]
+    related: ["waste:spent-nuclear-fuel", "waste:high-level-waste", "facility:geologic-repository", "guidance:deep-geologic-repository-concept", "guidance:consent-based-siting", "REGULATED_BY regulation:10-cfr-63", "regulation:nwpa", "incident:wipp-2014"]
+    last_verified: 2026-12-20
+
+  - slug: transport
+    name: Transport of nuclear materials
+    category: Across the cycle
+    summary: Nuclear and radioactive materials move between every stage of the fuel cycle and to hospitals and industry in packages designed to contain them even in severe accidents.
+    stage_order: 10
+    phase: back_end
+    details:
+      what_happens: "Packages range from simple containers for low-activity medical shipments to massive casks for spent fuel. Package performance standards are set by the NRC and the Department of Transportation, consistent with IAEA transport regulations."
+      inputs: [Packaged radioactive materials]
+      outputs: [Safe delivery to licensed recipients]
+      key_materials: [Type A and Type B packages, Transport casks]
+      safety_and_environment: "Type B packages must withstand tests simulating severe accidents: impact, puncture, fire and immersion. Shipments of spent fuel in many countries have a strong safety record."
+      safeguards_and_security_notes: "Higher-risk shipments carry security requirements including advance notification and monitoring; route and schedule information is protected and never published here."
+      market_and_policy: "A future U.S. repository or consolidated interim storage facility would require large-scale spent fuel transport planning with states and tribes."
+    sources: [nrc-materials, phmsa-hmr-rad, iaea-safety-standards]
+    related: ["segment:radioactive-materials-transport", "REGULATED_BY regulation:10-cfr-71", "REGULATED_BY regulation:dot-hmr-radioactive", "guidance:transport-security", "category:radioactive-materials-transport"]
+    last_verified: 2026-12-20
+sources:
+  - {slug: phmsa-hmr-rad, name: Radioactive materials transportation (Hazardous Materials Regulations), publisher: Pipeline and Hazardous Materials Safety Administration, url: "https://www.phmsa.dot.gov/hazmat", license: U.S. Government work (public domain), access_method: manual}

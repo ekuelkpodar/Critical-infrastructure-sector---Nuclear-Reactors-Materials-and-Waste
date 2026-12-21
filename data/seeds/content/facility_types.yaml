@@ -1,0 +1,345 @@
+# Educational profiles of generic facility TYPES. Nothing here describes a real site.
+# No names, locations, layouts, inventories, security arrangements or system details are included by design.
+table: facility_types
+items:
+  - slug: light-water-power-plant
+    name: Light-water nuclear power plant
+    category: Power generation
+    summary: A commercial power station that uses a pressurised-water or boiling-water reactor to make steam and generate electricity. This is the type behind almost all U.S. nuclear electricity.
+    details:
+      purpose: Generate large amounts of steady, low-carbon electricity for the grid by using heat from nuclear fission to make steam that drives a turbine generator.
+      role_in_sector: Light-water power plants are the core of the civilian nuclear sector. They supply about one-fifth of U.S. electricity according to EIA, and they create most of the demand for fuel cycle services and most commercial spent fuel.
+      activities: [Reactor operation and power generation, Refuelling outages and maintenance, Chemistry and radiation protection, Spent fuel pool and dry cask storage operations, Emergency preparedness drills, Licensed operator training on plant-referenced simulators]
+      resource_requirements: [Enriched uranium fuel assemblies, Large volumes of cooling water or cooling towers, Reliable off-site electrical power and grid connection, Highly trained licensed operators and engineers, Qualified supply chain for safety-related parts]
+      workforce_roles: [Licensed reactor operators and senior reactor operators, Nuclear and mechanical engineers, Health physics technicians, Chemistry technicians, Maintenance and instrument technicians, Security officers, Emergency planners, Cybersecurity and IT/OT staff]
+      environmental_considerations: Very low life-cycle greenhouse gas emissions. Plants manage cooling water withdrawals and thermal discharges, control and monitor radioactive effluents, operate environmental monitoring programmes and store spent fuel on site pending a disposal pathway.
+      safety_practices: [Defense in depth with multiple barriers and containment, Redundant and diverse safety systems, Technical specifications and surveillance testing, Corrective action and operating experience programmes, Severe accident management and portable coping equipment, Off-site emergency planning with state and local agencies]
+      security_and_cyber_considerations: [Physical protection programme required under NRC rules, Access authorisation and fitness-for-duty programmes, Cyber security programme for critical digital assets under 10 CFR 73.54, Defensive architecture separating safety and control networks from business networks, Supply chain controls for digital components]
+      regulations: [atomic-energy-act, 10-cfr-50, 10-cfr-52, 10-cfr-20, 10-cfr-73, 10-cfr-73-54, 10-cfr-72, 40-cfr-190, price-anderson-act, nrc-rg-5-71, nei-08-09]
+      public_information: [NRC plant performance assessments under the reactor oversight process, Event notification reports, Annual radioactive effluent and environmental monitoring reports, Licensing documents in the NRC ADAMS public library, EIA generation and capacity statistics]
+    sources: [nrc-reactors, eia, nrc-backgrounders, applied-insight-editorial]
+    related: ["reactor:pwr", "reactor:bwr", "segment:civilian-nuclear-power", "category:power-generation-utilities", "safety:defense-in-depth", "REGULATED_BY regulation:10-cfr-73-54"]
+    last_verified: 2026-12-20
+
+  - slug: research-test-reactor
+    name: Research and test reactor
+    category: Research
+    summary: A small, non-power reactor used for education, scientific research, materials testing and isotope production, often located at a university or laboratory.
+    details:
+      purpose: Provide neutrons for research, training and services rather than produce electricity.
+      role_in_sector: Research reactors train students and operators, support neutron science, test fuels and materials for power reactors, and in some cases produce medical and industrial isotopes.
+      activities: [Student training and laboratory courses, Neutron activation analysis, Neutron scattering and imaging, Materials and fuel irradiation testing, Isotope production]
+      resource_requirements: [Reactor fuel suited to the design, Licensed operators, Experimental facilities and instruments, Radiation protection programme, University or laboratory funding]
+      workforce_roles: [Reactor operators and supervisors, Researchers and students, Health physicists, Reactor and experiment engineers, Facility managers]
+      environmental_considerations: Low power levels mean small effluents and small volumes of waste compared with power reactors; facilities still monitor releases and manage spent fuel and activated components.
+      safety_practices: [Technical specifications and safety analysis, Experiment review committees, Radiation protection and ALARA programmes, Emergency planning proportional to the hazard]
+      security_and_cyber_considerations: [Physical protection graded to the facility and its material, Access controls for campus settings, Protection of control console and data systems]
+      regulations: [10-cfr-50, 10-cfr-20, 10-cfr-73, atomic-energy-act]
+      public_information: [NRC licensing and inspection records for research and test reactors, University and laboratory programme websites]
+    sources: [nrc-reactors, iaea, doe-ne]
+    related: ["reactor:research-pool-reactor", "application:neutron-activation-analysis", "application:neutron-scattering", "segment:scientific-research", "category:research-national-labs"]
+    last_verified: 2026-12-20
+
+  - slug: uranium-mine-mill
+    name: Conventional uranium mine and mill
+    category: Fuel cycle - front end
+    summary: An open-pit or underground mine with a mill that crushes ore and chemically extracts uranium to produce uranium ore concentrate.
+    details:
+      purpose: Recover uranium from ore and produce uranium ore concentrate (often called yellowcake) for conversion.
+      role_in_sector: The first step of the nuclear fuel cycle. Mill operations also generate mill tailings that require long-term management.
+      activities: [Exploration and mining, Ore crushing and grinding, Chemical leaching and recovery, Drying and packaging of concentrate, Tailings management, Reclamation]
+      resource_requirements: [Ore deposits, Water and reagents, Energy, Mining and milling workforce, Tailings impoundments]
+      workforce_roles: [Miners and equipment operators, Mill operators, Geologists and mining engineers, Radiation safety officers, Environmental technicians]
+      environmental_considerations: Radon emissions, groundwater protection and tailings stabilisation are key concerns. Legacy sites from past mining show the importance of reclamation and long-term stewardship.
+      safety_practices: [Radiation protection including radon control, Mine safety programmes, Tailings impoundment monitoring, Environmental monitoring]
+      security_and_cyber_considerations: [Inventory accountability for concentrate, Protection of process control systems, Transport security for shipments]
+      regulations: [atomic-energy-act, umtrca, 10-cfr-20, 40-cfr-190]
+      public_information: [NRC and Agreement State licensing documents, EIA uranium production reports, EPA information on uranium mining]
+    sources: [nrc-materials, eia, epa-radiation]
+    related: ["fuelcycle:mining-and-milling", "material:uranium-ore-concentrate", "waste:mill-tailings", "guidance:uranium-mining-legacy", "category:uranium-mining-milling"]
+    last_verified: 2026-12-20
+
+  - slug: in-situ-recovery-facility
+    name: In-situ recovery facility
+    category: Fuel cycle - front end
+    summary: A uranium production operation that dissolves uranium underground and pumps the solution to the surface, avoiding conventional excavation.
+    details:
+      purpose: Recover uranium from suitable underground deposits using wells, then process the solution into uranium ore concentrate.
+      role_in_sector: In-situ recovery has been the predominant uranium production method in the United States in recent years, according to EIA reporting.
+      activities: [Wellfield development, Circulation of leaching solution, Ion exchange processing, Drying and packaging concentrate, Groundwater restoration]
+      resource_requirements: [Suitable permeable ore bodies bounded by impermeable layers, Water and reagents, Wellfield equipment, Processing plant]
+      workforce_roles: [Wellfield operators, Process operators, Hydrogeologists, Radiation safety staff, Environmental compliance staff]
+      environmental_considerations: Less surface disturbance than conventional mining, but groundwater protection, excursion monitoring and aquifer restoration are central.
+      safety_practices: [Monitoring wells for excursions, Radiation protection, Chemical safety, Groundwater restoration programmes]
+      security_and_cyber_considerations: [Accountability for concentrate, Protection of remote wellfield monitoring systems]
+      regulations: [atomic-energy-act, umtrca, 10-cfr-20, 40-cfr-190]
+      public_information: [NRC and Agreement State licensing documents, EIA domestic uranium production reports]
+    sources: [nrc-materials, eia]
+    related: ["fuelcycle:mining-and-milling", "material:uranium-ore-concentrate", "guidance:groundwater-protection", "category:uranium-mining-milling"]
+    last_verified: 2026-12-20
+
+  - slug: conversion-facility
+    name: Uranium conversion facility
+    category: Fuel cycle - front end
+    summary: A chemical plant that converts uranium ore concentrate into uranium hexafluoride, the form needed for enrichment.
+    details:
+      purpose: Purify uranium and convert it to uranium hexafluoride (UF6).
+      role_in_sector: Conversion is a specialised step with few suppliers worldwide, making it important for fuel supply security.
+      activities: [Receipt of concentrate, Purification, Chemical conversion to UF6, Filling and shipping cylinders]
+      resource_requirements: [Uranium ore concentrate, Chemical reagents including fluorine compounds, Energy, Skilled chemical operators]
+      workforce_roles: [Chemical operators, Chemical engineers, Radiation and chemical safety specialists, Quality and laboratory staff]
+      environmental_considerations: Management of chemical and radiological emissions and wastes, including hazards from fluorine compounds.
+      safety_practices: [Chemical process safety including hazards of UF6 and hydrogen fluoride, Radiation protection, Emergency planning with local responders]
+      security_and_cyber_considerations: [Material accountability, Protection of process control systems, Transport security for cylinders]
+      regulations: [atomic-energy-act, 10-cfr-20, 10-cfr-71, 40-cfr-190]
+      public_information: [NRC licensing documents, EIA uranium marketing reports]
+    sources: [nrc-materials, world-nuclear-association, eia]
+    related: ["fuelcycle:conversion", "material:uranium-hexafluoride", "category:conversion-enrichment", "guidance:fuel-supply-security"]
+    last_verified: 2026-12-20
+
+  - slug: enrichment-facility
+    name: Uranium enrichment facility
+    category: Fuel cycle - front end
+    summary: A facility that increases the proportion of the fissile isotope uranium-235 so uranium can be used as reactor fuel.
+    details:
+      purpose: Produce low-enriched uranium for reactor fuel. Modern commercial plants use gas centrifuge technology.
+      role_in_sector: Enrichment is one of the most strategically important and concentrated fuel cycle steps, with policy attention on domestic capability and HALEU for advanced reactors.
+      activities: [Receipt and feeding of UF6 cylinders, Enrichment, Product and depleted uranium cylinder handling, Material accountability]
+      resource_requirements: [Natural UF6 feed, Electricity, Specialised equipment, Highly trained workforce]
+      workforce_roles: [Plant operators, Engineers, Safeguards and accountability specialists, Radiation and chemical safety staff, Security staff]
+      environmental_considerations: Management of depleted uranium tails and chemical hazards; centrifuge enrichment uses much less electricity than older gaseous diffusion technology.
+      safety_practices: [Chemical safety for UF6, Criticality safety controls, Radiation protection, Emergency planning]
+      security_and_cyber_considerations: [Physical protection and information security under NRC rules, International safeguards and export controls, Protection of classified and sensitive technology information]
+      regulations: [atomic-energy-act, 10-cfr-20, 10-cfr-73, 10-cfr-110, 10-cfr-71]
+      public_information: [NRC licensing documents (excluding protected information), DOE and EIA fuel market information]
+    sources: [nrc-materials, doe-ne, world-nuclear-association]
+    related: ["fuelcycle:enrichment", "material:low-enriched-uranium", "material:haleu", "category:conversion-enrichment", "safety:criticality-safety"]
+    last_verified: 2026-12-20
+
+  - slug: fuel-fabrication-plant
+    name: Fuel fabrication plant
+    category: Fuel cycle - front end
+    summary: A facility that turns enriched uranium into ceramic pellets and assembles them into fuel rods and fuel assemblies for reactors.
+    details:
+      purpose: Manufacture reactor fuel assemblies to precise specifications.
+      role_in_sector: The final front-end step before fuel enters a reactor. New fuel types such as accident-tolerant fuel and TRISO particles are adding new fabrication lines.
+      activities: [Conversion of UF6 to uranium dioxide powder, Pellet pressing and sintering, Rod loading and welding, Assembly and inspection, Quality assurance]
+      resource_requirements: [Enriched uranium, Zirconium alloy cladding and structural parts, Precision manufacturing equipment, Quality assurance programme]
+      workforce_roles: [Manufacturing operators, Process and quality engineers, Criticality safety engineers, Radiation protection staff, Inspectors]
+      environmental_considerations: Control of airborne and liquid releases and management of low-level and chemical wastes.
+      safety_practices: [Nuclear criticality safety programmes based on the double contingency principle, Chemical safety, Radiation protection, Quality assurance]
+      security_and_cyber_considerations: [Material control and accounting, Physical protection graded to material category, Protection of manufacturing control systems]
+      regulations: [atomic-energy-act, 10-cfr-20, 10-cfr-71, 10-cfr-73]
+      public_information: [NRC fuel cycle facility licensing and inspection documents]
+    sources: [nrc-materials, doe-ne]
+    related: ["fuelcycle:fuel-fabrication", "material:zirconium-alloys", "material:triso-fuel", "safety:criticality-safety", "category:fuel-fabrication-services"]
+    last_verified: 2026-12-20
+
+  - slug: spent-fuel-storage-installation
+    name: Independent spent fuel storage installation
+    category: Fuel cycle - back end
+    summary: A licensed area, usually at a reactor site, where spent fuel is stored in robust dry casks after cooling in a pool.
+    details:
+      purpose: Store spent fuel safely and securely in passively cooled casks until it can be transported to a disposal or consolidated storage facility.
+      role_in_sector: Because the United States has no operating repository for commercial spent fuel, dry storage installations hold a growing share of it, including at shut-down reactor sites.
+      activities: [Loading fuel from pools into canisters, Drying and sealing, Transfer to storage pads or modules, Monitoring and inspection, Aging management]
+      resource_requirements: [Licensed cask systems, Concrete pads or modules, Heavy lifting equipment, Trained crews]
+      workforce_roles: [Cask loading crews, Engineers, Health physics staff, Security officers, Quality assurance staff]
+      environmental_considerations: Casks are passively cooled by air and shield radiation; monitoring confirms low dose at site boundaries.
+      safety_practices: [Passive heat removal, Criticality safety by design, Leak-tight confinement, Aging management for long-term storage]
+      security_and_cyber_considerations: [Physical protection under NRC rules, Monitoring systems protected from tampering]
+      regulations: [10-cfr-72, 10-cfr-20, 10-cfr-73, nwpa]
+      public_information: [NRC lists of licensed storage installations and cask designs, NRC backgrounders on dry cask storage]
+    sources: [nrc-waste, nrc-backgrounders, nwtrb]
+    related: ["fuelcycle:dry-storage", "waste:spent-nuclear-fuel", "guidance:interim-storage-policy", "REGULATED_BY regulation:10-cfr-72"]
+    last_verified: 2026-12-20
+
+  - slug: llw-disposal-facility
+    name: Low-level radioactive waste disposal facility
+    category: Waste management
+    summary: A licensed near-surface facility where low-level radioactive waste from power plants, hospitals, universities and industry is permanently disposed of.
+    details:
+      purpose: Isolate low-level waste so that it does not pose an unacceptable risk while its radioactivity decays.
+      role_in_sector: Commercial LLW disposal sites serve generators across many states under the interstate compact system; there are only a few in the United States.
+      activities: [Waste receipt and verification, Placement in engineered disposal units, Environmental monitoring, Closure and long-term care]
+      resource_requirements: [Suitable site characteristics, Engineered barriers, Waste acceptance criteria, Long-term funding]
+      workforce_roles: [Waste handlers, Health physicists, Environmental scientists, Regulatory compliance staff]
+      environmental_considerations: Site selection and engineered barriers limit migration to groundwater; long-term monitoring and institutional control continue after closure.
+      safety_practices: [Waste classification and acceptance criteria, Radiation protection, Performance assessment, Environmental monitoring]
+      security_and_cyber_considerations: [Access control, Records management for waste manifests]
+      regulations: [10-cfr-61, llrwpa, 10-cfr-20, atomic-energy-act]
+      public_information: [NRC and Agreement State licensing documents, Compact commission reports]
+    sources: [nrc-waste, crs]
+    related: ["waste:class-a-llw", "waste:class-b-llw", "waste:class-c-llw", "guidance:llw-compacts", "category:waste-treatment-disposal"]
+    last_verified: 2026-12-20
+
+  - slug: geologic-repository
+    name: Deep geologic repository
+    category: Waste management
+    summary: A deep underground facility designed to permanently isolate spent fuel, high-level waste or transuranic waste from people and the environment.
+    details:
+      purpose: Provide permanent disposal of long-lived radioactive waste using natural and engineered barriers.
+      role_in_sector: The endpoint of the back end of the fuel cycle. In the United States one repository operates for defense transuranic waste; there is none yet for commercial spent fuel.
+      activities: [Site characterisation, Underground construction, Waste emplacement, Performance monitoring, Closure planning]
+      resource_requirements: [Suitable stable geology, Engineered barrier materials, Long-term institutional commitment, Specialised mining and engineering workforce]
+      workforce_roles: [Geologists and hydrologists, Mining engineers, Waste handlers, Performance assessment scientists, Health physicists]
+      environmental_considerations: Safety cases must show isolation over very long timescales; EPA standards set long-term release and dose limits.
+      safety_practices: [Multiple barriers, Performance assessment, Underground safety and ventilation, Waste acceptance criteria]
+      security_and_cyber_considerations: [Physical protection of waste handling facilities, Long-term records and markers]
+      regulations: [nwpa, 10-cfr-63, 40-cfr-191, 40-cfr-197]
+      public_information: [DOE and NWTRB reports, NRC licensing records, International programme reports]
+    sources: [nwtrb, doe-em, iaea-safety-standards]
+    related: ["fuelcycle:geologic-disposal", "waste:transuranic-waste", "waste:high-level-waste", "guidance:deep-geologic-repository-concept", "incident:wipp-2014"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-pharmacy
+    name: Nuclear pharmacy
+    category: Nuclear medicine
+    summary: A specialised pharmacy that prepares and dispenses radiopharmaceuticals in patient-specific doses for hospitals and imaging centres.
+    details:
+      purpose: Compound, measure and deliver radioactive drugs safely and on time, often early in the morning because of short half-lives.
+      role_in_sector: Nuclear pharmacies link isotope producers with the clinics that perform diagnostic and therapeutic procedures.
+      activities: [Elution of technetium generators, Radiopharmaceutical kit preparation, Dose measurement and labelling, Quality control, Delivery to clinics]
+      resource_requirements: [Supply of radionuclides and generators, Shielded workstations, Dose calibrators, Licensed nuclear pharmacists, Rapid delivery logistics]
+      workforce_roles: [Authorized nuclear pharmacists, Pharmacy technicians, Radiation safety officers, Drivers trained in radioactive material transport]
+      environmental_considerations: Short-lived waste is often held for decay in storage before disposal as ordinary waste where permitted.
+      safety_practices: [ALARA practices and shielding, Contamination control, Dose verification, Aseptic preparation]
+      security_and_cyber_considerations: [Source and material accountability, Secure delivery practices, Protection of ordering and patient data systems]
+      regulations: [10-cfr-35, 10-cfr-20, 10-cfr-71, dot-hmr-radioactive]
+      public_information: [NRC and Agreement State licensing information, FDA drug approvals]
+    sources: [nrc-materials, snmmi, fda-radiation]
+    related: ["isotope:tc-99m", "isotope:mo-99", "segment:nuclear-medicine", "category:nuclear-medicine-radiopharmacy", "guidance:isotope-supply-resilience"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-medicine-department
+    name: Hospital nuclear medicine department
+    category: Nuclear medicine
+    summary: A hospital or clinic unit that uses small amounts of radioactive drugs to image organ function and to treat diseases such as thyroid conditions and some cancers.
+    details:
+      purpose: Diagnose and treat disease using radiopharmaceuticals and imaging equipment such as gamma cameras, SPECT and PET scanners.
+      role_in_sector: Nuclear medicine is one of the most widespread beneficial uses of radioactive material and a major link between the nuclear and healthcare sectors.
+      activities: [Diagnostic imaging, Radiopharmaceutical therapy, Patient preparation and release instructions, Quality control of equipment, Waste management]
+      resource_requirements: [Radiopharmaceutical supply, Imaging equipment, Shielded areas, Authorized users and medical physicists]
+      workforce_roles: [Nuclear medicine physicians, Nuclear medicine technologists, Medical physicists, Radiation safety officers, Nurses]
+      environmental_considerations: Management of short-lived waste and patient release criteria to limit doses to family members and the public.
+      safety_practices: [Written directives for therapy, Medical event reporting, ALARA, Patient release instructions]
+      security_and_cyber_considerations: [Security of radioactive materials, Cybersecurity of imaging systems and medical networks]
+      regulations: [10-cfr-35, 10-cfr-20, 10-cfr-37]
+      public_information: [Professional society patient information, NRC medical use guidance]
+    sources: [nrc-materials, snmmi, fda-radiation]
+    related: ["application:pet-imaging", "application:spect-imaging", "application:radioligand-therapy", "technology:medical-imaging-systems", "sector:healthcare-and-public-health"]
+    last_verified: 2026-12-20
+
+  - slug: radiation-therapy-center
+    name: Radiation therapy centre
+    category: Nuclear medicine
+    summary: A clinical facility that treats cancer using high-energy radiation from linear accelerators, sealed sources or other equipment.
+    details:
+      purpose: Deliver precisely planned radiation doses to tumours while sparing healthy tissue.
+      role_in_sector: Radiation therapy is a major cancer treatment; some centres use radioactive sources for brachytherapy or gamma stereotactic radiosurgery.
+      activities: [Treatment planning, External beam therapy, Brachytherapy, Quality assurance, Patient follow-up]
+      resource_requirements: [Linear accelerators or source-based units, Shielded treatment rooms, Treatment planning systems, Medical physicists and dosimetrists]
+      workforce_roles: [Radiation oncologists, Medical physicists, Dosimetrists, Radiation therapists, Nurses]
+      environmental_considerations: Shielding protects staff and the public; disused sources are returned or disposed of properly.
+      safety_practices: [Independent verification of treatment plans, Machine quality assurance, Incident learning systems, Source safety and security]
+      security_and_cyber_considerations: [Security of high-activity sources where present, Cybersecurity of treatment planning and delivery systems]
+      regulations: [10-cfr-35, 10-cfr-37, 10-cfr-20]
+      public_information: [Professional society patient information, NRC and Agreement State licensing information]
+    sources: [nrc-materials, fda-radiation, ncrp]
+    related: ["application:teletherapy", "application:brachytherapy", "technology:linear-accelerators", "org:astro", "org:aapm"]
+    last_verified: 2026-12-20
+
+  - slug: cyclotron-facility
+    name: Cyclotron facility
+    category: Nuclear medicine
+    summary: A facility with a particle accelerator that produces short-lived radioisotopes, such as fluorine-18 for PET imaging.
+    details:
+      purpose: Produce accelerator-made radionuclides and radiopharmaceuticals for local or regional use.
+      role_in_sector: Cyclotrons supply PET isotopes that decay too quickly to ship far, and are increasingly used for other medical isotopes.
+      activities: [Target irradiation, Radiochemistry synthesis, Quality control, Dispensing and distribution]
+      resource_requirements: [Cyclotron and shielded vault, Hot cells and synthesis modules, Target materials including enriched stable isotopes, Radiochemists and engineers]
+      workforce_roles: [Cyclotron engineers, Radiochemists, Pharmacists, Quality control analysts, Radiation safety officers]
+      environmental_considerations: Management of activated components and short-lived waste; monitoring of airborne releases.
+      safety_practices: [Shielding and interlocks, Contamination control, Good manufacturing practice, Radiation monitoring]
+      security_and_cyber_considerations: [Access control, Protection of accelerator and production control systems]
+      regulations: [10-cfr-20, 10-cfr-35, 10-cfr-71]
+      public_information: [FDA drug approvals, Professional society resources]
+    sources: [fda-radiation, snmmi, nrc-materials]
+    related: ["technology:cyclotrons", "isotope:f-18", "isotope:ga-68", "material:enriched-stable-isotopes", "application:pet-imaging"]
+    last_verified: 2026-12-20
+
+  - slug: industrial-irradiator
+    name: Industrial irradiator
+    category: Industrial applications
+    summary: A facility that uses gamma radiation, electron beams or X-rays to sterilise medical devices, treat food or modify materials.
+    details:
+      purpose: Deliver controlled radiation doses to products in bulk for sterilisation, food safety or materials processing.
+      role_in_sector: Irradiation sterilises a large share of single-use medical devices and supports food safety and materials industries.
+      activities: [Product loading and conveyor operation, Dose mapping and dosimetry, Source or machine maintenance, Quality release]
+      resource_requirements: [Cobalt-60 sources or electron beam and X-ray machines, Shielded processing cells, Dosimetry systems, Trained operators]
+      workforce_roles: [Irradiator operators, Radiation safety officers, Quality assurance specialists, Maintenance technicians]
+      environmental_considerations: Sealed sources produce no radioactive effluent in normal operation; disused sources must be returned or disposed of.
+      safety_practices: [Interlocks and access controls to prevent exposure, Source position monitoring, Operator training, Emergency procedures]
+      security_and_cyber_considerations: [Security of high-activity sources under NRC rules, Protection of control systems, Trustworthiness and reliability programmes]
+      regulations: [10-cfr-37, 10-cfr-20, 10-cfr-71]
+      public_information: [NRC and Agreement State licensing information, FDA information on food irradiation]
+    sources: [nrc-materials, fda-radiation]
+    related: ["application:medical-device-sterilization", "application:food-irradiation", "isotope:co-60", "technology:gamma-irradiators", "guidance:radioactive-source-security"]
+    last_verified: 2026-12-20
+
+  - slug: national-laboratory
+    name: National laboratory (nuclear research)
+    category: Research
+    summary: A federally funded research centre that performs nuclear energy, science and security research, often with unique test reactors, hot cells and user facilities.
+    details:
+      purpose: Advance nuclear science and technology, support industry and government, and steward unique capabilities.
+      role_in_sector: National laboratories develop and test advanced reactors and fuels, produce some isotopes, support nonproliferation and train researchers.
+      activities: [Reactor and fuel research, Materials testing, Isotope research and production, Modelling and simulation, Nonproliferation and security research, User facility operation]
+      resource_requirements: [Federal funding, Specialised facilities, Highly skilled scientists and engineers, Partnerships with universities and industry]
+      workforce_roles: [Scientists and engineers, Technicians, Health physicists, Facility operators, Security staff]
+      environmental_considerations: Legacy contamination at some sites is addressed by DOE environmental management programmes.
+      safety_practices: [DOE nuclear safety requirements, Integrated safety management, Radiation protection]
+      security_and_cyber_considerations: [DOE security requirements, Protection of sensitive research information, Cybersecurity of research and operational networks]
+      regulations: [atomic-energy-act, 10-cfr-20]
+      public_information: [Laboratory websites and reports, DOE OSTI publications]
+    sources: [doe-ne, doe-osti, doe-em]
+    related: ["org:idaho-national-laboratory", "org:oak-ridge-national-laboratory", "segment:scientific-research", "category:research-national-labs", "reactor:microreactor"]
+    last_verified: 2026-12-20
+
+  - slug: decommissioning-site
+    name: Reactor decommissioning site
+    category: Waste management
+    summary: A former power or research reactor site where equipment is being removed, structures decontaminated and the land prepared for release.
+    details:
+      purpose: Safely reduce residual radioactivity so the site licence can be terminated and the land reused.
+      role_in_sector: A growing number of U.S. reactors are in decommissioning; it is a major market for specialised services.
+      activities: [Spent fuel transfer to dry storage, Dismantling and segmentation, Decontamination, Waste packaging and shipment, Final status surveys]
+      resource_requirements: [Decommissioning trust funds, Specialised tools and remote handling, Waste disposal capacity, Experienced workforce]
+      workforce_roles: [Project managers, Health physicists, Demolition and segmentation crews, Waste brokers, Environmental scientists]
+      environmental_considerations: Groundwater and soil characterisation, waste minimisation and site restoration to licence termination criteria.
+      safety_practices: [Radiation protection for changing work conditions, Industrial safety for demolition, Contamination control, Waste characterisation]
+      security_and_cyber_considerations: [Physical protection of remaining spent fuel, Adjusting security as hazards decrease, Records retention]
+      regulations: [10-cfr-50, 10-cfr-20, 10-cfr-72, 10-cfr-61]
+      public_information: [NRC decommissioning status reports, Post-shutdown activities reports, Community advisory panel meetings]
+    sources: [nrc-reactors, nrc-backgrounders, gao]
+    related: ["segment:decommissioning", "guidance:site-restoration", "category:decommissioning-services", "technology:robotics-remote-handling"]
+    last_verified: 2026-12-20
+
+  - slug: isotope-production-facility
+    name: Isotope production facility
+    category: Research
+    summary: A facility that makes radioisotopes for medicine, industry and research, using reactors, accelerators or chemical separation.
+    details:
+      purpose: Produce and purify radioisotopes for downstream manufacturers, pharmacies and researchers.
+      role_in_sector: Medical isotope supply depends on a small number of production facilities worldwide, making each one important for resilience.
+      activities: [Target preparation and irradiation, Chemical processing in hot cells, Quality control, Packaging and shipping]
+      resource_requirements: [Reactor or accelerator access, Hot cells, Target materials, Skilled radiochemists, Reliable transport]
+      workforce_roles: [Radiochemists, Hot cell operators, Quality assurance staff, Health physicists, Logistics specialists]
+      environmental_considerations: Management of liquid and solid radioactive wastes and airborne releases from processing.
+      safety_practices: [Shielding and remote handling, Criticality safety where fissile targets are used, Contamination control]
+      security_and_cyber_considerations: [Material accountability, Source security, Protection of production control systems]
+      regulations: [10-cfr-50, 10-cfr-20, 10-cfr-71, 10-cfr-37]
+      public_information: [DOE Isotope Program information, OECD Nuclear Energy Agency supply reports]
+    sources: [doe-ne, oecd-nea, nrc-materials]
+    related: ["application:isotope-production", "isotope:mo-99", "isotope:lu-177", "guidance:isotope-supply-resilience", "incident:mo-99-shortage-2009"]
+    last_verified: 2026-12-20

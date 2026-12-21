@@ -1,0 +1,701 @@
+# Sector-level and industry-level relationships only. No companies, facilities, locations, quantities or
+# operational dependency chains. Link widths in diagrams are NOT quantitative.
+# direction: to_primary = the other sector supplies the Nuclear sector; from_primary = the Nuclear sector supplies it.
+# evidence_status: documented / widely_accepted / illustrative.
+cross_sector:
+- sector: energy
+  flows:
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: firm, low-carbon electricity
+    description: Nuclear plants supply around a fifth of U.S. electricity and about half of carbon-free generation to the
+      grid.
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: offsite power and transmission
+    description: Reactors need reliable offsite power for safety systems and transmission to deliver output; loss of offsite
+      power is an analysed event.
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: fuel cycle energy inputs
+    description: Conversion and enrichment are electricity-intensive industrial processes.
+  direct_dependencies:
+  - Grid operators rely on nuclear output for baseload supply
+  - Plants rely on offsite power and grid stability for normal and safe shutdown operation
+  indirect_dependencies:
+  - Electricity markets and policy affect the economics of existing plants
+  economic_significance: Nuclear energy is part of the Energy Sector's generation mix while being a separate critical infrastructure
+    sector; the two are tightly interdependent.
+  shared_infrastructure:
+  - Transmission network
+  - Grid control centres
+  - Fuel transport routes
+  resilience_considerations:
+  - Plants are designed to cope with loss of offsite power using onsite emergency power
+  - Coordinated restoration planning between grid operators and plants
+  cooperation_opportunities:
+  - Joint grid reliability planning
+  - Shared OT cybersecurity lessons
+  - Coordinated extreme-weather preparation
+  public_research:
+  - eia
+  - doe-ne
+  confidence: high
+  evidence_status: documented
+  sources:
+  - eia
+  - cisa-nuclear-sector
+  - doe-ne
+- sector: healthcare-and-public-health
+  flows:
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: medical isotopes and radiation therapy sources
+    description: Reactor- and accelerator-produced isotopes supply diagnostic imaging and therapy.
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: radiation medicine expertise and emergency medical response
+    description: Hospitals provide care for radiation injuries and contamination and support emergency planning.
+  direct_dependencies:
+  - Nuclear medicine depends on a fragile isotope supply chain
+  - Emergency plans rely on hospitals able to receive contaminated patients
+  indirect_dependencies:
+  - Research reactor ageing affects isotope availability
+  economic_significance: Nuclear medicine is one of the largest beneficial uses of radioactive material, with tens of millions
+    of procedures worldwide each year.
+  shared_infrastructure:
+  - Air and road transport networks for short-lived isotopes
+  resilience_considerations:
+  - Diversify isotope production
+  - Hospital radiological emergency preparedness
+  cooperation_opportunities:
+  - Isotope supply monitoring
+  - Joint emergency exercises
+  - Source security programmes for blood irradiators and teletherapy units
+  public_research:
+  - oecd-nea
+  - snmmi
+  confidence: high
+  evidence_status: documented
+  sources:
+  - snmmi
+  - oecd-nea
+  - cisa-nuclear-sector
+- sector: transportation-systems
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: shipment of fuel, isotopes and waste
+    description: Road, rail, sea and air carriers move radioactive materials under NRC and DOT rules.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: packaged radioactive cargo
+    description: The sector ships millions of packages a year worldwide, mostly medical and industrial.
+  direct_dependencies:
+  - Isotope delivery depends on timely air and road transport
+  - Future spent fuel shipments depend on rail
+  indirect_dependencies:
+  - Shipping denials can delay medical deliveries
+  economic_significance: Transport is the link between every stage of the fuel cycle and between isotope producers and users.
+  shared_infrastructure:
+  - Rail and highway networks
+  - Airports and ports
+  resilience_considerations:
+  - Multiple routes and carriers for time-critical isotopes
+  - Route emergency response planning
+  cooperation_opportunities:
+  - Carrier training
+  - Transport security coordination
+  public_research:
+  - iaea
+  confidence: high
+  evidence_status: documented
+  sources:
+  - nrc-materials
+  - iaea
+  - cisa-nuclear-sector
+- sector: water-and-wastewater
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: cooling and makeup water
+    description: Most plants draw large volumes of water for cooling and return most of it.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: monitoring and effluent controls
+    description: Licensed effluent limits and monitoring protect water bodies near plants.
+  direct_dependencies:
+  - Cooling water availability and temperature affect plant output
+  indirect_dependencies:
+  - Drought and heat waves can force power reductions
+  economic_significance: Water is the main environmental interface of a nuclear plant.
+  shared_infrastructure:
+  - Rivers, lakes and coastal waters
+  resilience_considerations:
+  - Climate adaptation for intake temperatures and flooding
+  cooperation_opportunities:
+  - Shared watershed monitoring data
+  public_research:
+  - epa-radiation
+  confidence: medium
+  evidence_status: widely_accepted
+  sources:
+  - epa-radiation
+  - cisa-nuclear-sector
+- sector: chemical
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: process chemicals and fluorine compounds
+    description: Conversion uses chemical feedstocks such as hydrofluoric acid; plants use water treatment chemicals.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: isotope and radiation services
+    description: Industrial gauges and irradiation services support chemical processing.
+  direct_dependencies:
+  - Conversion and fuel fabrication depend on chemical supplies
+  indirect_dependencies:
+  - Shared hazardous materials transport rules
+  economic_significance: The sectors share process safety disciplines and some suppliers.
+  shared_infrastructure:
+  - Hazmat transport networks
+  - Industrial control system suppliers
+  resilience_considerations:
+  - Supplier diversification for key chemicals
+  cooperation_opportunities:
+  - Shared OT security and process safety lessons
+  public_research:
+  - cisa-sectors
+  confidence: medium
+  evidence_status: widely_accepted
+  sources:
+  - cisa-sectors
+  - cisa-nuclear-sector
+- sector: critical-manufacturing
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: large components and nuclear-grade parts
+    description: Vessels, pumps, valves, turbines and instrumentation come from specialised manufacturers.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: radiography and sterilisation services
+    description: Radiation-based testing assures weld and casting quality.
+  direct_dependencies:
+  - Long lead times for nuclear-qualified components
+  indirect_dependencies:
+  - Counterfeit and fraudulent items are a known supply chain risk
+  economic_significance: A small qualified supplier base makes nuclear manufacturing a strategic capability.
+  shared_infrastructure:
+  - Heavy forging capacity
+  - Quality assurance programmes
+  resilience_considerations:
+  - Supplier qualification and diversification
+  - Counterfeit part detection
+  cooperation_opportunities:
+  - Advanced manufacturing qualification
+  public_research:
+  - doe-ne
+  confidence: medium
+  evidence_status: widely_accepted
+  sources:
+  - doe-ne
+  - cisa-nuclear-sector
+- sector: information-technology
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: software, hardware and services
+    description: Digital instrumentation and control, enterprise IT and cloud services support operations and business functions.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: demand for reliable power
+    description: Large technology companies are signing power agreements with nuclear generators.
+  direct_dependencies:
+  - Digital systems need secure supply chains and patching programmes
+  indirect_dependencies:
+  - Third-party software vulnerabilities
+  economic_significance: Digital modernisation and data-centre demand tie the sectors more closely.
+  shared_infrastructure:
+  - Vendors and service providers
+  - Telecommunications backbones
+  resilience_considerations:
+  - Software bill of materials and supply chain risk management
+  cooperation_opportunities:
+  - Coordinated vulnerability disclosure
+  public_research:
+  - cisa-ics
+  - nist-sp-800-82r3
+  confidence: medium
+  evidence_status: widely_accepted
+  sources:
+  - cisa-ics
+  - cisa-nuclear-sector
+- sector: communications
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: voice and data networks
+    description: Emergency notification, offsite response coordination and business operations rely on communications.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: power for communications sites
+    description: Electricity from the grid includes nuclear generation.
+  direct_dependencies:
+  - Emergency notification to state and local authorities depends on redundant communications
+  indirect_dependencies:
+  - Backup power for communications infrastructure
+  economic_significance: Redundant communications are a regulatory expectation of emergency plans.
+  shared_infrastructure:
+  - Telecommunications networks
+  - Public alerting systems
+  resilience_considerations:
+  - Diverse communication paths for emergency response
+  cooperation_opportunities:
+  - Joint exercises of public alerting
+  public_research:
+  - fema-rep
+  confidence: medium
+  evidence_status: documented
+  sources:
+  - fema-rep
+  - cisa-nuclear-sector
+- sector: emergency-services
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: offsite radiological emergency response
+    description: State, local and tribal responders implement protective actions under FEMA's REP programme.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: training, equipment support and exercises
+    description: Licensees fund and participate in offsite planning and exercises.
+  direct_dependencies:
+  - Offsite emergency plans depend on local responders
+  indirect_dependencies:
+  - Responder staffing and training
+  economic_significance: Offsite preparedness is a condition of operation for power reactors.
+  shared_infrastructure:
+  - Emergency operations centres
+  - Alert and notification systems
+  resilience_considerations:
+  - Regular evaluated exercises
+  cooperation_opportunities:
+  - Shared training and dosimetry programmes
+  public_research:
+  - fema-rep
+  confidence: high
+  evidence_status: documented
+  sources:
+  - fema-rep
+  - nrc
+  - cisa-nuclear-sector
+- sector: food-and-agriculture
+  flows:
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: food irradiation and sterile insect technique
+    description: Radiation reduces pathogens and controls pests.
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: land and water resources
+    description: Emergency planning considers protecting food and agriculture near plants.
+  direct_dependencies:
+  - Ingestion pathway emergency planning
+  indirect_dependencies:
+  - Public perception of irradiated foods
+  economic_significance: Radiation applications support food safety and pest control.
+  shared_infrastructure:
+  - Agricultural land around plants
+  resilience_considerations:
+  - Ingestion pathway protective actions
+  cooperation_opportunities:
+  - Joint planning on food protection
+  public_research:
+  - iaea
+  confidence: medium
+  evidence_status: documented
+  sources:
+  - iaea
+  - fda-radiation
+- sector: government-services-and-facilities
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: regulation, research and stewardship
+    description: Federal agencies regulate, fund research, manage defence waste and own legacy sites.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: data and services
+    description: Licensees provide reports and data that support oversight.
+  direct_dependencies:
+  - Regulatory oversight and licensing
+  - DOE responsibility for spent fuel disposal
+  indirect_dependencies:
+  - Federal budget decisions affect cleanup and research
+  economic_significance: The federal government is regulator, researcher, customer and steward.
+  shared_infrastructure:
+  - National laboratories
+  resilience_considerations:
+  - Continuity of regulatory operations
+  cooperation_opportunities:
+  - Public data transparency
+  public_research:
+  - gao
+  - crs
+  confidence: high
+  evidence_status: documented
+  sources:
+  - nrc
+  - doe-ne
+  - gao
+- sector: defense-industrial-base
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: naval reactor and defence supply chains
+    description: Some fuel and component suppliers serve both naval and civilian programmes.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: workforce and industrial base
+    description: Civilian nuclear industry sustains skills and suppliers.
+  direct_dependencies:
+  - Shared specialised workforce
+  indirect_dependencies:
+  - Shared suppliers
+  economic_significance: Civilian and defence nuclear programmes share parts of the industrial base, while remaining separately
+    regulated.
+  shared_infrastructure:
+  - Specialised manufacturers
+  resilience_considerations:
+  - Workforce pipeline development
+  cooperation_opportunities:
+  - Education and training partnerships
+  public_research:
+  - doe-ne
+  confidence: low
+  evidence_status: widely_accepted
+  sources:
+  - doe-ne
+  - applied-insight-editorial
+- sector: dams
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: flood protection and hydrology
+    description: Upstream dam performance is considered in flood hazard analysis for riverside plants.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: complementary low-carbon generation
+    description: Nuclear and hydropower are the largest long-standing low-carbon sources.
+  direct_dependencies:
+  - External flooding analyses consider upstream dam failure
+  indirect_dependencies:
+  - River level management
+  economic_significance: Hydrological interdependence matters for plants on regulated rivers.
+  shared_infrastructure:
+  - River systems
+  resilience_considerations:
+  - Flood hazard reevaluation
+  cooperation_opportunities:
+  - Data sharing on river forecasts
+  public_research:
+  - nrc
+  confidence: medium
+  evidence_status: documented
+  sources:
+  - nrc
+  - cisa-sectors
+- sector: financial-services
+  flows:
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: capital, insurance and nuclear liability pools
+    description: Projects need long-term finance; Price-Anderson establishes liability insurance arrangements.
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: stable long-term assets
+    description: Operating plants generate long-term revenue streams.
+  direct_dependencies:
+  - Price-Anderson liability coverage
+  - Decommissioning trust funds
+  indirect_dependencies:
+  - Cost of capital for new construction
+  economic_significance: Financing is a central challenge for new nuclear construction.
+  shared_infrastructure:
+  - Insurance pools
+  resilience_considerations:
+  - Decommissioning funding assurance
+  cooperation_opportunities:
+  - Transparent financial reporting
+  public_research:
+  - crs
+  confidence: medium
+  evidence_status: documented
+  sources:
+  - crs
+  - nrc
+- sector: commercial-facilities
+  flows:
+  - direction: from_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: electricity and radiation-based products
+    description: Smoke detectors and exit signs use small radioactive sources.
+  - direction: to_primary
+    type: SUPPLIES_CATEGORY
+    exchanged: public venues within planning zones
+    description: Emergency plans account for public venues near plants.
+  direct_dependencies:
+  - Public alerting for venues inside planning zones
+  indirect_dependencies:
+  - Disposal of tritium exit signs
+  economic_significance: Consumer radiation products are ubiquitous in buildings.
+  shared_infrastructure:
+  - Local emergency services
+  resilience_considerations:
+  - Public information campaigns
+  cooperation_opportunities:
+  - Proper disposal programmes for consumer sources
+  public_research:
+  - epa-radtown
+  confidence: low
+  evidence_status: widely_accepted
+  sources:
+  - epa-radtown
+  - nrc-materials
+supply_chain:
+  nodes:
+  - key: uranium-resources
+    label: Uranium resources
+    layer: upstream
+    description: Uranium ore and in-situ recovery production, domestic and imported.
+  - key: conversion
+    label: Conversion
+    layer: upstream
+    description: Uranium concentrate converted to uranium hexafluoride.
+  - key: enrichment
+    label: Enrichment
+    layer: midstream
+    description: Increasing the U-235 fraction for reactor fuel (LEU and HALEU).
+  - key: fuel-fabrication
+    label: Fuel fabrication
+    layer: midstream
+    description: Pellets, rods and assemblies, or TRISO and other advanced forms.
+  - key: component-supply
+    label: Component manufacturing
+    layer: upstream
+    description: Nuclear-qualified vessels, pumps, valves and digital systems.
+  - key: target-materials
+    label: Target and stable isotope materials
+    layer: upstream
+    description: Enriched stable isotopes and target materials for isotope production.
+  - key: research-reactors-accelerators
+    label: Research reactors and accelerators
+    layer: midstream
+    description: Irradiation of targets to produce medical and industrial isotopes.
+  - key: isotope-processing
+    label: Isotope processing
+    layer: midstream
+    description: Hot-cell extraction, purification and generator manufacture.
+  - key: power-reactors
+    label: Power reactors
+    layer: midstream
+    description: Generation of electricity; some also produce Co-60.
+  - key: electricity-users
+    label: Electricity users
+    layer: downstream
+    description: Homes, businesses and industry served by the grid.
+  - key: nuclear-pharmacies
+    label: Nuclear pharmacies
+    layer: downstream
+    description: Dispense patient doses to hospitals.
+  - key: hospitals
+    label: Hospitals and clinics
+    layer: downstream
+    description: Diagnosis and treatment.
+  - key: industrial-users
+    label: Industrial users
+    layer: downstream
+    description: Radiography, gauging, sterilisation and well logging.
+  - key: spent-fuel-storage
+    label: Spent fuel storage
+    layer: downstream
+    description: Pools and dry casks at reactor sites.
+  - key: waste-disposal
+    label: Waste disposal
+    layer: downstream
+    description: Low-level disposal sites today; geologic disposal planned for spent fuel.
+  - key: transport
+    label: Transport
+    layer: supporting
+    description: Licensed carriers and certified packages.
+  - key: regulators
+    label: Regulators
+    layer: supporting
+    description: NRC, Agreement States, DOT, EPA and FDA.
+  - key: workforce
+    label: Skilled workforce
+    layer: supporting
+    description: Operators, engineers, technologists and radiation safety professionals.
+  links:
+  - from: uranium-resources
+    to: conversion
+    exchanged: uranium ore concentrate
+    evidence_status: documented
+    sources:
+    - eia
+  - from: conversion
+    to: enrichment
+    exchanged: uranium hexafluoride
+    evidence_status: documented
+    sources:
+    - nrc-materials
+  - from: enrichment
+    to: fuel-fabrication
+    exchanged: enriched uranium
+    evidence_status: documented
+    sources:
+    - nrc-materials
+  - from: fuel-fabrication
+    to: power-reactors
+    exchanged: fuel assemblies
+    evidence_status: documented
+    sources:
+    - nrc-reactors
+  - from: component-supply
+    to: power-reactors
+    exchanged: qualified components and spare parts
+    evidence_status: widely_accepted
+    sources:
+    - doe-ne
+  - from: power-reactors
+    to: electricity-users
+    exchanged: electricity
+    evidence_status: documented
+    sources:
+    - eia
+  - from: power-reactors
+    to: spent-fuel-storage
+    exchanged: spent fuel
+    evidence_status: documented
+    sources:
+    - nrc-waste
+  - from: spent-fuel-storage
+    to: waste-disposal
+    exchanged: spent fuel (pending a disposal pathway)
+    evidence_status: documented
+    description: No U.S. repository is operating; this link is planned, not current.
+    sources:
+    - nwtrb
+  - from: target-materials
+    to: research-reactors-accelerators
+    exchanged: targets
+    evidence_status: documented
+    sources:
+    - oecd-nea
+  - from: research-reactors-accelerators
+    to: isotope-processing
+    exchanged: irradiated targets
+    evidence_status: documented
+    sources:
+    - oecd-nea
+  - from: power-reactors
+    to: isotope-processing
+    exchanged: irradiated cobalt
+    evidence_status: widely_accepted
+    sources:
+    - iaea
+  - from: isotope-processing
+    to: nuclear-pharmacies
+    exchanged: generators and radiopharmaceuticals
+    evidence_status: documented
+    sources:
+    - snmmi
+  - from: nuclear-pharmacies
+    to: hospitals
+    exchanged: patient doses
+    evidence_status: documented
+    sources:
+    - snmmi
+  - from: isotope-processing
+    to: industrial-users
+    exchanged: sealed sources
+    evidence_status: documented
+    sources:
+    - nrc-materials
+  - from: hospitals
+    to: waste-disposal
+    exchanged: decayed and low-level waste
+    evidence_status: widely_accepted
+    sources:
+    - nrc-waste
+  - from: industrial-users
+    to: waste-disposal
+    exchanged: disused sources
+    evidence_status: documented
+    sources:
+    - nrc-materials
+  - from: transport
+    to: nuclear-pharmacies
+    exchanged: time-critical delivery
+    evidence_status: widely_accepted
+    sources:
+    - iaea
+  - from: transport
+    to: fuel-fabrication
+    exchanged: certified package shipments
+    evidence_status: widely_accepted
+    sources:
+    - nrc-materials
+  - from: regulators
+    to: power-reactors
+    exchanged: licensing and oversight
+    evidence_status: documented
+    sources:
+    - nrc
+  - from: workforce
+    to: power-reactors
+    exchanged: licensed operators and staff
+    evidence_status: widely_accepted
+    sources:
+    - doe-ne
+  strategies:
+  - slug: supplier-diversification
+    name: Supplier diversification
+    summary: Qualifying more than one source for fuel services, components and isotopes, ideally in different countries.
+    details:
+      how_it_helps: If one supplier is interrupted, purchases can shift to another qualified source.
+      trade_offs:
+      - Nuclear qualification takes years
+      - Few suppliers exist for some services
+      - Diverse suppliers may share upstream dependencies
+  - slug: strategic-inventory
+    name: Fuel and spare parts inventory
+    summary: Holding fuel inventory and critical spares to ride through disruptions.
+    details:
+      how_it_helps: Fuel inventories cover supply interruptions; spares shorten repair outages.
+      trade_offs:
+      - Carrying cost
+      - Short-lived isotopes cannot be stockpiled
+  - slug: domestic-capability
+    name: Domestic production capability
+    summary: Building domestic conversion, enrichment and isotope production to reduce import dependence.
+    details:
+      how_it_helps: Reduces exposure to geopolitical disruption.
+      trade_offs:
+      - High capital cost
+      - Long lead times
+  - slug: redundant-production
+    name: Redundant isotope production
+    summary: Maintaining several production sites and reserve capacity for medical isotopes.
+    details:
+      how_it_helps: Planned and unplanned outages at one producer can be covered by others, as OECD-NEA has recommended.
+      trade_offs:
+      - Reserve capacity must be paid for
+  - slug: workforce-pipeline
+    name: Workforce development
+    summary: Training programmes to replace retiring specialists and staff new projects.
+    details:
+      how_it_helps: Prevents skill gaps that delay operations and construction.
+      trade_offs:
+      - Takes years to produce licensed operators and specialists

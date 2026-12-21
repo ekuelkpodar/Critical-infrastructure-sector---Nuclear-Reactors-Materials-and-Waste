@@ -1,0 +1,946 @@
+table: technologies
+items:
+  # ------------------------------------------------------- Instrumentation and control
+  - slug: reactor-protection-system
+    name: Reactor protection system
+    category: Instrumentation and control
+    summary: The reactor protection system watches key plant conditions and automatically shuts the reactor down (a "trip" or "scram") if any of them move outside safe limits. It is one of the most important safety systems in a nuclear power plant.
+    details:
+      layer: safety
+      what_it_does: Continuously compares measurements such as neutron power, coolant pressure, temperature and flow against set limits. When a limit is reached it initiates rapid insertion of control rods and, together with related engineered safety feature actuation logic, starts the systems that protect the core and containment.
+      why_it_matters: Stopping the chain reaction quickly is the first of the fundamental safety functions. The protection system must act correctly every time it is needed, regardless of what is happening elsewhere in the plant.
+      role_in_sector: Present in every licensed power and research reactor in some form. Its design, testing and maintenance are tightly specified in the plant's licensing basis and technical specifications.
+      related_systems:
+        - Redundant sensor channels and trip logic arranged so that a single failure does not prevent a trip
+        - Engineered safety features actuation systems that start emergency cooling and containment isolation
+        - Control rod drive systems that insert rods on demand
+        - The plant process computer, which displays protection system status but does not control it
+      safety_considerations: Protection functions are designed to be independent of normal control systems and to fail to a safe state. They use redundancy, physical and electrical separation, and diversity so that common faults are unlikely to disable them. Any change to protection hardware, software or setpoints requires formal engineering and safety review under the licensing basis.
+      defensive_practices:
+        - Treat protection system equipment as among the highest-consequence digital assets in the plant
+        - Keep protection systems isolated from business networks, with any outbound data flowing one way only
+        - Control and record all maintenance, testing and software changes under configuration management
+        - Restrict physical access to cabinets and maintenance ports and verify integrity after work
+        - Coordinate cybersecurity measures with safety engineers so that security never degrades the safety function
+      standards_and_resources:
+        - NRC cybersecurity rule (10 CFR 73.54) and Regulatory Guide 5.71
+        - IEC 62645 on cybersecurity requirements for nuclear power plant I&C systems
+        - IAEA Nuclear Security Series guidance on computer security at nuclear facilities
+    sources: [nrc-reactors, nrc-cyber, iaea-nuclear-security-series]
+    related:
+      - technology:digital-instrumentation-control
+      - safety:defense-in-depth
+      - safety:redundancy-diversity-independence
+      - "PROTECTED_BY control:defensive-architecture-levels"
+      - "REGULATED_BY regulation:10-cfr-73-54"
+      - "GUIDED_BY regulation:iec-62645"
+    last_verified: 2026-12-20
+
+  - slug: digital-instrumentation-control
+    name: Digital instrumentation and control (I&C)
+    category: Instrumentation and control
+    summary: Instrumentation and control is the "nervous system" of a nuclear facility - the sensors, signal processing, logic and displays that measure the plant and act on it. Many plants are replacing older analogue I&C with digital equipment.
+    details:
+      layer: ot
+      what_it_does: Measures physical conditions, processes the signals, presents information to operators and sends commands to pumps, valves and other equipment. Digital I&C does this with microprocessors and software rather than relays and analogue circuits.
+      why_it_matters: Digital I&C offers better diagnostics, self-testing, accuracy and maintainability, and addresses obsolescence of analogue parts. It also introduces software, communications and configuration data that must be protected and assured to a high standard.
+      role_in_sector: Covers safety-related I&C (such as protection systems) and non-safety I&C (such as plant control and monitoring). Digital upgrades at operating plants and fully digital control rooms in new designs are both subject to NRC review.
+      related_systems:
+        - Reactor protection and engineered safety features actuation systems
+        - Plant control systems for feedwater, turbine and reactor power
+        - Plant process computer and control room displays
+        - Engineering workstations used to configure I&C equipment
+      safety_considerations: Software common-cause failure is a key concern for safety-related digital I&C. Designers address it through defence-in-depth and diversity assessments, rigorous software quality processes and independence between safety and non-safety systems.
+      defensive_practices:
+        - Identify critical digital assets within I&C and document their safety and security functions
+        - Place safety-related I&C at the most protected level of a defensive architecture
+        - Apply secure development and supply chain assurance to I&C software and firmware
+        - Manage configuration data and setpoints under strict change control with verification
+        - Monitor I&C networks passively so that monitoring cannot disturb plant equipment
+      standards_and_resources:
+        - NRC Regulatory Guide 5.71 on cybersecurity programs for nuclear facilities
+        - IEC 62645 for nuclear power plant I&C cybersecurity
+        - NIST SP 800-82 Rev. 3 on operational technology security
+    sources: [nrc-reactors, nrc-cyber, nist-sp-800-82r3]
+    related:
+      - technology:reactor-protection-system
+      - technology:distributed-control-system
+      - "PROTECTED_BY control:critical-digital-asset-inventory"
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+      - "GUIDED_BY regulation:iec-62645"
+      - safety:redundancy-diversity-independence
+    last_verified: 2026-12-20
+
+  - slug: smart-sensors-transmitters
+    name: Smart sensors and transmitters
+    category: Instrumentation and control
+    summary: Smart sensors and transmitters are field instruments with built-in microprocessors that measure pressure, level, flow or temperature and send digital or hybrid signals, often with self-diagnostics.
+    details:
+      layer: ot
+      what_it_does: Converts a physical measurement into a signal for control and monitoring systems, and can report its own health, calibration status and configuration over a digital interface.
+      why_it_matters: Field measurements are the foundation of every control and safety decision. Smart devices reduce maintenance effort but contain firmware and configuration that must be controlled like any other software.
+      role_in_sector: Used throughout plant systems; where they feed safety functions they are qualified for the environment and subject to the plant's quality assurance and dedication processes.
+      related_systems:
+        - Distributed control systems and programmable logic controllers
+        - Reactor protection system sensor channels
+        - Online monitoring and predictive maintenance tools
+        - Handheld configuration tools used by instrument technicians
+      safety_considerations: An incorrect configuration or calibration can produce a wrong reading. Instruments feeding safety functions are installed, calibrated and changed under procedures with independent verification.
+      defensive_practices:
+        - Include smart instruments and their configuration tools in the digital asset inventory
+        - Control handheld configuration devices as portable devices with their own security procedures
+        - Verify firmware provenance and use approved versions only
+        - Record configuration baselines and check them after maintenance
+      standards_and_resources:
+        - NRC Regulatory Guide 5.71 (portable devices and supply chain considerations)
+        - ISA/IEC 62443 series component requirements
+        - NIST SP 800-82 Rev. 3
+    sources: [nrc-cyber, isa-62443, nist-sp-800-82r3]
+    related:
+      - technology:digital-instrumentation-control
+      - technology:online-monitoring-sensors
+      - "PROTECTED_BY control:configuration-baselines"
+      - "PROTECTED_BY control:supply-chain-risk-management"
+      - threat:counterfeit-parts
+    last_verified: 2026-12-20
+
+  - slug: radiation-monitoring-systems
+    name: Radiation monitoring systems
+    category: Instrumentation and control
+    summary: Radiation monitoring systems measure radiation and radioactivity in plant areas, process streams, effluents and the environment so that workers and the public are protected and abnormal conditions are noticed quickly.
+    details:
+      layer: safety
+      what_it_does: Uses fixed area monitors, process and effluent monitors, and environmental stations to measure dose rates and radioactive concentrations, raise alarms and, in some cases, trigger automatic actions such as isolating a release path.
+      why_it_matters: Radiation cannot be sensed by people. Reliable monitoring underpins radiation protection, effluent limits, emergency classification and public confidence.
+      role_in_sector: Found at power reactors, research reactors, fuel cycle facilities, waste sites, hospitals and industrial users. Data from monitoring also support emergency response and environmental reporting.
+      related_systems:
+        - Plant process computer and emergency response data systems
+        - Personnel dosimetry and access control for radiation areas
+        - Environmental monitoring programmes and laboratories
+        - Ventilation and effluent control systems
+      safety_considerations: Monitors that initiate protective actions or support emergency decisions are maintained and calibrated under strict procedures. False readings in either direction can lead to unnecessary actions or missed hazards.
+      defensive_practices:
+        - Protect monitoring data integrity, since emergency and regulatory decisions depend on it
+        - Keep monitoring networks segmented and send data outward through controlled paths
+        - Calibrate and functionally test monitors on schedule and after any software change
+        - Provide independent or redundant means of measurement for key decisions
+      standards_and_resources:
+        - NRC requirements for radiation protection (10 CFR Part 20)
+        - EPA radiation protection resources
+        - IAEA safety standards on radiation protection and monitoring
+    sources: [nrc, epa-radiation, iaea-safety-standards]
+    related:
+      - technology:dosimetry-systems
+      - guidance:effluent-monitoring
+      - "REGULATED_BY regulation:10-cfr-20"
+      - "PROTECTED_BY control:integrity-monitoring"
+      - guidance:dosimetry
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Plant operations
+  - slug: plant-process-computer
+    name: Plant process computer
+    category: Plant operations
+    summary: The plant process computer gathers thousands of plant measurements and presents them to operators, engineers and emergency responders as displays, alarms, trends and calculated values.
+    details:
+      layer: ot
+      what_it_does: Collects data from I&C systems, performs calculations such as core thermal power, drives control room displays and alarms, and supplies data to emergency facilities and engineering tools.
+      why_it_matters: It gives operators a consolidated picture of the plant. It generally does not perform safety functions, but loss or corruption of its data can hamper situational awareness, especially during events.
+      role_in_sector: A standard feature of power reactor control rooms and a source of data for technical support centres and emergency response data feeds.
+      related_systems:
+        - Safety and non-safety I&C systems that provide input signals
+        - Safety parameter display functions used during emergencies
+        - Data historians and engineering analysis tools
+        - Emergency response data links to off-site facilities
+      safety_considerations: Operators are trained to cross-check computer displays against independent safety-related indications. Changes to calculations or alarms are managed under engineering change control.
+      defensive_practices:
+        - Allow data to leave the process computer through one-way transfer rather than two-way connections
+        - Restrict and log administrative access
+        - Maintain tested backups of software and configuration
+        - Monitor for unexpected changes to software, alarms and calculated values
+      standards_and_resources:
+        - NRC Regulatory Guide 5.71
+        - NEI 08-09 cybersecurity plan template for nuclear power reactors
+        - NIST SP 800-82 Rev. 3
+    sources: [nrc-cyber, nrc-reactors, nist-sp-800-82r3]
+    related:
+      - technology:data-historians
+      - technology:digital-instrumentation-control
+      - "PROTECTED_BY control:one-way-data-transfer"
+      - "GUIDED_BY regulation:nei-08-09"
+      - incident:davis-besse-slammer-2003
+    last_verified: 2026-12-20
+
+  - slug: distributed-control-system
+    name: Distributed control system (DCS)
+    category: Plant operations
+    summary: A distributed control system coordinates many controllers across a plant from shared operator and engineering stations. In nuclear plants it is commonly used for non-safety balance-of-plant control such as feedwater and turbine systems.
+    details:
+      layer: ot
+      what_it_does: Runs control loops that keep plant parameters at their targets, sequences equipment and provides operator interfaces for normal operations.
+      why_it_matters: Stable plant control reduces unnecessary trips and transients. Because it is integrated and networked, the DCS must be protected against both faults and unauthorised changes.
+      role_in_sector: Used in power reactors, fuel cycle facilities and large research facilities, usually separated from safety systems, which remain independent.
+      related_systems:
+        - Programmable logic controllers for packaged equipment
+        - Engineering workstations used to modify control logic
+        - Plant process computer and historians
+        - Reactor protection system, kept independent of normal control
+      safety_considerations: A malfunction in plant control can challenge safety systems by creating transients. Plant safety analysis assumes control failures can occur and relies on independent protection systems to respond.
+      defensive_practices:
+        - Segment the DCS from business networks and from safety systems
+        - Control engineering changes through formal change management with operations sign-off
+        - Use application allowlisting and hardened configurations on DCS workstations and servers
+        - Keep offline copies of control logic and configuration for recovery
+      standards_and_resources:
+        - ISA/IEC 62443 series
+        - NIST SP 800-82 Rev. 3
+        - NRC Regulatory Guide 5.71
+    sources: [isa-62443, nist-sp-800-82r3, nrc-cyber]
+    related:
+      - technology:programmable-logic-controllers
+      - technology:engineering-workstations
+      - "PROTECTED_BY control:network-segmentation"
+      - "PROTECTED_BY control:application-allowlisting"
+      - "GUIDED_BY regulation:isa-iec-62443"
+    last_verified: 2026-12-20
+
+  - slug: programmable-logic-controllers
+    name: Programmable logic controllers (PLCs)
+    category: Plant operations
+    summary: Programmable logic controllers are rugged industrial computers that run control logic for specific equipment such as pumps, cranes, water treatment skids, ventilation and fuel handling systems.
+    details:
+      layer: ot
+      what_it_does: Reads inputs from switches and sensors, executes a stored program and drives outputs such as motors and valves, often in fast and repetitive cycles.
+      why_it_matters: PLCs are widespread in support systems that keep a facility running. Their programs are a form of configuration data that can be altered, so integrity of logic matters as much as the hardware.
+      role_in_sector: Common in auxiliary systems at reactors, in fuel cycle and waste facilities, in irradiators and in vendor-supplied packaged equipment.
+      related_systems:
+        - Human-machine interfaces and supervisory systems
+        - Engineering workstations and programming laptops
+        - Distributed control systems
+        - Safety interlocks that are designed to act independently
+      safety_considerations: Where PLC-controlled equipment affects safety, such as fuel handling or interlocks, logic changes require engineering and safety review and post-change testing.
+      defensive_practices:
+        - Inventory PLCs and record approved logic versions and checksums
+        - Control programming devices and removable media used to load logic
+        - Use controller features that restrict changes during operation where available
+        - Compare running logic against approved baselines periodically
+      standards_and_resources:
+        - ISA/IEC 62443 series
+        - NIST SP 800-82 Rev. 3
+        - CISA industrial control systems resources
+    sources: [isa-62443, nist-sp-800-82r3, cisa-ics]
+    related:
+      - technology:distributed-control-system
+      - threat:ot-targeted-malware
+      - "PROTECTED_BY control:integrity-monitoring"
+      - "PROTECTED_BY control:removable-media-controls"
+      - incident:stuxnet-2010
+    last_verified: 2026-12-20
+
+  - slug: emergency-power-systems
+    name: Emergency power systems
+    category: Plant operations
+    summary: Emergency power systems, such as emergency diesel generators and station batteries, keep essential equipment running if the plant loses its normal and off-site electricity supply.
+    details:
+      layer: safety
+      what_it_does: Starts automatically on loss of power and supplies safety-related electrical buses that run cooling pumps, instrumentation, control room equipment and other essential loads. Batteries bridge short gaps and power DC systems.
+      why_it_matters: Even after shutdown, reactor fuel continues to produce decay heat that must be removed. Reliable emergency power is central to maintaining cooling when off-site power is lost.
+      role_in_sector: Required at power reactors and designed with redundancy and separation. After the Fukushima Daiichi accident, U.S. plants added portable equipment and strategies to cope with extended loss of power.
+      related_systems:
+        - Off-site power connections and switchyard
+        - Load sequencers and engine control panels, increasingly digital
+        - Station batteries and DC distribution
+        - Portable generators and pumps for beyond-design-basis events
+      safety_considerations: Emergency power trains are redundant and physically separated. Testing and maintenance follow technical specifications, and digital governors or sequencers are treated as safety-significant equipment.
+      defensive_practices:
+        - Include digital controls for generators, sequencers and battery chargers in the critical asset inventory
+        - Keep these controls isolated from business networks and remote access
+        - Manage software and setpoint changes under configuration management with post-maintenance testing
+        - Exercise manual and local operation as part of training
+      standards_and_resources:
+        - NRC reactor oversight and loss-of-power requirements
+        - NRC Regulatory Guide 5.71
+        - IAEA safety standards on electrical power systems
+    sources: [nrc-reactors, nrc-cyber, iaea-safety-standards]
+    related:
+      - threat:loss-of-offsite-power
+      - safety:decay-heat-removal
+      - guidance:diverse-flexible-coping
+      - incident:fukushima-daiichi-2011
+      - "PROTECTED_BY control:critical-digital-asset-inventory"
+    last_verified: 2026-12-20
+
+  - slug: plant-simulators
+    name: Plant-referenced simulators
+    category: Plant operations
+    summary: Full-scope simulators replicate a plant's control room and model its behaviour so that operators can train and be examined on normal, abnormal and emergency conditions without affecting the real plant.
+    details:
+      layer: cross
+      what_it_does: Runs physics and systems models that respond realistically to operator actions, with control room panels and displays that mirror those in the plant.
+      why_it_matters: Simulator training is central to operator licensing and to practising rare events. Simulators are also used to test procedures and to check digital upgrades before installation.
+      role_in_sector: Operating power reactors maintain plant-referenced simulators for initial and continuing operator training. Cyber incident scenarios are increasingly included in drills.
+      related_systems:
+        - Training networks and instructor stations
+        - Copies of plant I&C software or emulations of it
+        - Learning management and qualification records
+      safety_considerations: Simulator fidelity matters because operators build habits there. Differences from the real plant are tracked and corrected.
+      defensive_practices:
+        - Keep simulators separate from operational plant networks
+        - Protect simulator software and data, which may contain sensitive design details
+        - Use simulator sessions to rehearse response to loss of digital indications
+      standards_and_resources:
+        - NRC operator licensing resources
+        - NRC Regulatory Guide 5.71
+        - IAEA safety standards on training and qualification
+    sources: [nrc-reactors, nrc-cyber, iaea-safety-standards]
+    related:
+      - technology:digital-twins
+      - safety:human-performance
+      - "PROTECTED_BY control:tabletop-exercises"
+      - "PROTECTED_BY control:workforce-training"
+      - course:how-reactors-work
+    last_verified: 2026-12-20
+
+  - slug: data-historians
+    name: Data historians
+    category: Plant operations
+    summary: A data historian is a database designed to store time-stamped plant measurements for years, so that engineers can analyse performance, trends and events.
+    details:
+      layer: cross
+      what_it_does: Records process data from control and monitoring systems and serves it to engineers, maintenance planners and enterprise applications.
+      why_it_matters: Historians support performance monitoring, equipment reliability and event investigation. Because they often bridge plant and business networks, their placement and connections are an important security decision.
+      role_in_sector: Common at power reactors and fuel cycle facilities. Good practice places a replica on the business side fed by one-way transfer from the plant.
+      related_systems:
+        - Plant process computer and DCS
+        - Business intelligence and asset management systems
+        - Online monitoring and predictive analytics
+      safety_considerations: Historians do not perform safety functions, but data quality affects engineering decisions and investigations.
+      defensive_practices:
+        - Feed business-side historian replicas through one-way data transfer
+        - Avoid two-way connections from business networks into plant systems
+        - Control user access and protect data integrity
+        - Back up historian data and test restoration
+      standards_and_resources:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series (zones and conduits)
+    sources: [nrc-cyber, nist-sp-800-82r3, isa-62443]
+    related:
+      - technology:plant-process-computer
+      - technology:enterprise-it
+      - "PROTECTED_BY control:one-way-data-transfer"
+      - "PROTECTED_BY control:defensive-architecture-levels"
+      - technology:ai-in-nuclear-operations
+    last_verified: 2026-12-20
+
+  - slug: engineering-workstations
+    name: Engineering workstations
+    category: Plant operations
+    summary: Engineering workstations are computers used by qualified engineers to configure, program, test and maintain control and I&C equipment.
+    details:
+      layer: ot
+      what_it_does: Hosts the vendor tools used to develop and download control logic, adjust setpoints, run diagnostics and archive configurations.
+      why_it_matters: They hold the authority to change how plant equipment behaves, which makes them among the most sensitive assets in an OT environment.
+      role_in_sector: Present for DCS, PLC and I&C platforms, including some used for safety-related systems under strict procedures.
+      related_systems:
+        - Distributed control systems and PLCs
+        - Digital I&C platforms
+        - Configuration management and document control systems
+      safety_considerations: Changes made from an engineering workstation can alter plant behaviour. They are performed under approved work orders, with independent review and testing.
+      defensive_practices:
+        - Dedicate workstations to engineering use and harden them
+        - Apply application allowlisting and strict privileged access management
+        - Keep workstations at the appropriate defensive level and never connect them to the internet
+        - Log and review engineering sessions and compare logic against baselines afterwards
+      standards_and_resources:
+        - NIST SP 800-82 Rev. 3
+        - ISA/IEC 62443 series
+        - NRC Regulatory Guide 5.71
+    sources: [nist-sp-800-82r3, isa-62443, nrc-cyber]
+    related:
+      - technology:distributed-control-system
+      - technology:programmable-logic-controllers
+      - "PROTECTED_BY control:privileged-access-management"
+      - "PROTECTED_BY control:application-allowlisting"
+      - "PROTECTED_BY control:secure-configuration-hardening"
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Enterprise and grid
+  - slug: enterprise-it
+    name: Enterprise IT systems
+    category: Enterprise and grid
+    summary: Enterprise IT covers the business systems of nuclear organisations, such as email, work management, document control, corrective action, finance and human resources.
+    details:
+      layer: enterprise_it
+      what_it_does: Supports planning, maintenance scheduling, procurement, records, communications and regulatory reporting.
+      why_it_matters: Plants depend on business systems for work orders, procedures and records. Enterprise networks are also the most exposed to email and internet threats, so they must not offer a path into plant systems.
+      role_in_sector: Used by utilities, fuel suppliers, vendors, hospitals and laboratories. NRC cybersecurity requirements focus on plant digital assets, but enterprise protections remain essential for resilience.
+      related_systems:
+        - Work management and asset management systems
+        - Document and records management
+        - Data historian replicas and reporting tools
+        - Remote access services for staff and vendors
+      safety_considerations: Loss of business IT should not affect plant safety. Organisations plan how to continue essential work, such as maintenance and procedure access, if business systems are unavailable.
+      defensive_practices:
+        - Require multifactor authentication for email, remote access and privileged accounts
+        - Separate enterprise networks from plant networks with controlled, documented interfaces
+        - Maintain offline backups and tested recovery plans
+        - Train staff to recognise and report phishing
+      standards_and_resources:
+        - NIST Cybersecurity Framework 2.0
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - CISA StopRansomware Guide
+    sources: [nist-csf-2, cisa-cpg, cisa-stopransomware]
+    related:
+      - threat:ransomware
+      - threat:phishing-social-engineering
+      - "PROTECTED_BY control:multifactor-authentication"
+      - "PROTECTED_BY control:offline-backups"
+      - incident:khnp-2014
+    last_verified: 2026-12-20
+
+  - slug: grid-interface-systems
+    name: Grid interface systems
+    category: Enterprise and grid
+    summary: Grid interface systems connect a nuclear power plant to the electric transmission system - the switchyard, protective relays, generator controls and communications with grid operators.
+    details:
+      layer: ot
+      what_it_does: Delivers electricity to the grid, protects the generator and transformers from electrical faults, and exchanges operating information with transmission and balancing authorities.
+      why_it_matters: Nuclear plants supply large amounts of steady electricity, and they also rely on the grid for off-site power to safety systems. Grid disturbances and plant trips affect each other.
+      role_in_sector: Sits at the boundary between the nuclear sector and the energy sector. Electrical reliability standards for bulk power systems also apply at this boundary.
+      related_systems:
+        - Main generator, excitation and turbine controls
+        - Switchyard protective relays and breakers
+        - Off-site power supplies to safety buses
+        - Communications with grid operators
+      safety_considerations: Reliable off-site power is part of plant safety. Coordination agreements between plants and grid operators address voltage, frequency and restoration priorities.
+      defensive_practices:
+        - Inventory digital relays and controls at the grid interface
+        - Segment grid communications from plant control networks
+        - Coordinate incident response with transmission operators
+        - Exercise loss-of-off-site-power scenarios jointly with the grid operator
+      standards_and_resources:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+        - EIA electricity data on nuclear generation
+    sources: [nrc-cyber, nist-sp-800-82r3, eia]
+    related:
+      - threat:loss-of-offsite-power
+      - guidance:grid-reliability-contribution
+      - sector:energy
+      - "PROTECTED_BY control:network-segmentation"
+      - technology:emergency-power-systems
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Security systems
+  - slug: physical-security-systems
+    name: Physical security systems
+    category: Security systems
+    summary: Physical security systems are the electronic and physical means used to detect, assess, delay and respond to unauthorised access, such as access control, intrusion detection, cameras and alarm stations.
+    details:
+      layer: cross
+      what_it_does: Controls who can enter protected areas, detects intrusion, lets security staff assess alarms and supports a timely response.
+      why_it_matters: Physical protection is a core requirement for nuclear facilities and for sources of concern. Modern security systems are digital and networked, so their cybersecurity directly affects physical protection.
+      role_in_sector: Required at power reactors, fuel facilities and many materials licensees under NRC security regulations, applied using a graded approach.
+      related_systems:
+        - Access control and badging systems
+        - Intrusion detection and video assessment
+        - Alarm stations and security communications
+        - Insider mitigation and access authorisation programmes
+      safety_considerations: Security measures are coordinated with safety and emergency planning so that, for example, emergency egress and responder access are maintained.
+      defensive_practices:
+        - Treat security system computers as critical digital assets
+        - Isolate security networks and protect alarm communications
+        - Test detection and assessment functions regularly
+        - Integrate physical and cyber incident response
+      standards_and_resources:
+        - NRC physical protection regulations (10 CFR Part 73)
+        - IAEA Nuclear Security Series recommendations
+        - NRC Regulatory Guide 5.71
+    sources: [nrc-security, iaea-nuclear-security-series, nrc-cyber]
+    related:
+      - guidance:deter-detect-delay-respond
+      - threat:physical-intrusion
+      - "REGULATED_BY regulation:10-cfr-73"
+      - "PROTECTED_BY control:physical-protection-of-digital-assets"
+      - guidance:graded-approach
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Medical and industrial radiation technology
+  - slug: medical-imaging-systems
+    name: Nuclear medicine imaging systems
+    category: Medical and industrial radiation technology
+    summary: PET and SPECT scanners detect radiation from small amounts of radiopharmaceuticals given to patients, producing images of how organs and tissues function.
+    details:
+      layer: medical
+      what_it_does: Detects gamma rays from the patient, reconstructs them into images and often combines them with CT or MRI for anatomical detail.
+      why_it_matters: Functional imaging helps diagnose and stage cancer, assess heart blood flow and evaluate neurological conditions.
+      role_in_sector: Links the nuclear sector with healthcare. Radiopharmaceuticals come from reactors, cyclotrons and generators, and hospitals hold licences for their use.
+      related_systems:
+        - Hospital picture archiving and communication systems
+        - Radiology and hospital information systems
+        - Radiopharmacy dose management software
+        - Quality control and calibration equipment
+      safety_considerations: Patient doses are justified and optimised. Staff exposure is managed through time, distance and shielding, and radioactive material is handled under licence.
+      defensive_practices:
+        - Segment medical devices from general hospital networks
+        - Coordinate patching with manufacturers and track device support status
+        - Protect patient data and image integrity
+        - Plan clinical downtime procedures for imaging outages
+      standards_and_resources:
+        - FDA radiation-emitting products resources
+        - SNMMI resources on nuclear medicine
+        - NRC medical use regulations (10 CFR Part 35)
+    sources: [fda-radiation, snmmi, nrc-materials]
+    related:
+      - application:pet-imaging
+      - application:spect-imaging
+      - isotope:tc-99m
+      - isotope:f-18
+      - sector:healthcare-and-public-health
+      - "REGULATED_BY regulation:10-cfr-35"
+    last_verified: 2026-12-20
+
+  - slug: linear-accelerators
+    name: Medical linear accelerators
+    category: Medical and industrial radiation technology
+    summary: Medical linear accelerators produce high-energy X-ray or electron beams to treat cancer with external beam radiation therapy. They make radiation electrically and contain no radioactive source.
+    details:
+      layer: medical
+      what_it_does: Accelerates electrons and either uses them directly or converts them to X-rays, shaping and aiming the beam at a tumour according to a treatment plan.
+      why_it_matters: External beam therapy is one of the main cancer treatments. Linacs have largely replaced cobalt-60 teletherapy units in many countries, reducing the number of high-activity sources in use.
+      role_in_sector: Part of radiation oncology rather than nuclear materials use. Machine-produced radiation is regulated mainly by the states and FDA rather than by the NRC.
+      related_systems:
+        - Treatment planning and oncology information systems
+        - Imaging systems used for patient positioning
+        - Quality assurance and dosimetry equipment
+      safety_considerations: Treatment accuracy depends on correct plans, machine calibration and quality assurance. Interlocks prevent beam delivery under unsafe conditions.
+      defensive_practices:
+        - Segment treatment systems from general hospital networks
+        - Protect the integrity of treatment plans and patient records
+        - Coordinate software updates with the manufacturer and medical physicists
+        - Maintain downtime procedures and backups for oncology systems
+      standards_and_resources:
+        - FDA radiation-emitting products resources
+        - IAEA safety standards on medical exposure
+        - NIST Cybersecurity Framework 2.0
+    sources: [fda-radiation, iaea-safety-standards, nist-csf-2]
+    related:
+      - application:teletherapy
+      - isotope:co-60
+      - sector:healthcare-and-public-health
+      - facility:radiation-therapy-center
+      - "PROTECTED_BY control:network-segmentation"
+    last_verified: 2026-12-20
+
+  - slug: cyclotrons
+    name: Cyclotrons
+    category: Medical and industrial radiation technology
+    summary: Cyclotrons are particle accelerators that spin charged particles in a spiral and direct them onto targets to make short-lived radioisotopes, especially fluorine-18 for PET imaging.
+    details:
+      layer: medical
+      what_it_does: Accelerates protons or other ions to bombard target materials, producing radionuclides that are then made into radiopharmaceuticals.
+      why_it_matters: Many PET isotopes decay too quickly to ship long distances, so regional cyclotrons and radiopharmacies are essential to PET services.
+      role_in_sector: Operated by hospitals, commercial radiopharmacies and research centres. Accelerator-produced radioactive material is regulated as byproduct material.
+      related_systems:
+        - Automated radiochemistry synthesis modules
+        - Quality control laboratories
+        - Radiation monitoring and access interlocks
+        - Distribution and logistics systems
+      safety_considerations: Shielding, interlocks and radiation monitoring protect staff. Product quality is controlled under pharmaceutical requirements.
+      defensive_practices:
+        - Protect control and synthesis systems as OT assets
+        - Control vendor remote access and removable media
+        - Maintain production continuity and backup supply arrangements
+        - Protect batch records and quality data integrity
+      standards_and_resources:
+        - NRC materials licensing resources
+        - SNMMI resources
+        - FDA resources on radiation-emitting products
+    sources: [nrc-materials, snmmi, fda-radiation]
+    related:
+      - isotope:f-18
+      - application:pet-imaging
+      - facility:cyclotron-facility
+      - guidance:isotope-supply-resilience
+      - "PROTECTED_BY control:secure-remote-access"
+    last_verified: 2026-12-20
+
+  - slug: gamma-irradiators
+    name: Gamma irradiators
+    category: Medical and industrial radiation technology
+    summary: Gamma irradiators expose products to radiation from sealed cobalt-60 sources to sterilise medical devices, treat food or irradiate blood and research samples.
+    details:
+      layer: ot
+      what_it_does: Moves products past or around shielded sealed sources for a controlled dose, then removes them. The radiation kills microorganisms without making products radioactive.
+      why_it_matters: Large irradiators sterilise a substantial share of single-use medical devices. Smaller self-contained units serve hospitals and laboratories.
+      role_in_sector: Industrial irradiators hold high-activity sealed sources and are subject to NRC or Agreement State licensing and to security requirements for sources of concern.
+      related_systems:
+        - Conveyor and source-positioning controls
+        - Safety interlocks and radiation monitors
+        - Access control and security systems
+        - Dosimetry for process validation
+      safety_considerations: Interlocks prevent entry while sources are exposed. Source handling and replacement are performed only by authorised specialists.
+      defensive_practices:
+        - Apply source security measures under a graded approach
+        - Protect control and interlock systems from unauthorised change
+        - Limit and log vendor access
+        - Consider alternative technologies where appropriate, such as electron beam or X-ray
+      standards_and_resources:
+        - NRC security requirements for category 1 and 2 quantities (10 CFR Part 37)
+        - IAEA Nuclear Security Series on radioactive source security
+        - NRC materials resources
+    sources: [nrc-materials, nrc-security, iaea-nuclear-security-series]
+    related:
+      - application:medical-device-sterilization
+      - application:food-irradiation
+      - isotope:co-60
+      - facility:industrial-irradiator
+      - "REGULATED_BY regulation:10-cfr-37"
+    last_verified: 2026-12-20
+
+  - slug: radiography-devices
+    name: Industrial radiography devices
+    category: Medical and industrial radiation technology
+    summary: Industrial radiography cameras use sealed sources such as iridium-192 or cobalt-60 to take images of welds, castings and structures, finding hidden flaws without damaging them.
+    details:
+      layer: ot
+      what_it_does: Exposes a source next to an object so that radiation passing through it records an image on film or a digital detector.
+      why_it_matters: Radiography assures the integrity of pipelines, pressure vessels, bridges and aircraft components.
+      role_in_sector: Portable devices are used in the field by licensed radiographers, which makes them among the more frequently lost or stolen sources.
+      related_systems:
+        - Shielded exposure devices and source guide tubes
+        - Survey meters and personal dosimeters
+        - Storage and transport containers
+        - Digital imaging systems
+      safety_considerations: Radiography requires trained, certified personnel, survey meters and alarming dosimeters. Accidents have caused serious injuries when sources were not properly retracted or were lost.
+      defensive_practices:
+        - Keep devices under constant control or secure storage
+        - Maintain inventories and report losses promptly
+        - Use vehicle and storage security measures
+        - Train workers on source security and safety
+      standards_and_resources:
+        - NRC materials resources
+        - IAEA Nuclear Security Series on source security
+        - NRC event notification reports
+    sources: [nrc-materials, iaea-nuclear-security-series, nrc-event-reports]
+    related:
+      - application:industrial-radiography
+      - isotope:ir-192
+      - threat:radioactive-source-theft-loss
+      - guidance:radioactive-source-security
+      - "REGULATED_BY regulation:10-cfr-37"
+    last_verified: 2026-12-20
+
+  - slug: nuclear-gauge-devices
+    name: Nuclear gauges
+    category: Medical and industrial radiation technology
+    summary: Nuclear gauges use small sealed sources to measure density, thickness, level or moisture in industrial processes and construction, without touching the material.
+    details:
+      layer: ot
+      what_it_does: Measures how much radiation passes through or scatters from a material and converts this into a reading.
+      why_it_matters: Gauges support quality control in paper, steel, plastics, mining and road building.
+      role_in_sector: Fixed and portable gauges are widely licensed. Portable moisture-density gauges are commonly reported stolen from vehicles and job sites.
+      related_systems:
+        - Process control systems that receive gauge readings
+        - Transport containers and storage
+        - Leak testing and inventory records
+      safety_considerations: Sources are sealed and shielded. Safety depends on keeping them intact, controlled and properly disposed of at end of life.
+      defensive_practices:
+        - Secure portable gauges with multiple independent barriers when unattended
+        - Keep inventories current and report losses
+        - Arrange disposal or return of disused sources
+      standards_and_resources:
+        - NRC materials resources
+        - IAEA Nuclear Security Series
+        - NRC event notification reports
+    sources: [nrc-materials, iaea-nuclear-security-series, nrc-event-reports]
+    related:
+      - application:nuclear-gauges
+      - isotope:cs-137
+      - isotope:am-241
+      - threat:radioactive-source-theft-loss
+      - guidance:radioactive-source-security
+    last_verified: 2026-12-20
+
+  - slug: dosimetry-systems
+    name: Dosimetry systems
+    category: Medical and industrial radiation technology
+    summary: Dosimetry systems measure the radiation dose received by people, patients and products, using personal badges, electronic dosimeters and calibrated instruments.
+    details:
+      layer: cross
+      what_it_does: Records individual worker doses, measures patient and treatment doses, and verifies doses delivered by irradiators.
+      why_it_matters: Dose records demonstrate compliance with limits, support ALARA programmes and protect workers' long-term health interests.
+      role_in_sector: Used across power plants, hospitals, industry and research. Dose records are long-lived and protected personal data.
+      related_systems:
+        - Electronic personal dosimeters and readers
+        - Radiation work permit and access control systems
+        - Dose record databases
+        - Calibration laboratories
+      safety_considerations: Accurate dosimetry depends on calibration and quality assurance. Electronic dosimeters with alarms help workers avoid unexpected exposure.
+      defensive_practices:
+        - Protect the integrity and confidentiality of dose records
+        - Validate data transfers between dosimeters and databases
+        - Back up long-term dose records
+      standards_and_resources:
+        - NRC radiation protection requirements (10 CFR Part 20)
+        - ICRP recommendations
+        - NCRP reports
+    sources: [nrc, icrp, ncrp]
+    related:
+      - guidance:dosimetry
+      - guidance:dose-limits
+      - technology:radiation-monitoring-systems
+      - "REGULATED_BY regulation:10-cfr-20"
+      - "PROTECTED_BY control:log-management"
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Emerging technologies
+  - slug: advanced-manufacturing
+    name: Advanced manufacturing
+    category: Emerging technologies
+    summary: Advanced manufacturing methods, such as additive manufacturing (3D printing), powder metallurgy and advanced welding, may make nuclear components faster and at lower cost.
+    details:
+      layer: cross
+      what_it_does: Builds parts layer by layer or with new joining and forming methods, allowing complex shapes and shorter supply chains.
+      why_it_matters: Long lead times and obsolete parts are challenges for operating plants and new reactors. New methods could help if their quality can be demonstrated to nuclear standards.
+      role_in_sector: Demonstrated in research and in early component use, with ongoing work by national laboratories, industry and regulators on qualification approaches.
+      related_systems:
+        - Digital design files and build parameters
+        - Quality assurance and inspection systems
+        - Supply chain and procurement systems
+      safety_considerations: Parts must meet quality assurance and qualification requirements. Material properties and inspection methods need to be validated.
+      defensive_practices:
+        - Protect design files and build parameters as sensitive intellectual property
+        - Verify digital file integrity throughout the manufacturing chain
+        - Apply supply chain risk management to digital manufacturing services
+      standards_and_resources:
+        - DOE Office of Nuclear Energy resources
+        - NRC resources on advanced manufacturing technologies
+        - NIST Cybersecurity Framework 2.0
+    sources: [doe-ne, nrc, nist-csf-2]
+    related:
+      - threat:counterfeit-parts
+      - threat:data-theft-ip
+      - "PROTECTED_BY control:supply-chain-risk-management"
+      - guidance:supply-chain-quality
+      - segment:advanced-reactors
+    last_verified: 2026-12-20
+
+  - slug: digital-twins
+    name: Digital twins
+    category: Emerging technologies
+    summary: A digital twin is a detailed computer model kept in step with a real plant or component using live or recorded data, so that its condition and behaviour can be analysed and predicted.
+    details:
+      layer: cross
+      what_it_does: Combines physics models, design data and operating data to simulate performance, test scenarios and support maintenance and design decisions.
+      why_it_matters: Twins could improve reliability, support remote or autonomous operation of advanced reactors and shorten design cycles.
+      role_in_sector: An active research area at national laboratories and among advanced reactor developers.
+      related_systems:
+        - Data historians and online monitoring
+        - Plant simulators
+        - Engineering analysis tools
+      safety_considerations: Model outputs inform decisions but must be validated. Over-reliance on an unvalidated model is itself a risk.
+      defensive_practices:
+        - Receive plant data through one-way transfer so the twin cannot affect plant systems
+        - Protect model and design data, which may be sensitive
+        - Validate models and record their limitations
+      standards_and_resources:
+        - DOE Office of Nuclear Energy resources
+        - NRC resources on digital technologies
+        - NIST SP 800-82 Rev. 3
+    sources: [doe-ne, nrc, nist-sp-800-82r3]
+    related:
+      - technology:plant-simulators
+      - technology:data-historians
+      - technology:ai-in-nuclear-operations
+      - "PROTECTED_BY control:one-way-data-transfer"
+      - reactor:microreactor
+    last_verified: 2026-12-20
+
+  - slug: ai-in-nuclear-operations
+    name: Artificial intelligence in nuclear operations
+    category: Emerging technologies
+    summary: Artificial intelligence and machine learning are being explored to support nuclear work such as equipment health monitoring, document search, outage planning and inspection analysis.
+    details:
+      layer: cross
+      what_it_does: Finds patterns in large data sets, flags anomalies, classifies inspection images and helps people find information in large document collections.
+      why_it_matters: AI could reduce costs and improve reliability, but its use in a highly regulated, safety-focused sector needs clear assurance, explainability and human oversight.
+      role_in_sector: The NRC has published strategic plans on AI use in regulated activities, and industry is piloting non-safety applications first.
+      related_systems:
+        - Data historians and online monitoring
+        - Corrective action and work management systems
+        - Inspection and imaging tools
+      safety_considerations: Human decision-making remains central. Applications affecting safety would require qualification and regulatory review.
+      defensive_practices:
+        - Govern AI tools with clear ownership, approved uses and data handling rules
+        - Prevent sensitive or export-controlled information from being sent to external AI services
+        - Validate outputs and monitor model performance over time
+        - Keep AI systems outside safety and control networks unless formally qualified
+      standards_and_resources:
+        - NRC resources on artificial intelligence
+        - NIST Cybersecurity Framework 2.0
+        - DOE Office of Nuclear Energy resources
+    sources: [nrc, nist-csf-2, doe-ne]
+    related:
+      - technology:digital-twins
+      - technology:online-monitoring-sensors
+      - threat:data-theft-ip
+      - "PROTECTED_BY control:policy-management"
+      - "PROTECTED_BY control:anomaly-detection"
+    last_verified: 2026-12-20
+
+  - slug: accident-tolerant-fuel
+    name: Accident tolerant fuel
+    category: Emerging technologies
+    summary: Accident tolerant fuels are new fuel and cladding designs intended to perform better than conventional uranium dioxide fuel in zirconium alloy cladding, especially during loss-of-cooling accidents.
+    details:
+      layer: cross
+      what_it_does: Uses approaches such as coated cladding, doped fuel pellets and alternative cladding materials to slow oxidation, reduce hydrogen generation and retain fission products longer at high temperature.
+      why_it_matters: Better fuel performance could give operators more time to respond to accidents and may support higher burnup and longer fuel cycles.
+      role_in_sector: Supported by a DOE programme with fuel vendors and utilities. Test rods and assemblies have been irradiated in commercial reactors, and the NRC is reviewing related licensing questions.
+      related_systems:
+        - Fuel fabrication and quality control
+        - Core design and safety analysis codes
+        - Spent fuel storage and transport licensing
+      safety_considerations: New fuel must be shown to behave as predicted in normal operation, transients and accidents, and through storage and transport.
+      defensive_practices:
+        - Protect proprietary fuel design data
+        - Apply supply chain assurance to new materials
+        - Maintain configuration control of fuel and core design data
+      standards_and_resources:
+        - DOE Office of Nuclear Energy resources
+        - NRC resources on accident tolerant fuel
+        - OECD Nuclear Energy Agency publications
+    sources: [doe-ne, nrc, oecd-nea]
+    related:
+      - material:zirconium-alloys
+      - fuelcycle:fuel-fabrication
+      - reactor:pwr
+      - reactor:bwr
+      - material:haleu
+    last_verified: 2026-12-20
+
+  - slug: online-monitoring-sensors
+    name: Online monitoring and advanced sensors
+    category: Emerging technologies
+    summary: Online monitoring uses continuous sensor data and analytics to track the condition of instruments and equipment, so that maintenance can be based on need rather than fixed schedules.
+    details:
+      layer: ot
+      what_it_does: Detects drift in instruments, vibration or temperature changes in rotating equipment and other early signs of degradation.
+      why_it_matters: It can reduce unnecessary maintenance, catch problems earlier and support longer operation of existing plants.
+      role_in_sector: Used at many plants for equipment condition monitoring; research continues on new sensor types suited to harsh environments in advanced reactors.
+      related_systems:
+        - Smart sensors and transmitters
+        - Data historians and analytics platforms
+        - Work management systems
+      safety_considerations: Replacing scheduled calibration with monitoring requires justification and regulatory acceptance where safety instruments are involved.
+      defensive_practices:
+        - Send monitoring data out through one-way transfer
+        - Inventory wireless and new sensor networks and control their connections
+        - Protect analytics platforms and vendor cloud services under supply chain controls
+      standards_and_resources:
+        - DOE Office of Nuclear Energy resources
+        - NIST SP 800-82 Rev. 3
+        - NRC Regulatory Guide 5.71
+    sources: [doe-ne, nist-sp-800-82r3, nrc-cyber]
+    related:
+      - technology:smart-sensors-transmitters
+      - technology:ai-in-nuclear-operations
+      - safety:aging-management
+      - "PROTECTED_BY control:one-way-data-transfer"
+      - guidance:long-term-operation
+    last_verified: 2026-12-20
+
+  - slug: fusion-energy-tech
+    name: Fusion energy technology
+    category: Emerging technologies
+    summary: Fusion energy aims to generate power by joining light nuclei, such as isotopes of hydrogen, at extremely high temperatures. Many private and public programmes are pursuing demonstration machines.
+    details:
+      layer: cross
+      what_it_does: Confines a hot plasma with magnetic fields or compresses fuel with lasers or other drivers so that fusion reactions release energy, mainly as fast neutrons.
+      why_it_matters: Fusion could provide large amounts of low-carbon energy without long-lived high-level waste, though major scientific and engineering challenges remain.
+      role_in_sector: The NRC has decided to regulate fusion machines under its byproduct material framework rather than the framework used for fission reactors. Tritium handling and activated materials are key considerations.
+      related_systems:
+        - Plasma control and diagnostics systems
+        - Tritium handling systems
+        - Superconducting magnets and cryogenics
+      safety_considerations: Fusion does not involve a chain reaction, but tritium, activated components and conventional hazards must be managed.
+      defensive_practices:
+        - Protect plasma control systems as OT
+        - Protect sensitive research data and intellectual property
+        - Apply security measures to tritium inventories in line with regulation
+      standards_and_resources:
+        - NRC resources on fusion energy
+        - DOE resources
+        - IAEA resources on fusion
+    sources: [nrc, doe-ne, iaea]
+    related:
+      - reactor:fusion-concepts
+      - isotope:h-3
+      - threat:data-theft-ip
+      - segment:scientific-research
+      - "PROTECTED_BY control:network-segmentation"
+    last_verified: 2026-12-20
+
+  - slug: robotics-remote-handling
+    name: Robotics and remote handling
+    category: Emerging technologies
+    summary: Robots, remotely operated vehicles and manipulators let people inspect, maintain and dismantle equipment in high-radiation or hard-to-reach areas without being there.
+    details:
+      layer: ot
+      what_it_does: Performs inspection, sampling, cutting, waste retrieval and handling tasks under remote human control or with increasing autonomy.
+      why_it_matters: Remote tools reduce worker dose and make possible tasks that would otherwise be impractical, especially in decommissioning and waste management.
+      role_in_sector: Used for reactor vessel inspections, hot cell work, decommissioning and post-accident clean-up.
+      related_systems:
+        - Control stations and communications links
+        - Cameras and radiation sensors
+        - Simulation and training tools
+      safety_considerations: Loss of control or communication must leave equipment in a safe state. Radiation can degrade electronics.
+      defensive_practices:
+        - Secure control links and limit remote connections
+        - Manage robot software and configuration under change control
+        - Control portable devices used to program or operate robots
+      standards_and_resources:
+        - DOE Office of Environmental Management resources
+        - NIST SP 800-82 Rev. 3
+        - IAEA resources on decommissioning
+    sources: [doe-em, nist-sp-800-82r3, iaea]
+    related:
+      - segment:decommissioning
+      - guidance:time-distance-shielding
+      - "PROTECTED_BY control:secure-remote-access"
+      - facility:decommissioning-site
+      - incident:fukushima-daiichi-2011
+    last_verified: 2026-12-20
+
+  - slug: nuclear-hydrogen-cogeneration
+    name: Nuclear hydrogen and cogeneration
+    category: Emerging technologies
+    summary: Nuclear cogeneration uses a reactor's electricity and heat for other products besides grid power, such as clean hydrogen, industrial process heat or desalinated water.
+    details:
+      layer: cross
+      what_it_does: Diverts electricity or steam to electrolysers or industrial processes, potentially letting plants serve industry while maintaining steady reactor output.
+      why_it_matters: Industrial heat and hydrogen are hard to decarbonise. Nuclear cogeneration could add value for plants and lower emissions in other sectors.
+      role_in_sector: DOE-supported demonstrations have connected hydrogen production at U.S. plants, and several advanced reactor designs target industrial heat.
+      related_systems:
+        - Electrolysers and their control systems
+        - Steam and heat transfer systems
+        - Grid interface and industrial customer networks
+      safety_considerations: Co-located industrial facilities must be analysed for effects on reactor safety, such as hydrogen hazards.
+      defensive_practices:
+        - Segment control systems of the hydrogen or industrial facility from reactor systems
+        - Define security responsibilities between plant and industrial partners
+        - Coordinate incident response across organisations
+      standards_and_resources:
+        - DOE Office of Nuclear Energy resources
+        - NIST SP 800-82 Rev. 3
+        - NRC resources
+    sources: [doe-ne, nist-sp-800-82r3, nrc]
+    related:
+      - application:nuclear-process-heat
+      - reactor:htgr
+      - sector:chemical
+      - "PROTECTED_BY control:network-segmentation"
+      - segment:advanced-reactors
+    last_verified: 2026-12-20

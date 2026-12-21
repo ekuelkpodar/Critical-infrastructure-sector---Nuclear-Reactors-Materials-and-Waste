@@ -1,0 +1,212 @@
+# Nuclear sector ecosystem categories with a crosswalk to the 2022 North American Industry
+# Classification System (NAICS). A crosswalk entry means "businesses doing this activity are usually
+# classified here"; many listed NAICS industries also include large non-nuclear activity, so their
+# statistics must never be presented as nuclear-only totals. Codes are included only where the
+# classification is well established; categories without a confident code carry an empty crosswalk.
+table: industry_categories
+items:
+  - slug: power-generation-utilities
+    name: Nuclear power generation and utilities
+    category: Energy
+    summary: Companies that own and operate nuclear power plants and sell their electricity into the grid.
+    details:
+      role: Operators run reactors, maintain licences and safety programmes, buy fuel and services, and manage spent fuel on site. They are the largest customers of the rest of the nuclear supply chain.
+      examples: [Investor-owned utilities, Merchant generators, Federal power agencies, Public power and cooperative owners]
+      relationship_to_sector: Nuclear electric power generation has its own NAICS industry. Transmission and distribution industries serve all generation types and are linked to the Energy Sector rather than being nuclear-specific.
+    crosswalk:
+      - {system: NAICS2022, code: "221113", title: Nuclear Electric Power Generation, note: Primary classification for nuclear power plant operators.}
+      - {system: NAICS2022, code: "221121", title: Electric Bulk Power Transmission and Control, note: Grid operation for all generation types; not nuclear-specific.}
+    sources: [census-naics, eia, nrc-reactors]
+    related: ["segment:civilian-nuclear-power", "facility:light-water-power-plant", "sector:energy", "org:constellation-energy", "guidance:grid-reliability-contribution"]
+    last_verified: 2026-12-20
+
+  - slug: uranium-mining-milling
+    name: Uranium mining and milling
+    category: Fuel cycle
+    summary: Businesses that explore for, mine and process uranium ore into uranium ore concentrate.
+    details:
+      role: The start of the fuel supply chain, producing the natural uranium that is converted, enriched and fabricated into fuel.
+      examples: [Conventional mine and mill operators, In-situ recovery producers, Exploration companies, Mine reclamation contractors]
+      relationship_to_sector: In NAICS 2022, uranium ore mining is part of Other Metal Ore Mining, which also covers other metals, so its statistics are not uranium-only.
+    crosswalk:
+      - {system: NAICS2022, code: "212290", title: Other Metal Ore Mining, note: Includes uranium-radium-vanadium ore mining alongside other metal ores.}
+      - {system: NAICS2022, code: "213114", title: Support Activities for Metal Mining, note: Contract services for all metal mining.}
+    sources: [census-naics, eia, nrc-materials]
+    related: ["fuelcycle:mining-and-milling", "facility:uranium-mine-mill", "facility:in-situ-recovery-facility", "material:uranium-ore-concentrate", "org:cameco"]
+    last_verified: 2026-12-20
+
+  - slug: conversion-enrichment
+    name: Conversion and enrichment
+    category: Fuel cycle
+    summary: Specialised companies that convert uranium concentrate into uranium hexafluoride and enrich it in uranium-235.
+    details:
+      role: These steps turn natural uranium into low-enriched uranium suitable for fuel. Few companies worldwide provide them, making them central to fuel supply security.
+      examples: [Conversion plant operators, Enrichment service providers, Depleted uranium management]
+      relationship_to_sector: Uranium enrichment and enriched uranium production are classified within Other Basic Inorganic Chemical Manufacturing, an industry dominated by non-nuclear chemicals.
+    crosswalk:
+      - {system: NAICS2022, code: "325180", title: Other Basic Inorganic Chemical Manufacturing, note: Includes uranium enrichment and enriched uranium; most of this industry is non-nuclear.}
+    sources: [census-naics, doe-ne, world-nuclear-association]
+    related: ["fuelcycle:conversion", "fuelcycle:enrichment", "facility:enrichment-facility", "org:centrus-energy", "org:urenco", "sector:chemical"]
+    last_verified: 2026-12-20
+
+  - slug: fuel-fabrication-services
+    name: Fuel fabrication services
+    category: Fuel cycle
+    summary: Manufacturers that turn enriched uranium into fuel pellets, rods and assemblies for specific reactor designs.
+    details:
+      role: Fabricators design and produce fuel to tight specifications and work closely with utilities and reactor vendors. New fuel types, including accident-tolerant fuel and TRISO, are expanding the field.
+      examples: [Light-water reactor fuel assembly manufacturers, Research reactor fuel producers, Advanced and TRISO fuel developers]
+      relationship_to_sector: The NAICS classification of nuclear fuel assembly manufacturing has not been verified for this atlas, so no crosswalk code is given.
+    crosswalk: []
+    sources: [nrc-materials, doe-ne, applied-insight-editorial]
+    related: ["fuelcycle:fuel-fabrication", "facility:fuel-fabrication-plant", "material:triso-fuel", "org:westinghouse", "org:framatome"]
+    last_verified: 2026-12-20
+
+  - slug: reactor-component-manufacturing
+    name: Reactor and component manufacturing
+    category: Manufacturing
+    summary: Companies that design and build reactor systems, pressure vessels, steam generators, pumps, valves, turbines and instrumentation.
+    details:
+      role: Manufacturers produce safety-related and non-safety components under nuclear quality programmes, and vendors provide reactor designs, engineering and replacement parts.
+      examples: [Reactor vendors, Heavy forging and vessel fabricators, Steam generator and heat exchanger manufacturers, Turbine generator makers, Nuclear-qualified valve and pump suppliers, Instrumentation and control suppliers]
+      relationship_to_sector: Nuclear reactor steam supply systems are classified with power boilers and heat exchangers; turbine manufacturing serves all power plant types. Both industries are much broader than nuclear and are also part of the Critical Manufacturing Sector.
+    crosswalk:
+      - {system: NAICS2022, code: "332410", title: Power Boiler and Heat Exchanger Manufacturing, note: Includes nuclear reactor steam supply systems; also covers fossil and industrial boilers.}
+      - {system: NAICS2022, code: "333611", title: Turbine and Turbine Generator Set Units Manufacturing, note: Serves all thermal and other power plants.}
+    sources: [census-naics, nrc, applied-insight-editorial]
+    related: ["sector:critical-manufacturing", "material:reactor-grade-steels", "guidance:supply-chain-quality", "org:ge-vernova", "org:bwxt"]
+    last_verified: 2026-12-20
+
+  - slug: engineering-construction
+    name: Engineering and construction
+    category: Services
+    summary: Engineering firms, architect-engineers and constructors that design, build, modify and support nuclear facilities.
+    details:
+      role: They prepare licensing analyses, design modifications, manage projects and build new units, from large reactors to small modular and microreactors.
+      examples: [Architect-engineering firms, Construction contractors, Licensing and safety analysis consultants, Outage and maintenance service providers]
+      relationship_to_sector: Engineering services and industrial construction industries serve every sector; nuclear work is a small share.
+    crosswalk:
+      - {system: NAICS2022, code: "541330", title: Engineering Services, note: All engineering services; nuclear work is a small share.}
+      - {system: NAICS2022, code: "236210", title: Industrial Building Construction, note: All industrial building construction.}
+    sources: [census-naics, doe-ne, applied-insight-editorial]
+    related: ["segment:advanced-reactors", "reactor:light-water-smr", "technology:advanced-manufacturing", "category:reactor-component-manufacturing"]
+    last_verified: 2026-12-20
+
+  - slug: waste-treatment-disposal
+    name: Radioactive waste treatment and disposal
+    category: Waste and environment
+    summary: Businesses that collect, process, package, store and dispose of radioactive waste from power plants, hospitals, universities and industry.
+    details:
+      role: Waste processors reduce volume and stabilise waste; disposal operators run licensed facilities; brokers help generators meet classification and shipping requirements.
+      examples: [Low-level waste processors, Disposal facility operators, Waste brokers, Dry storage system vendors, Government waste management contractors]
+      relationship_to_sector: Radioactive waste treatment and disposal is classified with hazardous waste treatment and disposal, which mostly concerns non-radioactive hazardous waste.
+    crosswalk:
+      - {system: NAICS2022, code: "562211", title: Hazardous Waste Treatment and Disposal, note: Includes radioactive waste treatment and disposal; most of the industry handles non-radioactive hazardous waste.}
+      - {system: NAICS2022, code: "562112", title: Hazardous Waste Collection, note: Includes collection of radioactive waste among other hazardous waste.}
+    sources: [census-naics, nrc-waste, doe-em]
+    related: ["segment:radioactive-waste-management", "facility:llw-disposal-facility", "waste:class-a-llw", "guidance:llw-compacts", "org:holtec"]
+    last_verified: 2026-12-20
+
+  - slug: radioactive-materials-transport
+    name: Radioactive materials transport
+    category: Logistics
+    summary: Carriers and logistics specialists that move radioactive materials, from medical isotopes to fuel and waste, under strict packaging and transport rules.
+    details:
+      role: Transport links every part of the sector. Shippers and carriers follow NRC packaging and DOT hazardous materials rules, with additional security for certain materials.
+      examples: [Specialised trucking companies, Rail shippers, Air carriers for medical isotopes, Package designers and cask vendors, Logistics brokers]
+      relationship_to_sector: Carriers belong to the Transportation and Warehousing sector and to the Transportation Systems critical infrastructure sector. The crosswalk industries carry all kinds of freight.
+    crosswalk:
+      - {system: NAICS2022, code: "484230", title: "Specialized Freight (except Used Goods) Trucking, Long-Distance", note: Includes hazardous materials trucking; covers all specialised freight.}
+      - {system: NAICS2022, code: "482111", title: Line-Haul Railroads, note: All rail freight.}
+    sources: [census-naics, nrc-materials]
+    related: ["fuelcycle:transport", "segment:radioactive-materials-transport", "guidance:transport-security", "sector:transportation-systems", "org:phmsa"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-medicine-radiopharmacy
+    name: Nuclear medicine and radiopharmacy
+    category: Healthcare
+    summary: Hospitals, imaging centres, nuclear pharmacies and radiopharmaceutical manufacturers that use radioactive drugs for diagnosis and therapy.
+    details:
+      role: This category links isotope production with patient care, from manufacturing radiopharmaceuticals to dispensing doses and performing scans and therapies.
+      examples: [Radiopharmaceutical manufacturers, Nuclear pharmacies, Hospital nuclear medicine departments, Diagnostic imaging centres, PET and cyclotron operators]
+      relationship_to_sector: These businesses are classified within healthcare and pharmaceutical industries that are mostly non-nuclear. They also belong to the Healthcare and Public Health Sector.
+    crosswalk:
+      - {system: NAICS2022, code: "325412", title: Pharmaceutical Preparation Manufacturing, note: Includes in-vivo diagnostic substances such as radiopharmaceuticals; the industry is overwhelmingly non-nuclear.}
+      - {system: NAICS2022, code: "621512", title: Diagnostic Imaging Centers, note: Includes nuclear medicine imaging alongside CT, MRI and other modalities.}
+      - {system: NAICS2022, code: "622110", title: General Medical and Surgical Hospitals, note: Hospitals with nuclear medicine departments; overwhelmingly non-nuclear activity.}
+    sources: [census-naics, snmmi, fda-radiation]
+    related: ["segment:nuclear-medicine", "facility:nuclear-pharmacy", "facility:nuclear-medicine-department", "sector:healthcare-and-public-health", "org:curium"]
+    last_verified: 2026-12-20
+
+  - slug: industrial-radiation-services
+    name: Industrial radiation services
+    category: Industry
+    summary: Businesses that use radiation sources or machines for sterilisation, inspection, measurement and materials processing, and the firms that make that equipment.
+    details:
+      role: Irradiation sterilises medical devices, radiography inspects welds and castings, and gauges measure density and thickness in many industries.
+      examples: [Contract sterilisation providers, Industrial radiography and non-destructive testing firms, Nuclear gauge manufacturers and users, Well logging service companies, Irradiation equipment manufacturers]
+      relationship_to_sector: Irradiation apparatus manufacturing has its own NAICS industry, which also includes medical X-ray and other equipment. Service users are spread across many industries.
+    crosswalk:
+      - {system: NAICS2022, code: "334517", title: Irradiation Apparatus Manufacturing, note: Includes industrial irradiation equipment, medical X-ray and other irradiation apparatus.}
+    sources: [census-naics, nrc-materials]
+    related: ["segment:industrial-applications", "facility:industrial-irradiator", "application:industrial-radiography", "application:nuclear-gauges", "guidance:radioactive-source-security"]
+    last_verified: 2026-12-20
+
+  - slug: research-national-labs
+    name: Research and national laboratories
+    category: Research
+    summary: National laboratories, university research reactors and private research organisations advancing nuclear science, engineering and applications.
+    details:
+      role: Research organisations develop and test advanced reactors, fuels and materials, operate user facilities, produce isotopes and train the workforce.
+      examples: [DOE national laboratories, University research reactor programmes, Private research institutes, Industry research consortia]
+      relationship_to_sector: Research and development in the physical and engineering sciences is classified in one broad NAICS industry covering all disciplines. Federally funded laboratories may be classified elsewhere depending on their operators.
+    crosswalk:
+      - {system: NAICS2022, code: "541715", title: "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)", note: Covers all physical, engineering and life sciences research; nuclear is a small share.}
+    sources: [census-naics, doe-ne, doe-osti]
+    related: ["segment:scientific-research", "facility:national-laboratory", "facility:research-test-reactor", "org:idaho-national-laboratory", "org:argonne-national-laboratory"]
+    last_verified: 2026-12-20
+
+  - slug: regulators-government
+    name: Regulators and government programmes
+    category: Government
+    summary: Federal and state agencies that license, inspect and set standards for nuclear facilities and radioactive materials, and that run government nuclear programmes.
+    details:
+      role: The NRC licenses civilian nuclear facilities and materials; Agreement States regulate many materials users; EPA sets environmental radiation standards; DOE runs research, defense, isotope and cleanup programmes.
+      examples: [Nuclear Regulatory Commission, Agreement State radiation control programmes, EPA radiation programmes, DOE nuclear energy and environmental management offices, FEMA radiological emergency preparedness]
+      relationship_to_sector: Government agencies are classified in public administration industries by function, which include non-nuclear regulatory activities.
+    crosswalk:
+      - {system: NAICS2022, code: "926130", title: "Regulation and Administration of Communications, Electric, Gas, and Other Utilities", note: Includes utility regulation in general; not nuclear-specific.}
+      - {system: NAICS2022, code: "924110", title: "Administration of Air and Water Resource and Solid Waste Management Programs", note: Environmental programme administration in general.}
+    sources: [census-naics, nrc, epa-radiation]
+    related: ["org:nrc", "org:epa", "org:organization-of-agreement-states", "sector:government-services-and-facilities", "course:nuclear-regulatory-framework"]
+    last_verified: 2026-12-20
+
+  - slug: decommissioning-services
+    name: Decommissioning services
+    category: Waste and environment
+    summary: Companies that dismantle shut-down reactors and other nuclear facilities, decontaminate sites and prepare them for release.
+    details:
+      role: Decommissioning contractors and licence holders plan and perform dismantling, segmentation, waste packaging and final site surveys, often for sites that will keep spent fuel in dry storage.
+      examples: [Decommissioning companies that take ownership of shut-down plants, Remediation contractors, Segmentation and demolition specialists, Characterisation and survey firms]
+      relationship_to_sector: Remediation and site preparation industries cover environmental cleanup and demolition for all kinds of sites.
+    crosswalk:
+      - {system: NAICS2022, code: "562910", title: Remediation Services, note: All environmental remediation; nuclear decommissioning is a part.}
+      - {system: NAICS2022, code: "238910", title: Site Preparation Contractors, note: Includes demolition for all building types.}
+    sources: [census-naics, nrc-reactors, doe-em]
+    related: ["segment:decommissioning", "facility:decommissioning-site", "guidance:site-restoration", "technology:robotics-remote-handling"]
+    last_verified: 2026-12-20
+
+  - slug: education-workforce
+    name: Education and workforce development
+    category: Workforce
+    summary: Universities, community colleges, technical schools and training organisations that prepare nuclear engineers, health physicists, technologists and craft workers.
+    details:
+      role: Education providers supply the skilled workforce the sector depends on, often in partnership with utilities, laboratories and professional societies.
+      examples: [University nuclear engineering and health physics programmes, Community college nuclear technology programmes, Nuclear medicine technology programmes, Industry training organisations, Military-to-civilian transition programmes]
+      relationship_to_sector: Education providers are classified in educational services industries that span all disciplines.
+    crosswalk:
+      - {system: NAICS2022, code: "611310", title: "Colleges, Universities, and Professional Schools", note: All higher education.}
+      - {system: NAICS2022, code: "611519", title: Other Technical and Trade Schools, note: All technical and trade training.}
+    sources: [census-naics, doe-ne, applied-insight-editorial]
+    related: ["guidance:workforce-pipeline", "course:introduction-to-the-nuclear-sector", "org:ans", "facility:research-test-reactor"]
+    last_verified: 2026-12-20

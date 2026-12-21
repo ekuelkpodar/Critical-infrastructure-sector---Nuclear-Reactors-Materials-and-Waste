@@ -1,0 +1,1175 @@
+table: guidance_topics
+# Protective principles and organisational checklists for physical security, emergency preparedness,
+# resilience, radiation protection, environmental stewardship and waste governance. Educational only.
+# Checklists support discussion and planning; completing one does not demonstrate regulatory compliance.
+# Physical security content stays at the level of published principles. Nothing here describes a real
+# facility's arrangements, design basis threat details, response capabilities or how to defeat security.
+sources:
+  - {slug: epa-radon-program, name: "Radon (Rn) - indoor air quality", publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/radon", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-protective-action-guides, name: Protective Action Guides (PAGs), publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/radiation/protective-action-guides-pags", license: U.S. Government work (public domain), access_method: manual}
+items:
+  # ================================================================ physical security
+  - slug: graded-approach
+    name: Graded approach to security
+    module: physical-security
+    category: Security principles
+    summary: Matching the strength of protection to the potential consequences of theft or sabotage, so the most hazardous materials and facilities receive the most protection.
+    details:
+      principles:
+        - Protection requirements increase with the attractiveness and hazard of the material and the consequences of sabotage
+        - Categorisation schemes, such as categories of radioactive sources or of nuclear material, drive the level of protection
+        - Resources are concentrated where they reduce the most risk
+        - The approach is reviewed when material, threats or operations change
+      checklist:
+        - Has the organisation identified which materials and functions it holds and how they are categorised under applicable rules?
+        - Are protection measures documented and linked to that categorisation?
+        - Is the categorisation reviewed when inventories or processes change?
+        - Are lower-category items still covered by basic controls such as inventory and access control?
+      training_points:
+        - Why different materials and facilities have different security requirements
+        - How the graded approach appears in NRC and IAEA guidance
+        - Who is responsible for keeping categorisation current
+    sources: [iaea-nuclear-security-series, nrc-security]
+    related: ["GUIDED_BY regulation:iaea-nss-13", "REGULATED_BY regulation:10-cfr-73", "REGULATED_BY regulation:10-cfr-37", "guidance:deter-detect-delay-respond"]
+    last_verified: 2026-12-20
+
+  - slug: deter-detect-delay-respond
+    name: Deter, detect, delay, respond
+    module: physical-security
+    category: Security principles
+    summary: The classic framework for physical protection - discourage an adversary, notice an attempt early, slow it down and ensure a timely response.
+    details:
+      principles:
+        - Deterrence makes a target appear difficult and unrewarding
+        - Detection must occur early enough for delay to matter
+        - Delay barriers buy time for assessment and response
+        - Response capability and communication complete the system - detection without response does not protect
+        - Elements are designed as an integrated system and evaluated together
+      checklist:
+        - Is physical protection treated as an integrated system rather than separate devices?
+        - Are detection alarms assessed promptly and consistently?
+        - Are arrangements with off-site law enforcement documented and exercised where required?
+        - Are protection measures periodically evaluated and tested under the organisation's security plan?
+      training_points:
+        - The purpose of each element of the framework
+        - Each worker's role in noticing and reporting unusual activity
+        - Why security measures should not be discussed outside authorised channels
+    sources: [iaea-nuclear-security-series, nrc-security]
+    related: ["GUIDED_BY regulation:iaea-nss-13", "technology:physical-security-systems", "threat:physical-intrusion", "guidance:graded-approach"]
+    last_verified: 2026-12-20
+
+  - slug: insider-threat-mitigation
+    name: Insider threat mitigation
+    module: physical-security
+    category: Personnel security
+    summary: Reducing the risk that someone with authorised access misuses it, through screening, access limits, monitoring and a supportive workplace culture.
+    details:
+      principles:
+        - Insiders have access, authority and knowledge, so protection cannot rely on perimeter defences alone
+        - Prevention combines trustworthiness screening, least privilege and separation of duties
+        - Behavioural observation programs encourage colleagues to report concerning behaviour
+        - Two-person rules and accountability for sensitive tasks reduce single-person opportunities
+        - Physical, cyber and personnel security teams share information
+      checklist:
+        - Are access rights limited to what each role needs and reviewed regularly?
+        - Is access removed promptly when people change roles or leave?
+        - Do staff know how to report concerning behaviour and trust that reports are handled fairly?
+        - Are sensitive tasks subject to two-person or peer verification where appropriate?
+        - Are insider scenarios included in security assessments and exercises?
+      training_points:
+        - Recognising and reporting concerning behaviour, without stigma or profiling
+        - Why access is limited even for trusted colleagues
+        - How employee assistance and fitness-for-duty programs support both people and security
+    sources: [iaea-nuclear-security-series, nrc-security, cisa-nuclear-sector]
+    related: ["threat:insider-threat", "guidance:trustworthiness-reliability", "control:privileged-access-management", "GUIDED_BY regulation:iaea-nss-13"]
+    last_verified: 2026-12-20
+
+  - slug: radioactive-source-security
+    name: Radioactive source security
+    module: physical-security
+    category: Materials security
+    summary: Protecting high-activity sealed sources used in medicine, industry and research from theft, loss or misuse throughout their life cycle.
+    details:
+      principles:
+        - Security measures are graded by source category, as defined in NRC rules and the IAEA Code of Conduct on the Safety and Security of Radioactive Sources
+        - Accountability through inventories and tracking from manufacture to disposal
+        - Access to higher-category sources is limited to vetted, trained people
+        - Prompt reporting of lost or stolen sources to the regulator
+        - Disused sources are returned, recycled or disposed of rather than stored indefinitely
+      checklist:
+        - Is the source inventory accurate and periodically verified?
+        - Are only authorised individuals able to access category 1 and 2 quantities, where held?
+        - Is there a plan for disused sources and for end-of-life disposal?
+        - Do staff know how to report a missing source immediately?
+        - Has the organisation considered replacement with non-radioactive alternatives where feasible?
+      training_points:
+        - Why sealed sources can be hazardous if removed from their shielding
+        - Reporting obligations for lost or stolen material
+        - Lessons from historical orphan-source accidents
+    sources: [nrc-materials, nrc-security, iaea-nuclear-security-series]
+    related: ["REGULATED_BY regulation:10-cfr-37", "threat:radioactive-source-theft-loss", "incident:goiania-1987", "isotope:co-60", "isotope:cs-137", "isotope:ir-192"]
+    last_verified: 2026-12-20
+
+  - slug: transport-security
+    name: Transport security
+    module: physical-security
+    category: Materials security
+    summary: Protecting nuclear and radioactive material while it moves between sites, when it is outside a facility's fixed protection.
+    details:
+      principles:
+        - Transport safety (package design) and transport security (protection against theft or sabotage) work together
+        - Security measures are graded by material type and quantity
+        - Information about specific shipments is shared only with those who need it
+        - Coordination among shipper, carrier, receiver and authorities, including advance notification where rules require it
+        - Plans address delays, accidents and lost-contact situations
+      checklist:
+        - Are roles of shipper, carrier and receiver clearly defined for each shipment type?
+        - Is shipment information protected as sensitive where rules require?
+        - Are drivers and handlers trained and vetted as applicable?
+        - Are contingency and communication procedures defined and practised?
+      training_points:
+        - The difference between package safety and transport security
+        - Why shipment details are not shared publicly
+        - Who to contact if a shipment is delayed or contact is lost
+    sources: [nrc-security, iaea-nuclear-security-series, nrc-materials]
+    related: ["fuelcycle:transport", "REGULATED_BY regulation:10-cfr-71", "REGULATED_BY regulation:dot-hmr-radioactive", "segment:radioactive-materials-transport", "org:phmsa"]
+    last_verified: 2026-12-20
+
+  - slug: trustworthiness-reliability
+    name: Trustworthiness and reliability
+    module: physical-security
+    category: Personnel security
+    summary: Programs that determine whether people can be trusted with unescorted access to nuclear facilities or sensitive radioactive materials, and that keep checking over time.
+    details:
+      principles:
+        - Access authorisation is based on background checks, verification of identity and employment history and, where required, fingerprinting
+        - Fitness-for-duty programs address impairment from drugs, alcohol and fatigue at power reactors
+        - Behavioural observation continues after access is granted
+        - Decisions are documented, fair and subject to review
+      checklist:
+        - Are background investigation requirements applied consistently to employees and contractors?
+        - Is reinvestigation carried out on the schedule required?
+        - Are fitness-for-duty and behavioural observation programs in place where applicable?
+        - Is there a process for prompt access suspension when concerns arise?
+      training_points:
+        - Why access programs exist and how they protect colleagues
+        - Each person's obligation to report arrests or other events required by the program
+        - How behavioural observation works respectfully
+    sources: [nrc-security, ecfr]
+    related: ["REGULATED_BY regulation:10-cfr-73", "REGULATED_BY regulation:10-cfr-37", "guidance:insider-threat-mitigation", "threat:insider-threat"]
+    last_verified: 2026-12-20
+
+  - slug: security-culture
+    name: Nuclear security culture
+    module: physical-security
+    category: Security principles
+    summary: The beliefs, attitudes and behaviours that make security part of everyone's job, complementing safety culture.
+    details:
+      principles:
+        - IAEA guidance describes nuclear security culture as an assembly of characteristics, attitudes and behaviour of individuals, organisations and institutions that supports nuclear security
+        - Everyone, not only security staff, contributes to security
+        - Vigilance and reporting are encouraged and acknowledged
+        - Security and safety are managed so that each supports the other
+        - Leaders model the behaviours they expect
+      checklist:
+        - Does leadership communicate the importance of security regularly?
+        - Are reports of security concerns welcomed and acted upon?
+        - Are conflicts between safety and security requirements identified and resolved together?
+        - Is security culture assessed periodically?
+      training_points:
+        - How everyday behaviours such as badge discipline and information handling support security
+        - How safety and security cultures reinforce each other
+        - Where to report a security concern
+    sources: [iaea-nuclear-security-series]
+    related: ["safety:safety-culture", "guidance:insider-threat-mitigation", "org:wins", "org:iaea"]
+    last_verified: 2026-12-20
+
+  - slug: drone-awareness
+    name: Drone (UAS) awareness
+    module: physical-security
+    category: Emerging issues
+    summary: Recognising and reporting unmanned aircraft activity near critical facilities, and understanding the legal limits on who may respond.
+    details:
+      principles:
+        - Most drone sightings are innocent, but unexplained activity near critical infrastructure should be reported
+        - Only authorised federal entities may lawfully disrupt or disable drones in the United States; facility operators focus on awareness, reporting and coordination
+        - Awareness and reporting procedures are coordinated with local law enforcement and federal partners
+        - Information about facility protection is not shared publicly
+      checklist:
+        - Do staff know how to recognise and report drone activity?
+        - Is there a documented point of contact with local law enforcement for reports?
+        - Are sightings logged and reviewed for patterns?
+        - Does the organisation follow current federal guidance on lawful actions?
+      training_points:
+        - What information to record when reporting a sighting
+        - Why staff must not attempt to interfere with a drone
+        - Who to notify internally and externally
+    sources: [cisa-nuclear-sector, nrc-security]
+    related: ["threat:uas-drones", "org:cisa", "guidance:deter-detect-delay-respond", "sector:transportation-systems"]
+    last_verified: 2026-12-20
+
+  # ================================================================ emergency preparedness
+  - slug: emergency-planning-zones
+    name: Emergency planning zones
+    module: emergency-preparedness
+    category: Planning
+    summary: Pre-defined areas around nuclear power plants where detailed emergency plans are made in advance to protect the public.
+    details:
+      principles:
+        - For large U.S. power reactors, a plume exposure pathway zone of about 10 miles focuses on protecting people from direct exposure and inhalation
+        - An ingestion pathway zone of about 50 miles focuses on protecting food, water and agriculture
+        - Zones are planning tools; actual protective actions depend on the event and conditions and can extend beyond them
+        - NRC rules allow zone size to be determined differently for some small and advanced reactors based on their characteristics
+      checklist:
+        - Do residents and businesses know whether they are within a planning zone?
+        - Are local and state plans current and reviewed by FEMA where required?
+        - Is information about protective actions distributed to the public each year?
+        - Are special facilities such as schools, hospitals and care homes included in plans?
+      training_points:
+        - The difference between the plume exposure and ingestion pathway zones
+        - Why zones are planning boundaries rather than limits on response
+        - Where the public can find emergency information
+    sources: [fema-rep, nrc-backgrounders, ecfr]
+    related: ["REGULATED_BY regulation:10-cfr-50", "guidance:protective-actions", "org:fema", "course:radiological-emergency-preparedness", "sector:emergency-services"]
+    last_verified: 2026-12-20
+
+  - slug: protective-actions
+    name: Protective actions
+    module: emergency-preparedness
+    category: Public protection
+    summary: Steps officials may ask people to take in a radiological emergency, such as sheltering indoors, evacuating or avoiding certain food and water.
+    details:
+      principles:
+        - Protective actions are recommended by officials based on plant conditions, measurements and EPA Protective Action Guides
+        - Sheltering in a sturdy building reduces exposure and is often the right first step
+        - Evacuation may be recommended when it is safe and beneficial
+        - Food and water controls address the ingestion pathway
+        - The benefit of an action should outweigh its own risks, especially for vulnerable people
+      checklist:
+        - Do plans identify how sheltering and evacuation orders are communicated?
+        - Are transport and reception centres planned for people without vehicles?
+        - Are arrangements in place for hospitals, care homes and schools?
+        - Are pets and livestock considered?
+      training_points:
+        - "Get inside, stay inside, stay tuned - the basic public message for radiation emergencies"
+        - What the EPA Protective Action Guides are and how they are used
+        - Why following official instructions matters more than acting on rumours
+    sources: [epa-protective-action-guides, fema-rep, epa-radtown]
+    related: ["guidance:emergency-planning-zones", "guidance:potassium-iodide", "guidance:public-alerting-communication", "org:epa", "incident:fukushima-daiichi-2011"]
+    last_verified: 2026-12-20
+
+  - slug: potassium-iodide
+    name: Potassium iodide (KI)
+    module: emergency-preparedness
+    category: Public protection
+    summary: A non-prescription medicine that can protect the thyroid gland from radioactive iodine when taken at the right time on the advice of public health officials.
+    details:
+      principles:
+        - KI fills the thyroid with stable iodine so it absorbs less radioactive iodine
+        - It protects only the thyroid and only against radioactive iodine - it is not a general radiation antidote
+        - It should be taken only when officials advise it
+        - Children and pregnant women benefit most because their thyroids are more sensitive
+        - It supplements, but does not replace, sheltering or evacuation
+      checklist:
+        - Does the state or local plan include KI distribution or stockpiling where adopted?
+        - Is information on dosing and who should take KI available to the public?
+        - Are schools and care facilities included in distribution plans?
+      training_points:
+        - What KI does and does not do
+        - Why taking KI without instruction is not recommended
+        - Where officials announce KI advice during an emergency
+    sources: [nrc-backgrounders, fda-radiation, fema-rep]
+    related: ["isotope:i-131", "guidance:protective-actions", "incident:chernobyl-1986", "org:fda"]
+    last_verified: 2026-12-20
+
+  - slug: public-alerting-communication
+    name: Public alerting and risk communication
+    module: emergency-preparedness
+    category: Communication
+    summary: Getting timely, accurate and understandable warnings and information to the public before, during and after a radiological emergency.
+    details:
+      principles:
+        - Alerts use multiple channels such as sirens, the Emergency Alert System and Wireless Emergency Alerts
+        - Messages are clear, consistent and come from trusted official sources
+        - Information is updated regularly, including when little has changed
+        - Communication addresses fear and uncertainty honestly, and counters misinformation
+        - Materials are accessible to people with disabilities and in relevant languages
+      checklist:
+        - Are alert and notification systems tested as required?
+        - Are joint information centre arrangements in place among utility and government agencies?
+        - Are pre-scripted messages reviewed for plain language?
+        - Is there a plan for monitoring and correcting rumours and misinformation?
+      training_points:
+        - The difference between an alert and detailed instructions
+        - Why consistent messaging from all agencies builds trust
+        - How misinformation spread after past accidents
+    sources: [fema-rep, nrc-backgrounders]
+    related: ["threat:disinformation", "guidance:protective-actions", "sector:communications", "org:fema"]
+    last_verified: 2026-12-20
+
+  - slug: emergency-drills-exercises
+    name: Emergency drills and exercises
+    module: emergency-preparedness
+    category: Readiness
+    summary: Regular practice of emergency plans by plant staff and off-site agencies, so that people know their roles and weaknesses are found and fixed.
+    details:
+      principles:
+        - NRC rules require power reactor licensees to conduct regular drills and exercises, including periodic full-participation exercises with off-site agencies evaluated by NRC and FEMA
+        - Exercises test communication, decision-making and coordination, not only individual tasks
+        - Scenarios vary and include challenging conditions
+        - Findings are tracked and corrected
+      checklist:
+        - Is there a multi-year exercise schedule covering all required elements?
+        - Do exercises involve state, local and tribal partners where applicable?
+        - Are hostile-action and cyber scenarios included where appropriate?
+        - Are findings documented and corrected, and are corrections verified?
+      training_points:
+        - The four NRC emergency classification levels - notification of unusual event, alert, site area emergency and general emergency
+        - Personal roles during a drill and a real event
+        - Why candid critiques make exercises valuable
+    sources: [fema-rep, nrc-backgrounders, ecfr]
+    related: ["control:tabletop-exercises", "REGULATED_BY regulation:10-cfr-50", "technology:plant-simulators", "guidance:radiological-emergency-roles"]
+    last_verified: 2026-12-20
+
+  - slug: radiological-emergency-roles
+    name: Roles in a radiological emergency
+    module: emergency-preparedness
+    category: Planning
+    summary: Who does what when a radiological emergency occurs - the facility operator, state and local governments, and federal agencies each have defined responsibilities.
+    details:
+      principles:
+        - The licensee classifies the event, notifies authorities, and takes on-site actions and recommends off-site protective actions
+        - State, local and tribal governments decide and implement off-site protective actions
+        - The NRC monitors the licensee and provides technical support; FEMA coordinates off-site preparedness and federal support
+        - Other federal agencies support monitoring, health advice and recovery under national response frameworks
+      checklist:
+        - Are notification procedures and contacts current?
+        - Are roles documented in a way all partners agree on?
+        - Do responders have radiological training and dosimetry?
+        - Is mutual aid arranged and exercised?
+      training_points:
+        - The division of responsibility between on-site and off-site response
+        - How information flows between the facility and government
+        - Where each agency's role is defined
+    sources: [fema-rep, nrc-backgrounders]
+    related: ["org:nrc", "org:fema", "org:epa", "sector:emergency-services", "sector:government-services-and-facilities"]
+    last_verified: 2026-12-20
+
+  - slug: recovery-and-reentry
+    name: Recovery and re-entry
+    module: emergency-preparedness
+    category: Recovery
+    summary: Deciding when and how people can safely return to affected areas, and how land, homes, food and water are cleaned up after a radiological release.
+    details:
+      principles:
+        - Recovery decisions balance radiation dose against social, economic and health effects of displacement
+        - EPA Protective Action Guides address intermediate and late phases, including relocation and food and water
+        - Community involvement shapes clean-up goals and timelines
+        - Long-term monitoring and transparent data support trust
+      checklist:
+        - Do plans address the intermediate and late phases, not only the early response?
+        - Are roles for environmental sampling and data sharing defined?
+        - Are communities and local businesses involved in recovery planning?
+        - Is there guidance for agriculture and food safety?
+      training_points:
+        - The phases of a radiological emergency and how decisions change
+        - Lessons on displacement and mental health from past accidents
+        - The role of transparent environmental data
+    sources: [epa-protective-action-guides, fema-rep, iaea-safety-standards]
+    related: ["incident:fukushima-daiichi-2011", "incident:chernobyl-1986", "guidance:effluent-monitoring", "org:epa"]
+    last_verified: 2026-12-20
+
+  - slug: medical-radiological-emergencies
+    name: Medical management of radiological emergencies
+    module: emergency-preparedness
+    category: Health response
+    summary: How hospitals and emergency medical services prepare to treat people who may be contaminated or exposed to radiation, always putting life-saving care first.
+    details:
+      principles:
+        - Treat life-threatening injuries first; radiological contamination rarely poses an immediate risk to caregivers
+        - Standard precautions and simple decontamination, such as removing outer clothing, greatly reduce contamination
+        - Specialist resources, such as the DOE Radiation Emergency Assistance Center/Training Site and the Radiation Injury Treatment Network, provide advice
+        - Hospitals plan for many worried-well people as well as injured or exposed patients
+      checklist:
+        - Does the hospital emergency plan include radiological incidents?
+        - Are radiation survey instruments and trained staff available?
+        - Is there a contact list for specialist medical and radiation advice?
+        - Are decontamination areas and waste handling planned?
+      training_points:
+        - Why emergency care comes before decontamination
+        - Basic radiation protection for medical staff
+        - Where to get expert medical advice quickly
+    sources: [fema-rep, epa-radiation]
+    related: ["sector:healthcare-and-public-health", "guidance:contamination-control", "incident:goiania-1987", "facility:nuclear-medicine-department"]
+    last_verified: 2026-12-20
+
+  # ================================================================ resilience
+  - slug: grid-reliability-contribution
+    name: Nuclear contribution to grid reliability
+    module: resilience
+    category: Energy system resilience
+    summary: How nuclear plants support a reliable electricity system by producing large amounts of steady power and holding fuel on site for long periods.
+    details:
+      principles:
+        - Nuclear plants supply about one-fifth of U.S. electricity and are the largest U.S. source of carbon-free electricity, according to EIA and DOE
+        - Plants typically run continuously between refuelling outages, with fleet capacity factors above 90 percent in recent years per EIA data
+        - Fuel is held in the reactor for many months, reducing exposure to fuel delivery interruptions
+        - Plants depend on the grid too - loss of off-site power triggers shutdown and reliance on emergency power
+      checklist:
+        - Are interfaces with grid operators and transmission owners documented and exercised?
+        - Are off-site power reliability and grid stability studies current?
+        - Are refuelling outages coordinated with grid operators?
+        - Are interdependencies with water, communications and transport mapped?
+      training_points:
+        - What capacity factor means and why it is high for nuclear plants
+        - How nuclear plants and the grid depend on each other
+        - Where to find official generation statistics
+    sources: [eia, doe-ne, nrc-backgrounders]
+    related: ["sector:energy", "technology:grid-interface-systems", "threat:loss-of-offsite-power", "segment:civilian-nuclear-power", "course:nuclear-electricity-and-the-grid"]
+    last_verified: 2026-12-20
+
+  - slug: diverse-flexible-coping
+    name: Diverse and flexible coping strategies
+    module: resilience
+    category: Extreme events
+    summary: Portable equipment, procedures and regional support that let plants maintain cooling during extreme events that disable permanent equipment - a key U.S. response to Fukushima.
+    details:
+      principles:
+        - Portable pumps, generators and hoses are stored in protected locations on site
+        - Regional response centres can deliver additional equipment
+        - Procedures cover extended loss of alternating-current power and loss of normal access to the ultimate heat sink
+        - Strategies are maintained and periodically tested under NRC rules
+      checklist:
+        - Is portable equipment maintained, tested and protected from site hazards?
+        - Are staff trained on deployment under difficult conditions?
+        - Are connection points and procedures kept consistent with plant changes?
+        - Are arrangements with regional support verified?
+      training_points:
+        - Why flexible strategies complement permanent safety systems
+        - The lessons from Fukushima that led to these requirements
+        - Individual roles in deploying portable equipment
+    sources: [nrc-backgrounders, ecfr]
+    related: ["safety:severe-accident-management", "incident:fukushima-daiichi-2011", "threat:natural-hazards", "REGULATED_BY regulation:10-cfr-50"]
+    last_verified: 2026-12-20
+
+  - slug: workforce-pipeline
+    name: Nuclear workforce pipeline
+    module: resilience
+    category: Workforce
+    summary: Building and sustaining the skilled people - operators, engineers, technicians, health physicists and craft workers - the sector needs now and for new reactors.
+    details:
+      principles:
+        - Many roles require long training and qualification, so planning must start years ahead
+        - Partnerships among utilities, universities, community colleges, unions and the military help recruitment
+        - Knowledge transfer from retiring staff protects operational experience
+        - New reactor construction and advanced reactors create demand for additional skills
+      checklist:
+        - Is there a workforce plan identifying critical roles and retirement risk?
+        - Are knowledge-capture practices in place?
+        - Are training partnerships and internships in place?
+        - Are diversity and inclusion goals supported by outreach?
+      training_points:
+        - Career pathways in the nuclear sector
+        - Why operating experience is hard to replace
+        - Resources such as university programs and DOE workforce initiatives
+    sources: [doe-ne, bls-qcew, applied-insight-editorial]
+    related: ["category:education-workforce", "course:introduction-to-the-nuclear-sector", "org:doe-ne", "org:ans"]
+    last_verified: 2026-12-20
+
+  - slug: fuel-supply-security
+    name: Nuclear fuel supply security
+    module: resilience
+    category: Supply chain
+    summary: Making sure reactors can obtain uranium and fuel services - mining, conversion, enrichment and fabrication - from reliable and diverse suppliers.
+    details:
+      principles:
+        - The fuel supply chain has a few specialised suppliers at each step, which creates concentration risk
+        - U.S. law enacted in 2024 bans imports of Russian low-enriched uranium, with waivers possible through 2027
+        - Advanced reactors that need high-assay low-enriched uranium (HALEU) depend on new domestic capability
+        - Utilities manage risk through inventories, long-term contracts and diverse suppliers
+      checklist:
+        - Are fuel supply contracts diversified across suppliers and countries?
+        - Are inventory strategies documented?
+        - Are policy changes, such as import restrictions, monitored for impacts?
+        - Are lead times for each step understood?
+      training_points:
+        - The steps of the front end of the fuel cycle
+        - Why enrichment and conversion capacity matter for energy security
+        - Sources for official market and policy information
+    sources: [doe-ne, eia, crs, world-nuclear-association]
+    related: ["regulation:russian-uranium-import-ban", "material:haleu", "fuelcycle:enrichment", "fuelcycle:conversion", "category:conversion-enrichment"]
+    last_verified: 2026-12-20
+
+  - slug: isotope-supply-resilience
+    name: Medical isotope supply resilience
+    module: resilience
+    category: Supply chain
+    summary: Keeping a reliable supply of short-lived medical isotopes such as molybdenum-99, which cannot be stockpiled and depends on a small number of production facilities.
+    details:
+      principles:
+        - Mo-99 decays to Tc-99m, the most widely used diagnostic radioisotope, and must be produced continuously
+        - Unplanned outages at a few production reactors caused global shortages around 2009-2010
+        - U.S. policy has supported domestic production without highly enriched uranium
+        - International coordination through the OECD Nuclear Energy Agency promotes full-cost recovery and outage reserve capacity
+        - Hospitals plan alternative procedures and prioritisation for shortages
+      checklist:
+        - Does the nuclear medicine department have a shortage response plan?
+        - Are multiple suppliers or generator sources available?
+        - Are alternative imaging options identified?
+        - Is supply information from suppliers and professional societies monitored?
+      training_points:
+        - Why short half-lives make isotopes impossible to stockpile
+        - The lessons of past shortages
+        - How supply disruptions affect patient care
+    sources: [oecd-nea, doe-ne, snmmi]
+    related: ["isotope:mo-99", "isotope:tc-99m", "incident:mo-99-shortage-2009", "facility:isotope-production-facility", "sector:healthcare-and-public-health"]
+    last_verified: 2026-12-20
+
+  - slug: climate-adaptation
+    name: Climate adaptation for nuclear facilities
+    module: resilience
+    category: Extreme events
+    summary: Preparing nuclear facilities for changing climate hazards such as heat waves, drought, flooding and severe storms.
+    details:
+      principles:
+        - Higher water temperatures or low water levels can force power reductions at plants that rely on rivers, lakes or the sea for cooling
+        - Flood and storm hazards were re-evaluated at U.S. plants after Fukushima
+        - Adaptation measures include flood protection, cooling system changes and operational planning
+        - Hazard assumptions should be revisited as climate science advances
+      checklist:
+        - Are external hazard assessments updated with current data?
+        - Are procedures in place for extreme heat, drought and flooding?
+        - Are dependencies on regional infrastructure, such as roads and the grid, considered?
+        - Are adaptation investments tracked?
+      training_points:
+        - How climate affects cooling and site hazards
+        - Lessons from post-Fukushima hazard re-evaluations
+        - The relationship between adaptation and safety margins
+    sources: [nrc-backgrounders, ipcc-ar6-wg3, doe-ne]
+    related: ["threat:natural-hazards", "guidance:water-use-thermal-discharge", "incident:fukushima-daiichi-2011", "sector:water-and-wastewater"]
+    last_verified: 2026-12-20
+
+  - slug: long-term-operation
+    name: Long-term operation
+    module: resilience
+    category: Asset life
+    summary: Safely extending the operating life of existing reactors through licence renewal, aging management and modernisation.
+    details:
+      principles:
+        - NRC licence renewal can extend operation by up to 20 years at a time, including subsequent renewals beyond 60 years
+        - Aging management programs demonstrate that safety functions will be maintained
+        - Modernisation, including digital instrumentation and control upgrades, addresses obsolescence
+        - Extending existing plants preserves low-carbon generation capacity
+      checklist:
+        - Are aging management programs effective and trended?
+        - Are obsolescence risks for spare parts and digital systems tracked?
+        - Is the workforce plan aligned with the extended operating period?
+        - Are environmental reviews and public participation opportunities well communicated?
+      training_points:
+        - How licence renewal works
+        - The technical challenges of long-term operation
+        - How digital upgrades interact with cybersecurity requirements
+    sources: [nrc-reactors, nrc-backgrounders, iaea-safety-standards]
+    related: ["safety:aging-management", "technology:digital-instrumentation-control", "material:reactor-grade-steels", "segment:civilian-nuclear-power"]
+    last_verified: 2026-12-20
+
+  - slug: supply-chain-quality
+    name: Nuclear supply chain quality
+    module: resilience
+    category: Supply chain
+    summary: Ensuring that equipment, parts and services used in safety-related applications meet nuclear quality standards and are genuine.
+    details:
+      principles:
+        - Safety-related items are procured under quality assurance programs meeting 10 CFR Part 50, Appendix B
+        - Commercial-grade items can be dedicated for safety-related use through a documented process
+        - Suppliers must report defects and noncompliance that could create a substantial safety hazard under 10 CFR Part 21
+        - Counterfeit, fraudulent and suspect items are prevented through supplier oversight and inspection
+        - Supply chain quality and cybersecurity of digital components are linked
+      checklist:
+        - Are approved supplier lists audited and maintained?
+        - Is commercial-grade dedication performed and documented consistently?
+        - Are receipt inspection and counterfeit-detection practices in place?
+        - Are Part 21 reports reviewed for applicability?
+      training_points:
+        - Why nuclear quality requirements exist
+        - How to recognise suspect or counterfeit items
+        - The reporting obligations of suppliers and licensees
+    sources: [ecfr, nrc, nrc-glossary]
+    related: ["threat:counterfeit-parts", "control:supply-chain-risk-management", "REGULATED_BY regulation:10-cfr-50", "category:reactor-component-manufacturing"]
+    last_verified: 2026-12-20
+
+  # ================================================================ radiation protection
+  - slug: time-distance-shielding
+    name: Time, distance and shielding (ALARA)
+    module: radiation-protection
+    category: Protection principles
+    summary: The three practical ways to keep radiation dose as low as reasonably achievable - spend less time near a source, stay farther away and put shielding in between.
+    details:
+      principles:
+        - ALARA - as low as reasonably achievable, taking into account economic and social factors - is required in NRC rules and reflects the ICRP principle of optimisation
+        - Dose is proportional to time spent in a radiation field
+        - Dose rate from a small source falls rapidly with distance, roughly with the inverse square of distance
+        - Dense materials such as lead and concrete shield gamma rays; hydrogen-rich materials help shield neutrons; light materials stop beta particles
+        - Planning work in advance is often the most effective ALARA measure
+      checklist:
+        - Are radiation work permits and pre-job briefings used for work in radiation areas?
+        - Are dose goals set and tracked for jobs and the organisation?
+        - Are mock-ups, remote tools and temporary shielding considered for high-dose tasks?
+        - Are lessons from completed jobs fed into future planning?
+      training_points:
+        - The meaning of ALARA and why it applies below dose limits
+        - Practical examples of time, distance and shielding
+        - How to read radiation area postings
+    sources: [nrc-glossary, ecfr, icrp]
+    related: ["REGULATED_BY regulation:10-cfr-20", "guidance:dose-limits", "course:radiation-protection-alara", "material:concrete-shielding"]
+    last_verified: 2026-12-20
+
+  - slug: dose-limits
+    name: Radiation dose limits
+    module: radiation-protection
+    category: Protection principles
+    summary: Legal maximum doses for workers and members of the public, set well below levels at which harmful effects have been observed and supplemented by ALARA.
+    details:
+      principles:
+        - NRC rules in 10 CFR Part 20 limit occupational total effective dose equivalent to 5 rem (50 mSv) per year for adults
+        - Separate occupational limits apply to the lens of the eye, the skin and extremities, minors and the embryo/fetus of declared pregnant workers
+        - The dose limit for individual members of the public from licensed operations is 0.1 rem (1 mSv) per year
+        - ICRP recommends limits of 20 mSv per year averaged over five years for workers and 1 mSv per year for the public; many countries follow these
+        - Limits do not apply to medical exposures of patients, which are governed by justification and optimisation
+      checklist:
+        - Are individual doses monitored and recorded where required?
+        - Are administrative dose levels set below regulatory limits?
+        - Is there a process for declared pregnancies?
+        - Are public dose assessments performed for effluents?
+      training_points:
+        - The difference between limits, ALARA goals and natural background
+        - The units rem and sievert
+        - Rights and responsibilities of radiation workers
+    sources: [ecfr, nrc-glossary, icrp]
+    related: ["REGULATED_BY regulation:10-cfr-20", "GUIDED_BY regulation:iaea-gsr-part-3", "guidance:radiation-units", "guidance:dosimetry", "org:nrc"]
+    last_verified: 2026-12-20
+
+  - slug: dosimetry
+    name: Dosimetry and monitoring
+    module: radiation-protection
+    category: Measurement
+    summary: Measuring the radiation doses people receive, using personal dosimeters and other methods, so doses can be controlled and recorded.
+    details:
+      principles:
+        - NRC rules require individual monitoring for workers likely to receive more than 10 percent of the applicable occupational limits
+        - Passive dosimeters, such as thermoluminescent and optically stimulated luminescence types, record cumulative dose
+        - Electronic dosimeters give real-time readings and alarms
+        - Internal dose is assessed through bioassay or air sampling where intake is possible
+        - Dosimetry processors are accredited, and records are kept for the long term
+      checklist:
+        - Is the monitoring program aligned with who is likely to exceed the monitoring thresholds?
+        - Are dosimeters worn correctly and exchanged on schedule?
+        - Are internal dosimetry needs evaluated?
+        - Do workers receive annual dose reports?
+      training_points:
+        - How to wear and care for dosimeters
+        - What to do if a dosimeter alarms or is lost
+        - How workers can access their dose records
+    sources: [ecfr, nrc-glossary, ncrp]
+    related: ["technology:dosimetry-systems", "REGULATED_BY regulation:10-cfr-20", "guidance:dose-limits", "technology:radiation-monitoring-systems"]
+    last_verified: 2026-12-20
+
+  - slug: natural-background-radiation
+    name: Natural background radiation
+    module: radiation-protection
+    category: Context
+    summary: The radiation everyone receives from space, rocks and soil, radon in air, and naturally radioactive elements in food and in our own bodies.
+    details:
+      principles:
+        - NCRP Report No. 160 estimated the average U.S. effective dose at about 6.2 mSv (620 mrem) per year, with about half from natural background and about half from medical procedures
+        - Radon is the largest single natural contributor in the United States
+        - Background varies with altitude, geology and housing
+        - Potassium-40 and carbon-14 in the body contribute a small internal dose
+        - Comparison with background helps people understand other doses, but does not make every additional dose insignificant
+      checklist:
+        - Do public education materials explain background sources clearly and accurately?
+        - Are comparisons with background cited from authoritative sources?
+        - Are local variations, such as radon, highlighted?
+      training_points:
+        - The main sources of natural background
+        - How medical exposure compares with background
+        - Why dose comparisons should be used carefully
+    sources: [ncrp, epa-radtown, unscear]
+    related: ["isotope:k-40", "isotope:rn-222", "isotope:c-14", "guidance:radon", "waste:norm-tenorm"]
+    last_verified: 2026-12-20
+
+  - slug: radon
+    name: Radon
+    module: radiation-protection
+    category: Context
+    summary: A naturally occurring radioactive gas from uranium in soil and rock that can build up indoors and is a leading cause of lung cancer.
+    details:
+      principles:
+        - EPA identifies radon as the leading cause of lung cancer among non-smokers and the second leading cause overall
+        - Testing is the only way to know a building's radon level
+        - EPA recommends fixing homes at or above 4 picocuries per litre (pCi/L) and considering action between 2 and 4 pCi/L
+        - Mitigation systems, such as sub-slab depressurisation, are effective and widely available
+      checklist:
+        - Have homes, schools and workplaces been tested?
+        - Are results above the action level followed by mitigation and retesting?
+        - Is radon-resistant construction used in new buildings in higher-risk areas?
+      training_points:
+        - Where radon comes from and why it accumulates indoors
+        - How to test and how to interpret results
+        - The combined risk of radon and smoking
+    sources: [epa-radon-program, epa-radiation, ncrp]
+    related: ["isotope:rn-222", "isotope:u-238", "guidance:natural-background-radiation", "guidance:uranium-mining-legacy"]
+    last_verified: 2026-12-20
+
+  - slug: medical-exposure-justification
+    name: Justification and optimisation of medical exposures
+    module: radiation-protection
+    category: Medical radiation protection
+    summary: Making sure every medical procedure using radiation is clinically warranted and uses the lowest dose that still gives the needed diagnostic or therapeutic result.
+    details:
+      principles:
+        - ICRP principles of justification and optimisation apply to medical exposures; dose limits do not
+        - Referral guidelines help clinicians choose the right test
+        - Diagnostic reference levels help facilities compare and optimise doses
+        - Patient-specific protocols are important for children
+        - Therapeutic doses are planned precisely to treat disease while sparing healthy tissue
+      checklist:
+        - Are imaging referral guidelines available to clinicians?
+        - Are protocols reviewed by medical physicists?
+        - Are doses compared with diagnostic reference levels?
+        - Are patients informed about benefits and risks?
+      training_points:
+        - Why medical benefit justifies medical exposure
+        - How dose optimisation differs for children
+        - Roles of physicians, technologists and medical physicists
+    sources: [icrp, ncrp, fda-radiation]
+    related: ["REGULATED_BY regulation:10-cfr-35", "segment:nuclear-medicine", "application:pet-imaging", "org:aapm", "org:snmmi"]
+    last_verified: 2026-12-20
+
+  - slug: contamination-control
+    name: Contamination control
+    module: radiation-protection
+    category: Protection principles
+    summary: Keeping radioactive material where it belongs - in containers, fume hoods or controlled areas - and preventing it from spreading to people or the environment.
+    details:
+      principles:
+        - Contamination is radioactive material in an unwanted place; it differs from external exposure
+        - Containment, ventilation and protective clothing prevent spread
+        - Surveys and monitoring at area exits detect contamination early
+        - Prompt, simple decontamination such as removing clothing and washing is often effective
+        - Good housekeeping reduces waste and dose
+      checklist:
+        - Are contamination surveys scheduled and documented?
+        - Are personnel monitors used at controlled area exits?
+        - Are spill response kits and procedures available?
+        - Are waste and laundry handled to avoid spreading contamination?
+      training_points:
+        - The difference between irradiation and contamination
+        - How to don and remove protective clothing correctly
+        - What to do after a spill
+    sources: [nrc-glossary, epa-radtown, ecfr]
+    related: ["REGULATED_BY regulation:10-cfr-20", "guidance:medical-radiological-emergencies", "facility:nuclear-pharmacy", "waste:class-a-llw"]
+    last_verified: 2026-12-20
+
+  - slug: radiation-units
+    name: Radiation units
+    module: radiation-protection
+    category: Measurement
+    summary: The units used to describe radioactivity and radiation dose - becquerel and curie for activity, gray and rad for absorbed dose, sievert and rem for effective dose.
+    details:
+      principles:
+        - Activity - 1 becquerel (Bq) is one decay per second; 1 curie (Ci) equals 3.7 x 10^10 Bq
+        - Absorbed dose - 1 gray (Gy) equals 100 rad
+        - Equivalent and effective dose - 1 sievert (Sv) equals 100 rem; 1 mSv equals 100 mrem
+        - U.S. regulations primarily use traditional units (curie, rad, rem); most other countries and scientific literature use SI units
+        - Effective dose accounts for radiation type and tissue sensitivity and is intended for radiation protection, not individual risk estimates
+      checklist:
+        - Do materials state units consistently and convert accurately?
+        - Are both SI and traditional units given for U.S. audiences?
+      training_points:
+        - How to convert between SI and traditional units
+        - The difference between activity and dose
+        - Why effective dose is a protection quantity
+    sources: [nrc-glossary, epa-radiation, icrp]
+    related: ["guidance:dose-limits", "guidance:dosimetry", "course:radiation-basics", "org:nist"]
+    last_verified: 2026-12-20
+
+  # ================================================================ environment
+  - slug: lifecycle-emissions
+    name: Life-cycle greenhouse gas emissions
+    module: environment
+    category: Climate
+    summary: Nuclear power emits very little greenhouse gas across its life cycle, including mining, construction, operation and decommissioning, comparable to wind and lower than fossil fuels.
+    details:
+      principles:
+        - Life-cycle assessments include fuel cycle, construction and decommissioning, not only operation
+        - IPCC assessments place nuclear among the lowest life-cycle emitters, alongside wind and hydro
+        - Results vary with enrichment method, ore grade and electricity sources used in the fuel cycle
+        - Climate benefits are weighed alongside waste, safety and cost considerations in policy
+      checklist:
+        - Are emissions comparisons cited from peer-reviewed or IPCC sources?
+        - Are assumptions, such as enrichment technology, stated?
+        - Are uncertainties communicated?
+      training_points:
+        - What life-cycle assessment measures
+        - Why nuclear's emissions come mostly from upstream activities
+        - How to read emissions comparisons critically
+    sources: [ipcc-ar6-wg3, doe-ne, oecd-nea]
+    related: ["sector:energy", "segment:civilian-nuclear-power", "fuelcycle:enrichment", "course:environmental-stewardship"]
+    last_verified: 2026-12-20
+
+  - slug: land-use
+    name: Land use
+    module: environment
+    category: Ecosystems
+    summary: Nuclear plants produce a great deal of electricity from a compact site, though mining, fuel cycle facilities and waste disposal also use land.
+    details:
+      principles:
+        - Power plant sites are compact relative to their output, which is a frequently cited advantage
+        - The full picture includes mining, milling, fuel cycle facilities, exclusion areas and waste sites
+        - Site selection considers ecology, cultural resources and community values
+        - Decommissioning can return much of a site to other uses
+      checklist:
+        - Do environmental reviews consider the full fuel cycle where relevant?
+        - Are cultural and ecological resources surveyed and protected?
+        - Are habitat management opportunities on buffer land considered?
+      training_points:
+        - How land use comparisons are made
+        - Environmental review under the National Environmental Policy Act
+        - The role of tribal and community consultation
+    sources: [nrc-backgrounders, doe-ne, applied-insight-editorial]
+    related: ["guidance:site-restoration", "guidance:uranium-mining-legacy", "facility:light-water-power-plant", "guidance:community-engagement"]
+    last_verified: 2026-12-20
+
+  - slug: water-use-thermal-discharge
+    name: Water use and thermal discharge
+    module: environment
+    category: Water
+    summary: Most nuclear plants use large volumes of water for cooling, and must manage the effects of withdrawing water and discharging warmer water on aquatic life.
+    details:
+      principles:
+        - Once-through cooling withdraws and returns large volumes; closed-cycle cooling towers withdraw less but consume more by evaporation
+        - Clean Water Act section 316 addresses thermal discharges and cooling water intake structures
+        - Intake design and operation aim to reduce impingement and entrainment of fish and other organisms
+        - Drought and high water temperatures can constrain operations
+        - Some advanced designs use air cooling or reduced-water approaches
+      checklist:
+        - Are discharge permits and monitoring requirements met?
+        - Are intake effects on aquatic life studied and mitigated?
+        - Are drought and heat contingency plans in place?
+      training_points:
+        - How power plant cooling works
+        - The difference between water withdrawal and consumption
+        - Environmental permits that apply to cooling water
+    sources: [nrc-backgrounders, eia, epa-radiation]
+    related: ["guidance:climate-adaptation", "sector:water-and-wastewater", "facility:light-water-power-plant", "guidance:effluent-monitoring"]
+    last_verified: 2026-12-20
+
+  - slug: effluent-monitoring
+    name: Effluent and environmental monitoring
+    module: environment
+    category: Monitoring
+    summary: Measuring the small amounts of radioactive material released from nuclear facilities and sampling the surrounding environment to confirm public doses stay low.
+    details:
+      principles:
+        - Releases are controlled so that public doses are as low as reasonably achievable, with design objectives in 10 CFR Part 50, Appendix I
+        - EPA standards in 40 CFR Part 190 limit doses to the public from uranium fuel cycle operations
+        - Radiological environmental monitoring programs sample air, water, milk, fish, vegetation and sediment
+        - Power reactor licensees submit annual effluent and environmental reports that the NRC makes public
+      checklist:
+        - Are effluent monitors calibrated and maintained?
+        - Are environmental samples collected and analysed as required?
+        - Are reports published and explained in plain language?
+        - Are anomalous results investigated and communicated?
+      training_points:
+        - What effluents are and how they are controlled
+        - How environmental monitoring confirms public safety
+        - Where to find public reports
+    sources: [ecfr, nrc-backgrounders, epa-radiation]
+    related: ["REGULATED_BY regulation:40-cfr-190", "REGULATED_BY regulation:10-cfr-20", "technology:radiation-monitoring-systems", "isotope:h-3", "guidance:groundwater-protection"]
+    last_verified: 2026-12-20
+
+  - slug: groundwater-protection
+    name: Groundwater protection
+    module: environment
+    category: Water
+    summary: Preventing, detecting and responding to leaks of radioactive or chemical liquids into soil and groundwater at nuclear sites.
+    details:
+      principles:
+        - Inadvertent leaks of tritium from buried piping and systems at several U.S. plants prompted industry groundwater protection initiatives
+        - Monitoring wells and inspection of buried and underground piping help detect leaks early
+        - Leaks are communicated to regulators and local officials
+        - Remediation and long-term monitoring address contamination where it occurs
+      checklist:
+        - Are groundwater monitoring wells located and sampled appropriately?
+        - Are buried pipes and tanks inspected under an aging management program?
+        - Is there a communication protocol for leaks?
+        - Are records kept to support eventual decommissioning?
+      training_points:
+        - Why tritium is a common groundwater concern
+        - The importance of transparency when leaks occur
+        - How groundwater data supports site restoration
+    sources: [nrc-backgrounders, epa-radiation]
+    related: ["isotope:h-3", "guidance:effluent-monitoring", "safety:aging-management", "guidance:site-restoration"]
+    last_verified: 2026-12-20
+
+  - slug: uranium-mining-legacy
+    name: Uranium mining legacy
+    module: environment
+    category: Legacy sites
+    summary: The environmental and health legacy of past uranium mining and milling, including abandoned mines on tribal lands, and the programs that address it.
+    details:
+      principles:
+        - Mid-twentieth-century uranium mining left many abandoned mines and mill sites, notably on and near the Navajo Nation
+        - The Uranium Mill Tailings Radiation Control Act of 1978 established programs for remediation and long-term management of mill tailings
+        - Federal agencies including EPA and DOE coordinate cleanup and long-term stewardship
+        - Former workers and communities have been recognised through compensation programs
+        - Respectful engagement with affected communities is central to remediation
+      checklist:
+        - Are legacy sites identified, characterised and prioritised?
+        - Are affected communities involved in decisions?
+        - Is long-term monitoring funded and performed?
+      training_points:
+        - The history of uranium mining in the United States
+        - How tailings are stabilised and monitored
+        - Environmental justice considerations
+    sources: [epa-radiation, doe-em, nrc-backgrounders]
+    related: ["regulation:umtrca", "waste:mill-tailings", "fuelcycle:mining-and-milling", "guidance:radon", "org:epa"]
+    last_verified: 2026-12-20
+
+  - slug: site-restoration
+    name: Site restoration after decommissioning
+    module: environment
+    category: Legacy sites
+    summary: Cleaning up nuclear sites at the end of their life so the land can be released for other uses with confidence that residual radioactivity is acceptably low.
+    details:
+      principles:
+        - NRC licence termination criteria in 10 CFR Part 20, Subpart E include a dose criterion of 25 mrem (0.25 mSv) per year for unrestricted release, plus ALARA
+        - Power reactor licensees must complete decommissioning within 60 years of permanent cessation of operations
+        - Decommissioning strategies include prompt dismantling (DECON) and deferred dismantling (SAFSTOR)
+        - Spent fuel may remain in on-site storage after the rest of the site is released
+        - Final status surveys and independent verification confirm results
+      checklist:
+        - Is decommissioning funding assured and periodically reviewed?
+        - Are historical site assessment records complete?
+        - Are communities consulted on end-state and reuse?
+        - Is spent fuel storage planned for the long term?
+      training_points:
+        - The phases of decommissioning
+        - How licence termination criteria protect future users
+        - Examples of site reuse
+    sources: [nrc-backgrounders, ecfr, nrc-reactors]
+    related: ["REGULATED_BY regulation:10-cfr-20", "segment:decommissioning", "facility:decommissioning-site", "fuelcycle:dry-storage"]
+    last_verified: 2026-12-20
+
+  - slug: community-engagement
+    name: Community engagement
+    module: environment
+    category: Governance
+    summary: Involving local residents, tribes and stakeholders meaningfully in decisions about nuclear facilities, from siting to operation to decommissioning.
+    details:
+      principles:
+        - Early, honest and continuing engagement builds trust
+        - Formal opportunities include NRC public meetings, environmental review comment periods and adjudicatory hearings
+        - Government-to-government consultation with tribal nations
+        - Community advisory panels can support decommissioning and waste programs
+        - Information is accessible and in plain language
+      checklist:
+        - Is there a stakeholder engagement plan?
+        - Are concerns recorded and responses documented?
+        - Are meetings accessible in time, place and format?
+        - Is feedback used to change plans where appropriate?
+      training_points:
+        - How the public can participate in NRC processes
+        - Why trust is central to nuclear projects
+        - Lessons from consent-based approaches
+    sources: [nrc, doe-ne, applied-insight-editorial]
+    related: ["guidance:consent-based-siting", "guidance:public-alerting-communication", "segment:decommissioning", "org:nrc"]
+    last_verified: 2026-12-20
+
+  # ================================================================ waste governance
+  - slug: consent-based-siting
+    name: Consent-based siting
+    module: waste-governance
+    category: Siting
+    summary: An approach to finding locations for nuclear waste facilities that works with willing, informed host communities rather than imposing a site.
+    details:
+      principles:
+        - The 2012 Blue Ribbon Commission on America's Nuclear Future recommended a consent-based approach
+        - DOE has pursued consent-based siting for federal interim storage through community engagement and funding opportunities
+        - Consent should be informed, voluntary and allow communities to participate throughout
+        - Equity, fairness and benefits for host communities are central
+      checklist:
+        - Are community capacity-building resources available?
+        - Is information independent and accessible?
+        - Can communities withdraw at defined stages?
+        - Are tribal, state and local governments all engaged?
+      training_points:
+        - The history of U.S. waste siting efforts
+        - Principles of consent-based approaches
+        - International examples of volunteer-based siting
+    sources: [doe-ne, crs, gao]
+    related: ["guidance:interim-storage-policy", "guidance:community-engagement", "regulation:nwpa", "org:doe-ne"]
+    last_verified: 2026-12-20
+
+  - slug: interim-storage-policy
+    name: Interim storage policy
+    module: waste-governance
+    category: Storage
+    summary: How spent nuclear fuel is stored safely at reactor sites today and the policy debate over consolidated interim storage before permanent disposal.
+    details:
+      principles:
+        - Spent fuel is stored in pools and then in dry casks at reactor sites, licensed under NRC rules
+        - Dry cask storage is licensed under 10 CFR Part 72
+        - Consolidated interim storage at a central site has been proposed by DOE and private companies, with legal and political questions
+        - The federal government has not yet begun accepting spent fuel, leading to damages paid to utilities under standard contracts
+      checklist:
+        - Are storage systems licensed and inspected?
+        - Is aging management in place for long-term storage?
+        - Are transport plans considered when evaluating consolidated storage?
+      training_points:
+        - The difference between storage and disposal
+        - Why spent fuel remains at reactor sites
+        - The role of courts and Congress in waste policy
+    sources: [nrc-waste, gao, crs, nwtrb]
+    related: ["REGULATED_BY regulation:10-cfr-72", "fuelcycle:dry-storage", "waste:spent-nuclear-fuel", "facility:spent-fuel-storage-installation"]
+    last_verified: 2026-12-20
+
+  - slug: deep-geologic-repository-concept
+    name: Deep geologic repository concept
+    module: waste-governance
+    category: Disposal
+    summary: The internationally favoured solution for spent fuel and high-level waste - isolating it deep underground in stable rock behind engineered and natural barriers.
+    details:
+      principles:
+        - Multiple barriers - waste form, canister, buffer and host rock - work together to isolate waste
+        - Safety cases demonstrate performance over very long timescales
+        - Site characterisation studies geology, hydrology and geochemistry
+        - The Nuclear Waste Policy Act set the U.S. framework; Yucca Mountain was designated by Congress, but the licensing review has been suspended since funding stopped
+      checklist:
+        - Are performance assessment methods transparent and peer reviewed?
+        - Is independent technical review, such as from the Nuclear Waste Technical Review Board, considered?
+        - Are communities and governments engaged throughout?
+      training_points:
+        - How multiple barriers isolate waste
+        - Why long timescales are unusual in engineering
+        - The status of U.S. and international programs
+    sources: [nwtrb, iaea-safety-standards, doe-ne, oecd-nea]
+    related: ["regulation:nwpa", "regulation:10-cfr-63", "regulation:40-cfr-197", "fuelcycle:geologic-disposal", "waste:high-level-waste"]
+    last_verified: 2026-12-20
+
+  - slug: international-repository-programs
+    name: International repository programmes
+    module: waste-governance
+    category: Disposal
+    summary: How other countries are progressing toward deep geologic disposal, with Finland, Sweden and France among the most advanced programmes.
+    details:
+      principles:
+        - Finland's programme received a construction licence in 2015 and has been the furthest along
+        - Sweden's government approved a spent fuel repository in 2022
+        - France, Switzerland, Canada and others are at various stages of siting and licensing
+        - Successful programmes combine technical rigour, stable institutions and local acceptance
+        - International cooperation through the IAEA and OECD Nuclear Energy Agency shares experience
+      checklist:
+        - Are comparisons with other countries based on official programme documents?
+        - Are differences in waste types and governance recognised?
+      training_points:
+        - Common features of advanced programmes
+        - Why social acceptance matters as much as geology
+        - Where to find official information
+    sources: [oecd-nea, iaea, world-nuclear-association]
+    related: ["guidance:deep-geologic-repository-concept", "fuelcycle:geologic-disposal", "regulation:joint-convention", "org:oecd-nea"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-waste-fund
+    name: Nuclear Waste Fund
+    module: waste-governance
+    category: Financing
+    summary: The federal fund created by the Nuclear Waste Policy Act to pay for disposal of commercial spent fuel, financed by fees on nuclear electricity.
+    details:
+      principles:
+        - Utilities paid a fee on nuclear-generated electricity into the fund under contracts with DOE
+        - Fee collection was suspended in 2014 following a federal court ruling
+        - Because DOE has not begun accepting spent fuel, the government pays damages to utilities from the Judgment Fund
+        - The fund's use requires congressional appropriations
+      checklist:
+        - Are fund balance and appropriations followed through official reports?
+        - Are liabilities for delayed acceptance understood?
+      training_points:
+        - How the fund was designed
+        - The difference between the fund and liability payments
+        - Where GAO and CRS reports discuss the fund
+    sources: [gao, crs, doe-ne]
+    related: ["regulation:nwpa", "waste:spent-nuclear-fuel", "guidance:interim-storage-policy", "org:doe"]
+    last_verified: 2026-12-20
+
+  - slug: llw-compacts
+    name: Low-level waste compacts
+    module: waste-governance
+    category: Disposal
+    summary: Agreements among states, approved by Congress, for sharing disposal of commercial low-level radioactive waste.
+    details:
+      principles:
+        - The Low-Level Radioactive Waste Policy Act and its 1985 amendments made states responsible for disposal of commercial low-level waste
+        - States may form interstate compacts and restrict waste from outside the compact
+        - Waste is classified as Class A, B or C under 10 CFR Part 61, with Class A the least hazardous
+        - Only a small number of commercial disposal facilities operate, which affects access and cost
+      checklist:
+        - Do generators know their compact and disposal options?
+        - Is waste properly classified, packaged and manifested?
+        - Are waste minimisation practices reducing volumes?
+      training_points:
+        - The structure of the compact system
+        - The 10 CFR Part 61 classification scheme
+        - Responsibilities of waste generators
+    sources: [nrc-waste, crs, gao]
+    related: ["regulation:llrwpa", "REGULATED_BY regulation:10-cfr-61", "waste:class-a-llw", "waste:class-c-llw", "facility:llw-disposal-facility"]
+    last_verified: 2026-12-20
+
+  - slug: waste-minimization
+    name: Waste minimisation
+    module: waste-governance
+    category: Operations
+    summary: Reducing the volume and activity of radioactive waste generated, through careful planning, segregation, decontamination and recycling.
+    details:
+      principles:
+        - Avoid bringing unnecessary materials into contaminated areas
+        - Segregate waste by type and activity to avoid creating more hazardous mixtures
+        - Decontaminate and reuse or recycle equipment where possible
+        - Use volume reduction methods such as compaction where appropriate
+        - Allow short-lived materials to decay in storage where permitted, as is common in medicine
+      checklist:
+        - Are waste generation metrics tracked?
+        - Are segregation procedures clear?
+        - Is decay-in-storage used where permitted?
+        - Are waste costs visible to those who generate waste?
+      training_points:
+        - How everyday choices create or avoid waste
+        - Segregation and labelling basics
+        - Benefits of minimisation for cost and safety
+    sources: [iaea-safety-standards, nrc-waste, epa-radiation]
+    related: ["waste:class-a-llw", "waste:mixed-waste", "guidance:contamination-control", "segment:radioactive-waste-management"]
+    last_verified: 2026-12-20
+
+  - slug: reprocessing-policy
+    name: Reprocessing policy
+    module: waste-governance
+    category: Policy
+    summary: The policy debate over separating reusable material from spent fuel, weighing resource use and waste volume against cost and proliferation concerns.
+    details:
+      principles:
+        - Reprocessing separates uranium and plutonium from fission products; some countries, such as France, reprocess commercially
+        - The United States deferred commercial reprocessing in 1977; the ban was lifted in 1981, but no commercial reprocessing has occurred since
+        - Advocates cite resource use and reduced long-lived waste; critics cite cost, security and proliferation risks
+        - Reprocessing reduces but does not eliminate the need for geologic disposal
+      checklist:
+        - Do comparisons consider the full fuel cycle and waste streams?
+        - Are nonproliferation and security considerations included?
+        - Are cost estimates from independent sources?
+      training_points:
+        - Open versus closed fuel cycles
+        - Why reprocessing is linked to nonproliferation policy
+        - Sources for balanced policy analysis
+    sources: [crs, gao, world-nuclear-association, oecd-nea]
+    related: ["fuelcycle:reprocessing", "material:plutonium", "waste:high-level-waste", "regulation:atomic-energy-act"]
+    last_verified: 2026-12-20

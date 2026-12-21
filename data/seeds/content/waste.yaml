@@ -1,0 +1,201 @@
+table: waste_classes
+# Radioactive waste classes as defined in U.S. law and regulation and in the IAEA scheme. Educational
+# summaries; no inventories by site, quantities at locations or facility details.
+items:
+  - slug: spent-nuclear-fuel
+    name: Spent (used) nuclear fuel
+    category: High-activity waste
+    summary: Fuel that has been irradiated in a reactor and removed. It is highly radioactive and thermally hot, and in the United States it is stored at reactor sites in pools and dry casks pending a disposal solution.
+    jurisdiction: US
+    classification_basis: Defined in the Nuclear Waste Policy Act as fuel withdrawn from a reactor following irradiation whose constituent elements have not been separated by reprocessing.
+    details:
+      what_it_is: "Ceramic uranium dioxide pellets in metal cladding that now also contain fission products, plutonium and other actinides. Most of its radioactivity decays within decades, but some components remain hazardous for many thousands of years."
+      origin: [Commercial power reactors, Research and test reactors, Defence and naval reactors (managed by DOE)]
+      characteristics: "Very high radioactivity and decay heat when discharged, both falling steadily over time; requires shielding, cooling, criticality control and security."
+      management_pathway: [Cooling in spent fuel pools, Transfer to dry cask storage, Transport to a future consolidated storage or disposal facility]
+      disposal_options: [Deep geologic repository (internationally favoured), Reprocessing followed by disposal of high-level waste (not practised commercially in the United States)]
+      regulatory_framework: [Nuclear Waste Policy Act, 10 CFR Part 72 (storage), 10 CFR Part 63 and 40 CFR Part 197 (Yucca Mountain-specific disposal standards)]
+      current_status: "The federal government has not yet begun accepting commercial spent fuel as contracted, so it remains at operating and shut-down reactor sites. Policy on consent-based siting, interim storage and disposal continues to evolve; check DOE and NRC for current status."
+    sources: [nrc-waste, doe-ne, nwtrb, gao]
+    related: ["fuelcycle:wet-storage", "fuelcycle:dry-storage", "fuelcycle:geologic-disposal", "REGULATED_BY regulation:nwpa", "REGULATED_BY regulation:10-cfr-72", "guidance:interim-storage-policy", "isotope:cs-137"]
+    last_verified: 2026-12-20
+
+  - slug: high-level-waste
+    name: High-level radioactive waste (HLW)
+    category: High-activity waste
+    summary: The highly radioactive material left from reprocessing spent fuel. In the United States most of it comes from Cold War defence programmes and is being stabilised, mainly by turning it into glass.
+    jurisdiction: US
+    classification_basis: Defined by source - the highly radioactive material resulting from reprocessing spent nuclear fuel, including liquid waste and solids derived from it.
+    details:
+      what_it_is: "Liquids and sludges containing most of the fission products and some actinides separated during reprocessing. Converting them to borosilicate glass (vitrification) produces a stable solid for disposal."
+      origin: [Defence reprocessing at DOE sites, Former commercial reprocessing (a small amount)]
+      characteristics: "Intensely radioactive and heat-generating; liquid forms stored in tanks pose the greatest management challenge."
+      management_pathway: [Tank storage and retrieval, Vitrification, Interim storage of glass canisters]
+      disposal_options: [Deep geologic repository]
+      regulatory_framework: [Nuclear Waste Policy Act, DOE orders for defence waste, NRC regulations for disposal]
+      current_status: "Treatment of tank waste at DOE sites is a long-running, multi-decade cleanup effort overseen by DOE's Office of Environmental Management with state regulators."
+    sources: [doe-em, nrc-waste, gao]
+    related: ["fuelcycle:reprocessing", "fuelcycle:geologic-disposal", "org:doe-em", "isotope:sr-90", "regulation:nwpa"]
+    last_verified: 2026-12-20
+
+  - slug: transuranic-waste
+    name: Transuranic waste (TRU)
+    category: Defence waste
+    summary: Waste contaminated with elements heavier than uranium, such as plutonium, mostly from nuclear weapons research and production. Defence TRU waste is disposed of in a deep salt formation at the Waste Isolation Pilot Plant in New Mexico.
+    jurisdiction: US
+    classification_basis: Waste containing more than 100 nanocuries per gram of alpha-emitting transuranic isotopes with half-lives over 20 years, other than high-level waste.
+    details:
+      what_it_is: "Mostly contaminated protective clothing, tools, rags, residues and soil from defence activities. Its hazard comes mainly from long-lived alpha emitters, which are dangerous if inhaled or ingested."
+      origin: [Defence nuclear weapons research and production, Some research activities]
+      characteristics: "Generally low external radiation but long-lived; packaged in drums and boxes for disposal."
+      management_pathway: [Characterisation and packaging at DOE sites, Shipment in certified Type B packages, Emplacement in the Waste Isolation Pilot Plant]
+      disposal_options: [Deep geologic disposal in bedded salt]
+      regulatory_framework: [WIPP Land Withdrawal Act, 40 CFR Part 191, EPA certification of the repository]
+      current_status: "The repository resumed operations in 2017 after a 2014 radiological release and fire shut it down for nearly three years."
+    sources: [doe-em, epa-radiation]
+    related: ["incident:wipp-2014", "facility:geologic-repository", "REGULATED_BY regulation:40-cfr-191", "isotope:pu-239", "isotope:am-241"]
+    last_verified: 2026-12-20
+
+  - slug: gtcc-waste
+    name: Greater-than-Class-C low-level waste (GTCC)
+    category: Low-level waste
+    summary: Low-level waste with radionuclide concentrations above the Class C limits, such as activated reactor components and some sealed sources. It is generally not suitable for near-surface disposal and the federal government is responsible for its disposal.
+    jurisdiction: US
+    classification_basis: Low-level waste exceeding the Class C concentration limits in 10 CFR 61.55.
+    details:
+      what_it_is: "Activated metals from reactor internals, some disused sealed sources and certain other wastes."
+      origin: [Reactor decommissioning and maintenance, Disused high-activity sealed sources, Some fuel cycle and research activities]
+      characteristics: "Higher concentrations of long-lived radionuclides than Class C waste."
+      management_pathway: [Storage by generators pending a disposal pathway, Source recovery programmes for disused sources]
+      disposal_options: [Geologic disposal or other NRC-approved methods; options have been evaluated by DOE]
+      regulatory_framework: [Low-Level Radioactive Waste Policy Amendments Act of 1985 (federal responsibility), 10 CFR Part 61]
+      current_status: "No dedicated disposal facility is operating; check DOE and NRC for the status of disposal alternatives."
+    sources: [nrc-waste, doe-em]
+    related: ["waste:class-c-llw", "segment:decommissioning", "REGULATED_BY regulation:10-cfr-61", "regulation:llrwpa", "guidance:radioactive-source-security"]
+    last_verified: 2026-12-20
+
+  - slug: class-a-llw
+    name: Class A low-level waste
+    category: Low-level waste
+    summary: The least hazardous and by far the largest-volume class of U.S. low-level radioactive waste, such as lightly contaminated protective clothing, tools and resins. It can go to licensed near-surface disposal sites.
+    jurisdiction: US
+    classification_basis: Concentrations at or below the Class A limits in 10 CFR 61.55, based on the radionuclides present.
+    details:
+      what_it_is: "Items with low levels of contamination or activation from power plants, hospitals, laboratories and industry."
+      origin: [Power plant operation and decommissioning, Hospitals and research laboratories, Industry]
+      characteristics: "Short-lived or low-concentration radionuclides; minimal shielding needs."
+      management_pathway: [Volume reduction and sorting, Packaging and transport, Near-surface disposal]
+      disposal_options: [Licensed near-surface disposal facilities]
+      regulatory_framework: [10 CFR Part 61, Interstate low-level waste compacts]
+      current_status: "Disposal capacity is available through a small number of licensed commercial sites, with access governed by the compact system."
+    sources: [nrc-waste, ecfr]
+    related: ["REGULATED_BY regulation:10-cfr-61", "guidance:llw-compacts", "facility:llw-disposal-facility", "guidance:waste-minimization"]
+    last_verified: 2026-12-20
+
+  - slug: class-b-llw
+    name: Class B low-level waste
+    category: Low-level waste
+    summary: Low-level waste with higher concentrations of radionuclides than Class A, which must meet stricter requirements on waste form stability before near-surface disposal.
+    jurisdiction: US
+    classification_basis: Concentrations above Class A and up to the Class B limits in 10 CFR 61.55.
+    details:
+      what_it_is: "Examples include some reactor resins and filters."
+      origin: [Power plant operation, Fuel cycle facilities]
+      characteristics: "Requires a stable waste form so the waste keeps its shape and limits water contact over time."
+      management_pathway: [Stabilisation, Packaging in high-integrity containers where required, Near-surface disposal]
+      disposal_options: [Licensed near-surface disposal facilities that accept Class B]
+      regulatory_framework: [10 CFR Part 61]
+      current_status: "Fewer disposal sites accept Class B and C waste than Class A."
+    sources: [nrc-waste, ecfr]
+    related: ["waste:class-a-llw", "waste:class-c-llw", "REGULATED_BY regulation:10-cfr-61", "guidance:llw-compacts"]
+    last_verified: 2026-12-20
+
+  - slug: class-c-llw
+    name: Class C low-level waste
+    category: Low-level waste
+    summary: The highest class suitable for near-surface disposal, requiring stable waste forms and additional protection against inadvertent intrusion, such as deeper burial or barriers.
+    jurisdiction: US
+    classification_basis: Concentrations above Class B and up to the Class C limits in 10 CFR 61.55.
+    details:
+      what_it_is: "Examples include some activated metal components and concentrated resins."
+      origin: [Power plant operation and decommissioning, Some sealed sources]
+      characteristics: "Higher concentrations of longer-lived radionuclides than Class B."
+      management_pathway: [Stabilisation, Intruder barriers or deeper disposal, Near-surface disposal at sites licensed for Class C]
+      disposal_options: [Licensed near-surface disposal with intruder protection]
+      regulatory_framework: [10 CFR Part 61]
+      current_status: "The NRC has been revising Part 61 rules on waste classification and site-specific analyses; check the NRC for the current rule."
+    sources: [nrc-waste, ecfr]
+    related: ["waste:gtcc-waste", "REGULATED_BY regulation:10-cfr-61", "segment:decommissioning"]
+    last_verified: 2026-12-20
+
+  - slug: mill-tailings
+    name: Uranium mill tailings
+    category: Fuel cycle waste
+    summary: The sandy residue left after uranium is extracted from ore. Tailings contain radium and other long-lived decay products that release radon, so they are covered and managed for the long term.
+    jurisdiction: US
+    classification_basis: Classified as byproduct material under the Atomic Energy Act as amended by the Uranium Mill Tailings Radiation Control Act of 1978.
+    details:
+      what_it_is: "Large volumes of finely ground rock with residual uranium, radium-226, thorium-230 and process chemicals."
+      origin: [Conventional uranium milling]
+      characteristics: "Low concentrations but very large volumes and long-lived radon sources; can affect groundwater if not contained."
+      management_pathway: [Engineered impoundments, Radon barrier covers, Long-term stewardship by DOE after site closure]
+      disposal_options: [In-place stabilisation with engineered covers]
+      regulatory_framework: [Uranium Mill Tailings Radiation Control Act, 40 CFR Part 192 (EPA standards), NRC and Agreement State licensing]
+      current_status: "Legacy sites from the Cold War era have been remediated under federal programmes and are under long-term surveillance; abandoned mines on tribal lands remain a significant cleanup issue."
+    sources: [epa-radiation, nrc-materials, doe-em]
+    related: ["fuelcycle:mining-and-milling", "REGULATED_BY regulation:umtrca", "isotope:rn-222", "guidance:uranium-mining-legacy"]
+    last_verified: 2026-12-20
+
+  - slug: mixed-waste
+    name: Mixed low-level waste
+    category: Low-level waste
+    summary: Waste that is both radioactive and chemically hazardous, such as contaminated solvents. It falls under both radiation rules and hazardous waste law.
+    jurisdiction: US
+    classification_basis: Contains both source, special nuclear or byproduct material and hazardous waste as defined under the Resource Conservation and Recovery Act.
+    details:
+      what_it_is: "Examples include scintillation fluids, lead shielding, solvents and some laboratory wastes."
+      origin: [Research laboratories and hospitals, DOE sites, Power plants (small volumes)]
+      characteristics: "Dual hazard requiring treatment that addresses both chemical and radiological properties."
+      management_pathway: [Waste minimisation and segregation, Treatment to meet land disposal restrictions, Disposal at facilities permitted for both]
+      disposal_options: [Licensed and permitted mixed waste disposal]
+      regulatory_framework: [NRC or Agreement State radiation rules, EPA and state RCRA hazardous waste rules]
+      current_status: "Treatment and disposal options are limited, which encourages generators to avoid creating mixed waste."
+    sources: [epa-radiation, nrc-waste]
+    related: ["guidance:waste-minimization", "facility:llw-disposal-facility", "org:epa"]
+    last_verified: 2026-12-20
+
+  - slug: norm-tenorm
+    name: Naturally occurring radioactive material (NORM and TENORM)
+    category: Natural material
+    summary: Natural radioactivity concentrated by human activity, for example in oil and gas production scale, phosphate processing and mining residues. It is generally regulated by states rather than the NRC.
+    jurisdiction: US
+    classification_basis: Technologically enhanced naturally occurring radioactive material is not covered by the Atomic Energy Act; it is addressed mainly by state rules and EPA guidance.
+    details:
+      what_it_is: "Uranium, thorium, radium and potassium are present everywhere in small amounts. Some industries concentrate them in pipe scale, sludge, ash or by-products."
+      origin: [Oil and gas production, Phosphate fertiliser production, Coal ash, Mining and mineral processing, Water treatment residues]
+      characteristics: "Typically low concentrations in large volumes; radium is the most common concern."
+      management_pathway: [Survey and characterisation, Worker protection, Disposal according to state rules]
+      disposal_options: [Landfills or specialised facilities depending on concentration and state rules]
+      regulatory_framework: [State radiation programmes, EPA guidance]
+      current_status: "Requirements vary considerably from state to state."
+    sources: [epa-radiation, epa-radtown]
+    related: ["guidance:natural-background-radiation", "isotope:k-40", "isotope:th-232", "org:crcpd"]
+    last_verified: 2026-12-20
+
+  - slug: iaea-waste-classes
+    name: IAEA radioactive waste classification scheme
+    category: International scheme
+    summary: The international scheme classifies waste by how much isolation it needs - from exempt waste through very short-lived, very low-level, low-level and intermediate-level waste to high-level waste - and links each class to a disposal route.
+    jurisdiction: IAEA
+    classification_basis: IAEA General Safety Guide GSG-1, which bases classes on activity content and half-life and links each to a disposal option.
+    details:
+      what_it_is: "Six classes: exempt waste; very short-lived waste (stored for decay); very low-level waste (engineered surface landfills); low-level waste (near-surface facilities); intermediate-level waste (disposal at greater depth, tens to hundreds of metres); and high-level waste (deep geologic disposal)."
+      origin: [All uses of radioactive material]
+      characteristics: "Unlike the U.S. system, which classifies largely by the origin of the waste, the IAEA scheme classifies by the safety need for isolation and containment."
+      management_pathway: [Characterise, Treat and condition, Store, Dispose in the facility type matched to the class]
+      disposal_options: [Clearance, Decay storage, Landfill-type facilities, Near-surface facilities, Intermediate-depth facilities, Geologic repositories]
+      regulatory_framework: [IAEA Safety Standards, Joint Convention on the Safety of Spent Fuel Management and on the Safety of Radioactive Waste Management]
+      current_status: "Many countries align national classifications with this scheme; comparing national waste statistics requires care because definitions differ."
+    sources: [iaea-safety-standards, oecd-nea]
+    related: ["regulation:joint-convention", "org:iaea", "guidance:international-repository-programs", "waste:class-a-llw", "waste:high-level-waste"]
+    last_verified: 2026-12-20

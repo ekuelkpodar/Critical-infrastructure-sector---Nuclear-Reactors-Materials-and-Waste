@@ -1,0 +1,160 @@
+table: segments
+# Segment profiles of the Nuclear Reactors, Materials and Waste Sector. Editorial, educational summaries.
+# Statistics are not stated here; figures appear only in the statistics pages, with their source and period.
+items:
+  - slug: civilian-nuclear-power
+    name: Civilian nuclear power
+    category: Energy
+    naics: ["221113"]
+    summary: Commercial nuclear power plants that generate electricity for the grid. The U.S. fleet is the largest in the world and has for decades produced roughly a fifth of the nation's electricity and about half of its carbon-free electricity.
+    details:
+      what_it_is: "Utilities and merchant generators operate large light-water reactors, licensed by the NRC, that run continuously and supply baseload electricity. NAICS 221113 (Nuclear Electric Power Generation) is the statistical home of this segment."
+      why_it_matters: "Nuclear plants provide firm, weather-independent and low-carbon generation, support grid reliability and employ skilled workforces in their regions."
+      major_activities: [Power operations, Refuelling outages and maintenance, Licence renewal and long-term operation, Uprates and modernisation of instrumentation and control, Emergency preparedness and security programmes]
+      value_chain: [Uranium supply and fuel services, Reactor operation, Transmission and grid integration, Spent fuel storage, Decommissioning]
+      key_uses: [Baseload electricity, Clean energy commitments of large buyers, Potential hydrogen and process heat]
+      trends: [Licence renewals to 60 and 80 years, Restarts and uprates being explored, Interest from data-centre power buyers, Production tax credit support for existing plants]
+      sustainability: "Very low lifecycle greenhouse gas emissions and small land footprint; long-term stewardship of spent fuel remains the central environmental challenge."
+      sections:
+        - "Where to see the data :: The Generation page shows EIA net generation and nuclear share by state and month; Economy shows BLS QCEW employment and wages for NAICS 221113."
+    sources: [eia, nrc-reactors, doe-ne, bls-qcew]
+    related: ["reactor:pwr", "reactor:bwr", "facility:light-water-power-plant", "category:power-generation-utilities", "guidance:long-term-operation", "regulation:ira-45u", "industry:221113"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-medicine
+    name: Nuclear medicine and radiopharmacy
+    category: Health
+    naics: ["325412", "621512", "622110"]
+    summary: The medical use of radioactive materials to diagnose and treat disease - from heart and bone scans to targeted cancer therapies - supported by isotope producers, nuclear pharmacies and hospital departments.
+    details:
+      what_it_is: "Hospitals, imaging centres and cancer clinics use radiopharmaceuticals and sealed sources under NRC or Agreement State licences, supplied by reactor and cyclotron producers and regional nuclear pharmacies."
+      why_it_matters: "Nuclear medicine provides functional imaging and targeted therapy that no other method offers; disruptions in isotope supply directly affect patient care."
+      major_activities: [Diagnostic imaging (SPECT and PET), Radionuclide therapy, Brachytherapy and external beam therapy, Radiopharmaceutical production and compounding, Medical physics and radiation safety]
+      value_chain: [Target materials and enriched isotopes, Reactor and accelerator irradiation, Processing and generator manufacture, Nuclear pharmacy dispensing, Hospital administration and waste decay-in-storage]
+      key_uses: [Cancer staging and treatment, Cardiac imaging, Thyroid disease, Neurology]
+      trends: [Rapid growth of theranostics, New domestic Mo-99 production without highly enriched uranium, Expansion of alpha-emitter supply]
+      sustainability: "Most medical isotopes are short-lived, so waste is held for decay and released as ordinary waste after surveys."
+    sources: [snmmi, nrc-materials, fda-radiation, oecd-nea]
+    related: ["application:spect-imaging", "application:pet-imaging", "application:radioligand-therapy", "isotope:tc-99m", "facility:nuclear-pharmacy", "sector:healthcare-and-public-health"]
+    last_verified: 2026-12-20
+
+  - slug: industrial-applications
+    name: Industrial applications of radiation
+    category: Industry
+    naics: ["541380", "334517"]
+    summary: Industry uses sealed radioactive sources and radiation-generating machines to inspect welds, measure materials, sterilise products and explore for resources.
+    details:
+      what_it_is: "Thousands of specific and general licensees use gauges, radiography cameras, irradiators and well-logging tools; manufacturers produce sources and devices under NRC and Agreement State oversight."
+      why_it_matters: "These uses underpin product quality, infrastructure integrity, medical device sterility and food safety across the economy."
+      major_activities: [Non-destructive testing, Process and construction gauging, Gamma and electron-beam sterilisation, Well logging, Source manufacture and recovery]
+      value_chain: [Isotope production, Source encapsulation and device manufacture, Licensed users, Source return and disposal]
+      key_uses: [Pipeline and pressure vessel inspection, Road construction compaction testing, Medical device sterilisation, Oil, gas and water exploration]
+      trends: [Replacement of some high-activity sources with accelerator technology, Increased source security requirements]
+      sustainability: "Disused sources must be returned or disposed of properly; orphan sources are a recognised global safety and security issue."
+    sources: [nrc-materials, iaea, nrc-security]
+    related: ["application:industrial-radiography", "application:nuclear-gauges", "application:medical-device-sterilization", "category:industrial-radiation-services", "regulation:10-cfr-37", "guidance:radioactive-source-security"]
+    last_verified: 2026-12-20
+
+  - slug: scientific-research
+    name: Scientific research and national laboratories
+    category: Research
+    naics: ["541715"]
+    summary: Research reactors, accelerators and national laboratories that advance science, qualify new fuels and materials, train the workforce and produce isotopes.
+    details:
+      what_it_is: "DOE national laboratories and universities operate research and test reactors, neutron sources and hot cells; university reactors also train students."
+      why_it_matters: "Research capabilities are the foundation for advanced reactors, isotopes, materials science and nuclear workforce development."
+      major_activities: [Neutron science, Fuel and materials testing, Isotope research and production, Nuclear engineering education, Safety and security research]
+      value_chain: [Federal research funding, Laboratory and university facilities, User programmes, Technology transfer to industry]
+      key_uses: [Materials and biology research, Advanced reactor development, Training operators and engineers]
+      trends: [Test reactor modernisation, Demonstration reactors at national laboratory sites, Digital twins and advanced modelling]
+      sustainability: "Legacy research facilities are being decommissioned as new capabilities come online."
+    sources: [doe-ne, doe-osti, nrc-reactors]
+    related: ["application:neutron-scattering", "application:materials-irradiation-testing", "facility:research-test-reactor", "facility:national-laboratory", "org:idaho-national-laboratory", "category:research-national-labs"]
+    last_verified: 2026-12-20
+
+  - slug: fuel-cycle-industry
+    name: Nuclear fuel cycle industry
+    category: Energy
+    naics: ["212290", "325180"]
+    summary: The companies that mine, convert, enrich and fabricate uranium into reactor fuel. Much of the front end is concentrated in a few countries, which makes fuel supply a strategic policy issue.
+    details:
+      what_it_is: "Uranium production, conversion to uranium hexafluoride, enrichment and fabrication of fuel assemblies, all licensed and safeguarded."
+      why_it_matters: "Reactors depend on a reliable fuel supply; advanced reactors need new fuel forms such as HALEU and TRISO."
+      major_activities: [Uranium exploration and production, Conversion, Enrichment, Fuel fabrication, Transport]
+      value_chain: [Ore and in-situ recovery, Conversion, Enrichment, Fabrication, Reactor]
+      key_uses: [Fuel for power, research and naval reactors]
+      trends: [Restrictions on Russian enriched uranium imports, Domestic HALEU production programmes, Restart of U.S. uranium production]
+      sustainability: "Mining and milling legacies require long-term stewardship; modern facilities face strict environmental requirements."
+    sources: [eia, doe-ne, nrc-materials, world-nuclear-association]
+    related: ["fuelcycle:mining-and-milling", "fuelcycle:conversion", "fuelcycle:enrichment", "fuelcycle:fuel-fabrication", "material:haleu", "regulation:russian-uranium-import-ban", "guidance:fuel-supply-security"]
+    last_verified: 2026-12-20
+
+  - slug: radioactive-waste-management
+    name: Radioactive waste management
+    category: Stewardship
+    naics: ["562211", "562112"]
+    summary: The organisations that treat, store, transport and dispose of radioactive waste - from low-level waste disposal sites to the federal programmes for spent fuel and defence waste.
+    details:
+      what_it_is: "Commercial low-level waste processors and disposal operators, DOE cleanup contractors, and the federal programme responsible for spent fuel and high-level waste."
+      why_it_matters: "Safe, publicly accepted waste management is essential to the sector's social licence and to long-term environmental protection."
+      major_activities: [Waste characterisation and treatment, On-site spent fuel storage, Low-level waste disposal, Defence waste cleanup, Repository research and siting]
+      value_chain: [Generators, Processors, Storage, Transport, Disposal, Long-term stewardship]
+      key_uses: [Protecting people and the environment from radioactive waste]
+      trends: [Consent-based siting, Consolidated interim storage proposals, International repository progress]
+      sustainability: "The goal is isolation of long-lived waste for as long as it poses a hazard, without burdening future generations."
+    sources: [nrc-waste, doe-em, nwtrb, gao]
+    related: ["waste:spent-nuclear-fuel", "waste:class-a-llw", "guidance:consent-based-siting", "category:waste-treatment-disposal", "regulation:nwpa"]
+    last_verified: 2026-12-20
+
+  - slug: decommissioning
+    name: Decommissioning
+    category: Stewardship
+    naics: ["562910", "238910"]
+    summary: Safely removing a nuclear facility from service and reducing residual radioactivity so the licence can be terminated and the site released.
+    details:
+      what_it_is: "After permanent shutdown, licensees decontaminate and dismantle the plant, ship waste, and demonstrate that the site meets release criteria."
+      why_it_matters: "A growing number of shut-down reactors and legacy facilities require decades-long, well-funded decommissioning."
+      major_activities: [Defueling and spent fuel transfer to dry storage, Decontamination, Segmentation of reactor components, Waste packaging and shipment, Final status surveys]
+      value_chain: [Licensee or decommissioning company, Waste processors and disposal sites, Regulators, Local communities]
+      key_uses: [Site reuse, Licence termination]
+      trends: [Licence transfers to specialist decommissioning companies, Rulemaking on decommissioning transition, Robotics and remote handling]
+      sustainability: "Licensees must have decommissioning funding assurance; sites are released when residual dose meets the 25 mrem per year criterion of 10 CFR Part 20."
+      sections:
+        - "Options :: The NRC recognises prompt dismantlement (DECON) and safe storage followed by deferred dismantlement (SAFSTOR); decommissioning must be completed within 60 years of permanent cessation of operations."
+    sources: [nrc-reactors, nrc-backgrounders, doe-em]
+    related: ["facility:decommissioning-site", "category:decommissioning-services", "guidance:site-restoration", "waste:gtcc-waste", "technology:robotics-remote-handling", "regulation:10-cfr-50"]
+    last_verified: 2026-12-20
+
+  - slug: radioactive-materials-transport
+    name: Radioactive materials transport
+    category: Logistics
+    naics: ["484230", "482111"]
+    summary: Moving radioactive materials - from medical isotopes to spent fuel - by road, rail, sea and air under joint NRC and DOT rules and international regulations.
+    details:
+      what_it_is: "Millions of packages of radioactive material move each year worldwide, most of them medical and industrial shipments in small packages."
+      why_it_matters: "Reliable transport links isotope producers with hospitals and fuel cycle facilities with reactors; spent fuel transport will be central to any consolidated storage or repository."
+      major_activities: [Package design certification, Carrier operations, Emergency response planning along routes, Security for high-activity shipments]
+      value_chain: [Shippers, Package designers, Carriers, Receivers]
+      key_uses: [Medical isotope delivery, Fuel supply, Waste shipments]
+      trends: [Shipping denials of radioactive cargo, Large-scale spent fuel transport planning]
+      sustainability: "Package performance standards ensure Type B packages withstand severe accident conditions."
+    sources: [nrc-materials, iaea, ecfr]
+    related: ["fuelcycle:transport", "regulation:10-cfr-71", "regulation:dot-hmr-radioactive", "guidance:transport-security", "org:phmsa", "category:radioactive-materials-transport", "sector:transportation-systems"]
+    last_verified: 2026-12-20
+
+  - slug: advanced-reactors
+    name: Advanced reactors and SMRs
+    category: Energy
+    naics: ["221113", "332410", "541330"]
+    summary: New reactor designs - small modular light-water reactors, microreactors and non-light-water reactors cooled by gas, sodium, lead or molten salt - aiming for lower cost, enhanced passive safety and new uses.
+    details:
+      what_it_is: "Developers are pursuing standardised, factory-built designs, some using advanced fuels; DOE demonstration programmes and NRC licensing modernisation support them."
+      why_it_matters: "Advanced reactors could expand nuclear energy to new markets, including industrial heat, remote communities and data centres."
+      major_activities: [Design development, Pre-application engagement with the NRC, Fuel qualification, Demonstration projects, Supply chain development]
+      value_chain: [Developers, Fuel suppliers (HALEU, TRISO), Component manufacturers, Utilities and industrial customers, Regulators]
+      key_uses: [Electricity, Process heat, Remote and off-grid power]
+      trends: [Technology-inclusive licensing framework, ADVANCE Act implementation, Executive direction to expand deployment, Large technology companies signing power agreements]
+      sustainability: "Advanced fuels and coolants raise new questions about waste forms and fuel cycle choices that are under study."
+    sources: [doe-ne, nrc-reactors, oecd-nea, iaea]
+    related: ["reactor:light-water-smr", "reactor:microreactor", "reactor:htgr", "reactor:sfr", "reactor:msr", "regulation:10-cfr-53", "regulation:advance-act-2024", "material:haleu"]
+    last_verified: 2026-12-20

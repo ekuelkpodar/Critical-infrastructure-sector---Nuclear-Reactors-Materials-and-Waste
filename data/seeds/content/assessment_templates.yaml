@@ -1,0 +1,115 @@
+table: assessment_templates
+items:
+  - slug: nuclear-cyber-governance-maturity-v1
+    name: Nuclear sector cybersecurity governance self-assessment
+    category: Self-assessment
+    summary: A voluntary, private, educational self-assessment across thirteen domains for organisations in the nuclear sector ecosystem - utilities, fuel cycle companies, isotope producers, hospitals with nuclear medicine, research reactors and vendors. It is a platform-specific learning tool, not an NRC inspection, an audit or a compliance determination.
+    sources: [nist-csf-2, nrc-cyber, nist-sp-800-82r3, cisa-cpg, iaea-nuclear-security-series, applied-insight-editorial]
+    related:
+      - "GUIDED_BY regulation:nist-csf-2"
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+      - regulation:10-cfr-73-54
+      - control:cyber-governance-program
+      - course:nuclear-cybersecurity-fundamentals
+    last_verified: 2026-12-20
+    details:
+      disclaimer: "This maturity model is specific to the Nuclear Reactors, Materials and Waste Intelligence Atlas and is for education and internal discussion only. It is not an NRC inspection, not a 10 CFR 73.54 compliance determination, and not an official NRC, CISA, NIST, IAEA or Agreement State assessment; it certifies nothing and does not determine legal or regulatory compliance. Do not enter safeguards information, security-related or other sensitive information, network or architecture details, or anything about specific facilities: a level and a short non-sensitive note are all that is needed."
+      scale:
+        - "0 :: Not assessed :: The practice has not been reviewed yet."
+        - "1 :: Initial :: Performed ad hoc, depends on individuals, largely undocumented."
+        - "2 :: Developing :: Partly in place; documented in some areas; inconsistent."
+        - "3 :: Defined :: Documented, approved and applied consistently across the organisation."
+        - "4 :: Managed :: Measured, reviewed on a schedule and corrected when it drifts."
+        - "5 :: Continuously improving :: Lessons, exercises and metrics routinely drive improvement."
+      domains:
+        - key: governance
+          name: Governance and accountability
+          practices:
+            - {key: gov-1, text: "Senior leadership has assigned accountability for cybersecurity, including plant, security and emergency preparedness systems.", evidence: "Named accountable executive; approved program charter or plan"}
+            - {key: gov-2, text: "Cybersecurity policies cover business IT, operational technology and medical or laboratory systems and are reviewed on a schedule.", evidence: "Current policy set with review dates"}
+            - {key: gov-3, text: "Cyber risk is reported to leadership alongside nuclear safety, radiation safety and physical security risk.", evidence: "Leadership reporting; risk register entries"}
+            - {key: gov-4, text: "Applicable regulatory, licensing and contractual cybersecurity obligations are identified and tracked.", evidence: "Obligations register with owners"}
+        - key: critical-digital-assets
+          name: Critical digital asset management
+          practices:
+            - {key: cda-1, text: "Digital assets whose compromise could affect safety, security or emergency preparedness functions are identified.", evidence: "Inventory with function descriptions"}
+            - {key: cda-2, text: "Each critical asset has a named owner and a consequence-based criticality rating.", evidence: "Ownership and criticality fields populated"}
+            - {key: cda-3, text: "The inventory is kept current through configuration management and periodic walk-downs.", evidence: "Change records; walk-down records"}
+            - {key: cda-4, text: "Obsolete or unsupported systems are identified, with planned replacement or documented compensating controls.", evidence: "Lifecycle plan; risk acceptances"}
+        - key: defensive-architecture
+          name: Defensive architecture
+          practices:
+            - {key: arch-1, text: "Systems are placed in defensive levels or zones according to the consequence of their compromise.", evidence: "Approved architecture description held as protected information"}
+            - {key: arch-2, text: "The most critical systems send data outward only, through hardware-enforced one-way transfer.", evidence: "Data flow inventory; device list"}
+            - {key: arch-3, text: "Every permitted flow between levels or zones is documented and reviewed periodically.", evidence: "Flow review records"}
+            - {key: arch-4, text: "Architecture changes are reviewed by operations, engineering and safety staff before implementation.", evidence: "Change records with sign-offs"}
+        - key: identity-access
+          name: Identity and access
+          practices:
+            - {key: id-1, text: "Multifactor authentication protects remote access, email and privileged accounts.", evidence: "Configuration review record"}
+            - {key: id-2, text: "Access follows least privilege and is removed promptly when roles change.", evidence: "Joiner-mover-leaver procedure; sample checks"}
+            - {key: id-3, text: "Privileged and engineering accounts are inventoried, controlled and their use logged.", evidence: "Privileged account list; session review records"}
+            - {key: id-4, text: "Logical access to critical systems is coordinated with physical access authorisation and trustworthiness programmes.", evidence: "Procedure linking logical and physical access"}
+        - key: supply-chain
+          name: Supply chain and vendor assurance
+          practices:
+            - {key: sc-1, text: "Procurement specifications for digital equipment and services include cybersecurity requirements.", evidence: "Sample specifications and contracts"}
+            - {key: sc-2, text: "Critical suppliers are assessed for security practices and reassessed periodically.", evidence: "Supplier assessment records"}
+            - {key: sc-3, text: "Software and firmware integrity is verified before installation.", evidence: "Receipt verification records"}
+            - {key: sc-4, text: "Vendor access, on site and remote, is approved, supervised and time-limited.", evidence: "Vendor access procedure; session records"}
+        - key: ot-monitoring
+          name: OT and I&C monitoring
+          practices:
+            - {key: mon-1, text: "Security-relevant logs from key systems are collected centrally, protected and retained.", evidence: "Log source list; retention setting"}
+            - {key: mon-2, text: "Plant and laboratory networks are monitored passively for unexpected devices and communications.", evidence: "Monitoring coverage description"}
+            - {key: mon-3, text: "Control logic and configurations are compared periodically against approved baselines.", evidence: "Integrity check records"}
+            - {key: mon-4, text: "Alerts are triaged with escalation paths that include operations staff.", evidence: "Triage procedure; escalation contacts"}
+        - key: removable-media
+          name: Removable media and portable devices
+          practices:
+            - {key: rm-1, text: "A procedure governs all removable media and portable devices used with critical systems.", evidence: "Approved procedure"}
+            - {key: rm-2, text: "Media are scanned at dedicated stations before use in protected areas.", evidence: "Kiosk records"}
+            - {key: rm-3, text: "Dedicated, controlled maintenance devices are used for critical systems.", evidence: "Portable device inventory"}
+            - {key: rm-4, text: "Vendors and contractors are trained on and follow media procedures.", evidence: "Training and attestation records"}
+        - key: incident-response
+          name: Incident response
+          practices:
+            - {key: ir-1, text: "A cyber incident response plan is integrated with operating procedures, security plans and emergency plans.", evidence: "Approved plan with cross-references"}
+            - {key: ir-2, text: "Criteria and authority for isolating systems are agreed in advance with operations.", evidence: "Pre-approved isolation criteria"}
+            - {key: ir-3, text: "Regulatory and government reporting obligations and timeframes are documented.", evidence: "Reporting procedure"}
+            - {key: ir-4, text: "Cyber scenarios are exercised, including with operators and emergency response staff.", evidence: "Exercise reports"}
+        - key: recovery
+          name: Recovery
+          practices:
+            - {key: rec-1, text: "Offline or immutable backups exist for business data, control logic, configurations and engineering files.", evidence: "Backup inventory"}
+            - {key: rec-2, text: "Restoration is tested regularly.", evidence: "Restore test records"}
+            - {key: rec-3, text: "Recovery priorities and dependencies are documented and agreed.", evidence: "Recovery plan"}
+            - {key: rec-4, text: "Restored systems are verified against baselines before return to service.", evidence: "Verification records"}
+        - key: source-security
+          name: Radioactive source security governance
+          practices:
+            - {key: src-1, text: "Responsibilities for the security of radioactive sources are assigned and documented, using a graded approach.", evidence: "Source security program or procedure"}
+            - {key: src-2, text: "Source inventories are maintained and reconciled on a schedule.", evidence: "Inventory reconciliation records"}
+            - {key: src-3, text: "Digital systems supporting source security, such as access control and alarms, are protected and tested.", evidence: "Test and maintenance records"}
+            - {key: src-4, text: "Disused sources have a planned path for return or disposal.", evidence: "Disposal plan or records"}
+        - key: physical-cyber
+          name: Physical-cyber integration
+          practices:
+            - {key: pc-1, text: "Critical digital assets are located in controlled areas with access logging.", evidence: "Access records"}
+            - {key: pc-2, text: "Security system computers are treated as critical digital assets.", evidence: "Inventory entries"}
+            - {key: pc-3, text: "Physical and cyber security teams share information and coordinate response.", evidence: "Joint procedures; meeting records"}
+            - {key: pc-4, text: "Cabinets, ports and seals on critical equipment are inspected periodically.", evidence: "Inspection records"}
+        - key: workforce-culture
+          name: Workforce and security culture
+          practices:
+            - {key: wf-1, text: "All staff complete cybersecurity awareness training relevant to their role.", evidence: "Training records"}
+            - {key: wf-2, text: "Engineers, technicians and responders receive specialised OT security training.", evidence: "Qualification records"}
+            - {key: wf-3, text: "Staff can raise security concerns easily without fear of blame.", evidence: "Reporting channel; culture survey results"}
+            - {key: wf-4, text: "Security culture is assessed and improved alongside safety culture.", evidence: "Assessment results and actions"}
+        - key: regulatory-sharing
+          name: Regulatory engagement and information sharing
+          practices:
+            - {key: rs-1, text: "The organisation tracks changes to relevant regulations, guidance and standards.", evidence: "Regulatory tracking log"}
+            - {key: rs-2, text: "The organisation receives threat information from government and sector partners.", evidence: "Subscriptions and memberships"}
+            - {key: rs-3, text: "Lessons from incidents and exercises enter the corrective action program.", evidence: "Corrective action records"}
+            - {key: rs-4, text: "Sensitive information is shared only through trusted, appropriate channels.", evidence: "Information handling procedure"}

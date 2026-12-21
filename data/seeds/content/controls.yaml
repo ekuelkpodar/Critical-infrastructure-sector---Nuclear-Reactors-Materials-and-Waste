@@ -1,0 +1,1179 @@
+table: security_controls
+items:
+  # ---------------------------------------------------------------- Govern
+  - slug: cyber-governance-program
+    name: Cybersecurity governance program
+    category: Govern
+    summary: A formal, leadership-backed cybersecurity program that covers business IT, plant digital assets, security systems and emergency preparedness systems, with clear accountability and resources.
+    details:
+      csf_function: Govern
+      objective: Give cybersecurity the authority, resources and oversight it needs, integrated with safety, security and business governance.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware, insider-threat]
+      description: Nuclear power reactor licensees maintain a cybersecurity program and plan as part of their licensing basis under NRC rules. Other organisations in the ecosystem - fuel cycle facilities, isotope producers, hospitals and vendors - benefit from a comparable governance structure based on voluntary frameworks.
+      implementation_considerations:
+        - Assign a senior accountable owner and a qualified program lead
+        - Include plant, security and emergency preparedness systems explicitly in scope
+        - Report cyber risk to leadership alongside nuclear safety and security
+        - Review the program periodically and after significant changes
+      roles:
+        - Senior leadership and governing board
+        - Cybersecurity program manager
+        - Operations, engineering and security managers
+      evidence:
+        - Approved program charter or plan
+        - Leadership review records
+        - Program resourcing and staffing records
+      verification:
+        - Periodic independent program review
+        - Check that program scope matches the current asset inventory
+      standards:
+        - NIST Cybersecurity Framework 2.0 (Govern)
+        - NRC cybersecurity rule and Regulatory Guide 5.71
+        - IAEA Nuclear Security Series computer security guidance
+      limitations: Governance creates the conditions for good security but must be followed by effective technical and procedural controls.
+      ot_safety_note: Program decisions that affect plant systems must be made with operations and safety staff and must never compromise safety functions.
+    sources: [nist-csf-2, nrc-cyber, iaea-nuclear-security-series]
+    related:
+      - control:risk-management-strategy
+      - control:roles-responsibilities
+      - "GUIDED_BY regulation:nist-csf-2"
+      - "REGULATED_BY regulation:10-cfr-73-54"
+      - safety:safety-culture
+    last_verified: 2026-12-20
+
+  - slug: risk-management-strategy
+    name: Cyber risk management strategy
+    category: Govern
+    summary: A documented approach for identifying, prioritising and treating cyber risk, with risk appetite and decision rights agreed by leadership.
+    details:
+      csf_function: Govern
+      objective: Make sure cyber risk decisions are consistent, consequence-informed and owned at the right level.
+      threats_addressed: [ransomware, advanced-persistent-threat, supply-chain-compromise, ot-targeted-malware]
+      description: Defines how risk is assessed and accepted, how it connects to enterprise, safety and security risk, and who may accept residual risk.
+      implementation_considerations:
+        - Use consequence to safety, security and emergency preparedness as a primary driver
+        - Maintain a risk register with owners and review dates
+        - Define escalation thresholds
+      roles:
+        - Executive risk owners
+        - Cybersecurity program manager
+        - Safety and security managers
+      evidence:
+        - Approved risk methodology
+        - Risk register and acceptance records
+      verification:
+        - Sample risk acceptances for appropriate approval
+        - Confirm periodic review of risks
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - ISA/IEC 62443 series risk assessment requirements
+      limitations: Risk estimates for rare, high-consequence events are uncertain; consequence-based protection helps compensate.
+      ot_safety_note: Risk treatments for plant systems must be evaluated for effects on safety and operations before they are applied.
+    sources: [nist-csf-2, isa-62443]
+    related:
+      - control:consequence-based-risk-assessment
+      - control:cyber-governance-program
+      - safety:probabilistic-risk-assessment
+      - "GUIDED_BY regulation:nist-csf-2"
+    last_verified: 2026-12-20
+
+  - slug: roles-responsibilities
+    name: Cybersecurity roles and responsibilities
+    category: Govern
+    summary: Clearly written responsibilities for cybersecurity across IT, OT, engineering, operations, physical security, emergency preparedness and suppliers.
+    details:
+      csf_function: Govern
+      objective: Ensure no security task falls between organisational boundaries.
+      threats_addressed: [insider-threat, supply-chain-compromise, ransomware]
+      description: Defines who owns each asset type, who approves changes, who monitors and who leads incident response, including at the interfaces between business IT and plant systems.
+      implementation_considerations:
+        - Document responsibilities in procedures and job descriptions
+        - Define supplier and contractor responsibilities in contracts
+        - Assign qualified staff with appropriate training
+      roles:
+        - Program manager
+        - Asset owners
+        - Human resources
+      evidence:
+        - Responsibility matrices
+        - Training and qualification records
+      verification:
+        - Check that responsibilities exist for every critical asset group
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - NRC Regulatory Guide 5.71
+      limitations: Documented roles need adequate staffing and authority to be effective.
+      ot_safety_note: Operations retains authority over plant status; security roles are defined to support, not override, that authority.
+    sources: [nist-csf-2, nrc-cyber]
+    related:
+      - control:cyber-governance-program
+      - control:workforce-training
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+    last_verified: 2026-12-20
+
+  - slug: supply-chain-risk-management
+    name: Supply chain risk management
+    category: Govern
+    summary: Processes that manage cybersecurity and quality risks from suppliers of hardware, software, firmware and services across the life of a system.
+    details:
+      csf_function: Govern
+      objective: Reduce the chance that compromised, counterfeit or poorly secured products and services enter critical systems.
+      threats_addressed: [supply-chain-compromise, counterfeit-parts, advanced-persistent-threat]
+      description: Combines nuclear quality assurance practices with cybersecurity requirements in procurement, supplier assessment, receipt verification and vendor access control.
+      implementation_considerations:
+        - Include security requirements in procurement specifications
+        - Assess and periodically reassess critical suppliers
+        - Verify software and firmware integrity on receipt
+        - Control and supervise vendor access
+      roles:
+        - Procurement and supply chain
+        - Quality assurance
+        - Engineering and cybersecurity staff
+      evidence:
+        - Procurement specifications with security clauses
+        - Supplier assessment records
+        - Receipt verification records
+      verification:
+        - Sample critical purchases for security requirements and verification
+      standards:
+        - NIST Cybersecurity Framework 2.0 (supply chain risk management)
+        - ISA/IEC 62443 series
+        - NRC Regulatory Guide 5.71
+      limitations: Visibility into lower-tier suppliers is often limited.
+      ot_safety_note: Supply chain controls complement, and must not weaken, nuclear quality assurance and commercial-grade dedication processes.
+    sources: [nist-csf-2, isa-62443, nrc-cyber]
+    related:
+      - threat:supply-chain-compromise
+      - threat:counterfeit-parts
+      - guidance:supply-chain-quality
+      - control:secure-development-lifecycle
+    last_verified: 2026-12-20
+
+  - slug: policy-management
+    name: Security policy management
+    category: Govern
+    summary: Approved, current policies that state cybersecurity expectations for everyone who uses or supports the organisation's systems.
+    details:
+      csf_function: Govern
+      objective: Provide clear, consistent and enforceable security expectations.
+      threats_addressed: [insider-threat, phishing-social-engineering, data-theft-ip, removable-media-malware]
+      description: Policies cover acceptable use, access, remote access, removable media, change management, information handling, use of external services including AI tools, and incident reporting.
+      implementation_considerations:
+        - Keep policies concise with procedures underneath
+        - Define an exception process with named risk owners
+        - Review on a schedule
+      roles:
+        - Program manager
+        - Legal and human resources
+      evidence:
+        - Dated, approved policies
+        - Staff acknowledgement records
+      verification:
+        - Check review dates and sample practice against policy
+      standards:
+        - NIST Cybersecurity Framework 2.0
+      limitations: Policies change nothing without implementation and follow-up.
+      ot_safety_note: Policy requirements for plant systems are reviewed by operations and safety staff before adoption.
+    sources: [nist-csf-2]
+    related:
+      - control:cyber-governance-program
+      - control:workforce-training
+      - threat:data-theft-ip
+    last_verified: 2026-12-20
+
+  - slug: workforce-training
+    name: Workforce cybersecurity training
+    category: Govern
+    summary: Role-based cybersecurity awareness and technical training for staff, contractors and leaders, from phishing awareness to OT security skills.
+    details:
+      csf_function: Govern
+      objective: Give everyone the knowledge to follow security practices and recognise and report problems.
+      threats_addressed: [phishing-social-engineering, insider-threat, removable-media-malware, disinformation]
+      description: General awareness for all staff, plus specialised training for engineers, operators, technicians, security staff and incident responders.
+      implementation_considerations:
+        - Tailor content to roles and plant context
+        - Include cyber scenarios in operator and emergency drills
+        - Track completion and effectiveness
+      roles:
+        - Training department
+        - Cybersecurity program
+      evidence:
+        - Training records and materials
+      verification:
+        - Review completion rates and exercise results
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - NRC Regulatory Guide 5.71
+      limitations: Training alone cannot prevent all mistakes; technical controls are still needed.
+      ot_safety_note: Training should reinforce that security actions on plant systems follow operating procedures.
+    sources: [nist-csf-2, nrc-cyber]
+    related:
+      - threat:phishing-social-engineering
+      - guidance:security-culture
+      - control:tabletop-exercises
+      - course:nuclear-cybersecurity-fundamentals
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- Identify
+  - slug: critical-digital-asset-inventory
+    name: Critical digital asset inventory
+    category: Identify
+    summary: An identified and documented list of the digital assets whose compromise could affect safety, security or emergency preparedness functions, and of the systems that support them.
+    details:
+      csf_function: Identify
+      objective: Know which digital assets matter most so that protection can be focused where consequences are highest.
+      threats_addressed: [ot-targeted-malware, advanced-persistent-threat, supply-chain-compromise, removable-media-malware]
+      description: Under the NRC cybersecurity rule, licensees identify critical systems and critical digital assets associated with safety-related and important-to-safety functions, security functions, emergency preparedness functions and support systems. The same idea - a consequence-focused asset inventory - is good practice across the sector.
+      implementation_considerations:
+        - Involve engineering, operations, security and emergency planning staff
+        - Record each asset's function, location, connectivity and owner
+        - Keep the inventory current through configuration management
+      roles:
+        - Cybersecurity assessment team
+        - System engineers
+      evidence:
+        - Asset inventory with function and ownership
+        - Records of periodic review
+      verification:
+        - Walk-downs comparing inventory with installed equipment
+      standards:
+        - NRC 10 CFR 73.54 and Regulatory Guide 5.71
+        - NEI 08-09
+        - NIST SP 800-82 Rev. 3
+      limitations: Inventories drift without disciplined change management.
+      ot_safety_note: Discovery activities on plant networks should use passive or approved methods that cannot disturb equipment.
+    sources: [nrc-cyber, nist-sp-800-82r3]
+    related:
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+      - "REGULATED_BY regulation:10-cfr-73-54"
+      - control:configuration-baselines
+      - technology:digital-instrumentation-control
+    last_verified: 2026-12-20
+
+  - slug: consequence-based-risk-assessment
+    name: Consequence-based risk assessment
+    category: Identify
+    summary: Assessing digital assets by the worst credible consequences of their compromise, rather than only by likelihood, so that the highest-consequence functions get the strongest protection.
+    details:
+      csf_function: Identify
+      objective: Prioritise protection by what matters most to safety, security and public health.
+      threats_addressed: [ot-targeted-malware, advanced-persistent-threat, ransomware]
+      description: Examines which functions an asset supports, what would happen if it failed or behaved incorrectly, and what independent safeguards exist. Informs assignment to defensive levels and choice of controls. Graded approaches are being applied to new and advanced reactor licensing as well.
+      implementation_considerations:
+        - Combine engineering knowledge of plant functions with security expertise
+        - Consider loss, malfunction and misleading indication
+        - Revisit when designs change
+      roles:
+        - Engineering and safety analysts
+        - Cybersecurity staff
+      evidence:
+        - Assessment records and rationale
+      verification:
+        - Independent review of assessments
+      standards:
+        - NRC Regulatory Guide 5.71
+        - ISA/IEC 62443 series
+        - IAEA Nuclear Security Series computer security guidance
+      limitations: Requires deep system knowledge and can be resource-intensive.
+      ot_safety_note: Safety analysis remains the authority on plant safety consequences.
+    sources: [nrc-cyber, isa-62443, iaea-nuclear-security-series]
+    related:
+      - control:risk-management-strategy
+      - control:defensive-architecture-levels
+      - guidance:graded-approach
+      - safety:probabilistic-risk-assessment
+    last_verified: 2026-12-20
+
+  - slug: vulnerability-management
+    name: Vulnerability management
+    category: Identify
+    summary: Tracking known weaknesses in the organisation's systems and deciding how and when to address them, with special care for plant systems that cannot be changed quickly.
+    details:
+      csf_function: Identify
+      objective: Reduce exposure to known vulnerabilities in a way that respects safety and operational constraints.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware]
+      description: Combines vendor advisories, government alerts and asset inventories to identify which vulnerabilities apply, then prioritises remediation or compensating controls.
+      implementation_considerations:
+        - Prioritise known exploited vulnerabilities on internet-facing systems
+        - Use passive or vendor-approved methods to assess plant systems
+        - Document compensating controls where patching is not possible
+      roles:
+        - Cybersecurity staff
+        - System owners and vendors
+      evidence:
+        - Vulnerability tracking records and decisions
+      verification:
+        - Check remediation timeliness against targets
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+      limitations: Some plant equipment has long lifecycles and limited update options.
+      ot_safety_note: Active scanning of plant equipment can disrupt it and needs engineering approval and testing.
+    sources: [cisa-cpg, nist-sp-800-82r3]
+    related:
+      - control:patch-management
+      - control:threat-intelligence-sharing
+      - threat:ransomware
+    last_verified: 2026-12-20
+
+  - slug: threat-intelligence-sharing
+    name: Threat intelligence and information sharing
+    category: Identify
+    summary: Receiving and sharing timely information about threats and defensive lessons with government and sector partners.
+    details:
+      csf_function: Identify
+      objective: Improve awareness of relevant threats so defences can be adjusted early.
+      threats_addressed: [advanced-persistent-threat, ot-targeted-malware, ransomware, supply-chain-compromise]
+      description: Draws on government partners such as CISA and the NRC, sector coordinating bodies and information sharing organisations, and contributes appropriately while protecting sensitive information.
+      implementation_considerations:
+        - Define who receives, assesses and acts on intelligence
+        - Map intelligence to assets and controls
+        - Share responsibly through trusted channels
+      roles:
+        - Cybersecurity analysts
+        - Program manager
+      evidence:
+        - Membership and subscription records
+        - Records of actions taken on intelligence
+      verification:
+        - Review whether relevant advisories led to timely action
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - MITRE ATT&CK for ICS as a defensive reference
+      limitations: Intelligence needs analysis and action to add value.
+      ot_safety_note: Actions prompted by intelligence that affect plant systems follow change control.
+    sources: [nist-csf-2, mitre-attack-ics, cisa-nuclear-sector]
+    related:
+      - threat:advanced-persistent-threat
+      - control:cyber-incident-reporting
+      - org:cisa
+      - org:nrc
+    last_verified: 2026-12-20
+
+  - slug: configuration-baselines
+    name: Configuration baselines
+    category: Identify
+    summary: Documented, approved configurations of hardware, software, logic and settings for each critical system, used to detect and correct unauthorised or unintended change.
+    details:
+      csf_function: Identify
+      objective: Know exactly how critical systems are meant to be configured.
+      threats_addressed: [ot-targeted-malware, insider-threat, supply-chain-compromise]
+      description: Ties cybersecurity to the plant's configuration management programme, so that every change is authorised, documented and verified.
+      implementation_considerations:
+        - Capture logic versions, firmware, settings and network configurations
+        - Store baselines securely and offline
+        - Update baselines through formal change control
+      roles:
+        - System engineers
+        - Configuration management staff
+      evidence:
+        - Baseline records and change history
+      verification:
+        - Periodic comparison of running configurations with baselines
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - NRC Regulatory Guide 5.71
+      limitations: Baselines are only as good as the change discipline that maintains them.
+      ot_safety_note: Configuration changes to plant systems require engineering and safety review.
+    sources: [nist-sp-800-82r3, nrc-cyber]
+    related:
+      - safety:configuration-management
+      - control:integrity-monitoring
+      - control:critical-digital-asset-inventory
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- Protect
+  - slug: defensive-architecture-levels
+    name: Defensive architecture levels
+    category: Protect
+    summary: A defence-in-depth arrangement in which digital assets are placed in levels, with the most critical functions in the most protected level and communication between levels tightly restricted.
+    details:
+      csf_function: Protect
+      objective: Make it very difficult for any compromise in less protected areas to reach the systems that perform safety and security functions.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware, removable-media-malware]
+      description: NRC Regulatory Guide 5.71 describes, at a conceptual level, a defensive architecture with increasingly protected levels; the most critical levels allow data to flow outward only, typically through one-way devices. The IAEA describes a comparable graded zone model. Exact implementations are site-specific and protected information.
+      implementation_considerations:
+        - Assign assets to levels based on consequence assessment
+        - Restrict and document every flow between levels
+        - Combine with physical, administrative and monitoring controls
+      roles:
+        - Cybersecurity architects
+        - Engineering and operations
+      evidence:
+        - Approved architecture description held as protected information
+        - Records of reviews of permitted flows
+      verification:
+        - Independent review that implemented flows match approved design
+      standards:
+        - NRC Regulatory Guide 5.71
+        - IAEA Nuclear Security Series computer security guidance
+        - ISA/IEC 62443 zones and conduits
+      limitations: Architecture can be undermined by portable devices, supply chain and insiders, so other controls remain essential.
+      ot_safety_note: Architecture changes affecting plant systems require safety and operations review.
+    sources: [nrc-cyber, iaea-nuclear-security-series, isa-62443]
+    related:
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+      - control:one-way-data-transfer
+      - control:network-segmentation
+      - safety:defense-in-depth
+      - technology:reactor-protection-system
+    last_verified: 2026-12-20
+
+  - slug: one-way-data-transfer
+    name: One-way data transfer
+    category: Protect
+    summary: Hardware-enforced one-way communication, often called a data diode, lets data leave a protected system while physically preventing anything from coming back in.
+    details:
+      csf_function: Protect
+      objective: Allow plant data to support business, engineering and emergency functions without creating an inbound path to critical systems.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware]
+      description: Replicates data such as historian or monitoring values from higher defensive levels to lower ones. Because the hardware cannot carry traffic in the reverse direction, remote compromise of the receiving side cannot reach the protected side through that path.
+      implementation_considerations:
+        - Use at boundaries of the most critical levels
+        - Plan how updates and data needed inside will be delivered by other controlled means
+        - Monitor the health of transfer services
+      roles:
+        - Cybersecurity architects
+        - IT and OT engineers
+      evidence:
+        - Inventory of one-way devices and data flows
+      verification:
+        - Confirm no alternative two-way paths bypass the device
+      standards:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+      limitations: Does not protect against threats introduced by portable media, insiders or the supply chain.
+      ot_safety_note: Replacing two-way links can affect operational processes, so changes need operations review.
+    sources: [nrc-cyber, nist-sp-800-82r3]
+    related:
+      - control:defensive-architecture-levels
+      - technology:data-historians
+      - technology:plant-process-computer
+      - incident:davis-besse-slammer-2003
+    last_verified: 2026-12-20
+
+  - slug: network-segmentation
+    name: Network segmentation
+    category: Protect
+    summary: Dividing networks into zones by function and criticality and controlling the traffic allowed between them.
+    details:
+      csf_function: Protect
+      objective: Limit how far a compromise or fault can spread.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware, ddos]
+      description: Separates business, plant, security, medical device and vendor networks, with documented conduits and default-deny rules.
+      implementation_considerations:
+        - Base zones on consequence and function
+        - Review rules periodically and remove unused ones
+        - Apply equally in hospitals and other non-reactor settings
+      roles:
+        - Network and OT engineers
+      evidence:
+        - Zone and conduit documentation
+        - Rule review records
+      verification:
+        - Test that only approved flows are possible
+      standards:
+        - ISA/IEC 62443 series
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Segmentation decays without maintenance and can be bypassed by unmanaged connections.
+      ot_safety_note: Changes to plant network rules can interrupt communications and require testing and approval.
+    sources: [isa-62443, nist-sp-800-82r3, cisa-cpg]
+    related:
+      - control:defensive-architecture-levels
+      - technology:distributed-control-system
+      - technology:medical-imaging-systems
+      - incident:browns-ferry-2006-network
+    last_verified: 2026-12-20
+
+  - slug: removable-media-controls
+    name: Removable media and portable device controls
+    category: Protect
+    summary: Procedures and tools that control USB drives, laptops and other portable devices used with critical systems, including scanning kiosks and dedicated, approved devices.
+    details:
+      csf_function: Protect
+      objective: Prevent malware or unauthorised data from entering isolated systems through portable devices.
+      threats_addressed: [removable-media-malware, ot-targeted-malware, insider-threat, supply-chain-compromise]
+      description: Requires approved devices, scanning at dedicated stations, logging of use and restrictions on ports. Applies to vendors and contractors as well as staff.
+      implementation_considerations:
+        - Provide convenient scanning kiosks at plant entry points
+        - Maintain dedicated maintenance laptops for critical systems
+        - Train vendors on site procedures
+      roles:
+        - Cybersecurity staff
+        - Maintenance and I&C technicians
+      evidence:
+        - Procedures and scanning records
+        - Portable device inventory
+      verification:
+        - Audit samples of media use records
+      standards:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+      limitations: Scanning cannot detect every threat; restrictions on what is allowed matter as much.
+      ot_safety_note: Port restrictions should not prevent needed maintenance; plan alternatives with engineering.
+    sources: [nrc-cyber, nist-sp-800-82r3]
+    related:
+      - threat:removable-media-malware
+      - incident:stuxnet-2010
+      - control:application-allowlisting
+      - technology:engineering-workstations
+    last_verified: 2026-12-20
+
+  - slug: identity-access-management
+    name: Identity and access management
+    category: Protect
+    summary: Managing who has access to which systems and data, granting only what each role needs and removing access promptly when it is no longer needed.
+    details:
+      csf_function: Protect
+      objective: Ensure only authorised people and systems can access resources.
+      threats_addressed: [insider-threat, data-theft-ip, phishing-social-engineering, ransomware]
+      description: Covers account lifecycle, least privilege, shared account control and periodic access reviews across IT and OT.
+      implementation_considerations:
+        - Link account changes to HR and contractor records
+        - Review access to critical systems regularly
+        - Coordinate with physical access authorisation
+      roles:
+        - Identity administrators
+        - Asset owners
+      evidence:
+        - Access review records
+        - Joiner-mover-leaver procedures
+      verification:
+        - Sample accounts for appropriate access
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - ISA/IEC 62443 series
+      limitations: Some legacy plant systems have limited account features and need compensating controls.
+      ot_safety_note: Access controls on operator stations must not prevent timely operator action in emergencies.
+    sources: [nist-csf-2, isa-62443]
+    related:
+      - control:multifactor-authentication
+      - control:privileged-access-management
+      - threat:insider-threat
+      - guidance:trustworthiness-reliability
+    last_verified: 2026-12-20
+
+  - slug: multifactor-authentication
+    name: Multifactor authentication
+    category: Protect
+    summary: Requiring two or more kinds of evidence, such as a password and a hardware token, before granting access.
+    details:
+      csf_function: Protect
+      objective: Make stolen passwords far less useful.
+      threats_addressed: [phishing-social-engineering, ransomware, advanced-persistent-threat]
+      description: Applied first to remote access, email, cloud services and privileged accounts, with phishing-resistant methods preferred.
+      implementation_considerations:
+        - Prioritise remote and privileged access
+        - Plan for emergency access when tokens are unavailable
+      roles:
+        - Identity administrators
+      evidence:
+        - Configuration records showing coverage
+      verification:
+        - Check coverage of remote and privileged accounts
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+      limitations: Some methods can be defeated by social engineering; phishing-resistant methods reduce this.
+      ot_safety_note: Operator workstation authentication must be designed so that it cannot delay safety-significant actions.
+    sources: [cisa-cpg, nist-csf-2]
+    related:
+      - control:identity-access-management
+      - control:secure-remote-access
+      - threat:phishing-social-engineering
+    last_verified: 2026-12-20
+
+  - slug: privileged-access-management
+    name: Privileged access management
+    category: Protect
+    summary: Strong controls over administrator and engineering accounts, which can change how systems behave.
+    details:
+      csf_function: Protect
+      objective: Reduce misuse of the most powerful accounts.
+      threats_addressed: [insider-threat, advanced-persistent-threat, ot-targeted-malware]
+      description: Uses separate privileged accounts, approval workflows, session logging and, where appropriate, two-person rules for sensitive changes.
+      implementation_considerations:
+        - Inventory all privileged and shared accounts
+        - Grant elevated access only when needed and for limited time
+        - Log and review privileged sessions
+      roles:
+        - Identity administrators
+        - System owners
+      evidence:
+        - Privileged account inventory
+        - Session logs and review records
+      verification:
+        - Review privileged access periodically
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - ISA/IEC 62443 series
+      limitations: Tools must support legacy systems or compensating controls are needed.
+      ot_safety_note: Privileged changes to plant systems also require work control and engineering approval.
+    sources: [nist-csf-2, isa-62443]
+    related:
+      - technology:engineering-workstations
+      - threat:insider-threat
+      - control:identity-access-management
+    last_verified: 2026-12-20
+
+  - slug: secure-remote-access
+    name: Secure remote access
+    category: Protect
+    summary: Tightly controlled, approved, time-limited and monitored remote connections, with no remote access at all to the most critical systems.
+    details:
+      csf_function: Protect
+      objective: Allow necessary remote support without creating hidden pathways into critical systems.
+      threats_addressed: [advanced-persistent-threat, ransomware, supply-chain-compromise]
+      description: Remote access goes through managed gateways with multifactor authentication, approval and session recording. The highest defensive levels do not permit remote access.
+      implementation_considerations:
+        - Inventory all remote access paths, including vendor tools
+        - Require approval and time limits for each session
+        - Record and review sessions
+      roles:
+        - Network engineers
+        - System owners and vendors
+      evidence:
+        - Remote access procedure and session records
+      verification:
+        - Search for unauthorised remote connections
+      standards:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-82 Rev. 3
+        - NRC Regulatory Guide 5.71
+      limitations: Unmanaged vendor connections are a common gap.
+      ot_safety_note: Remote sessions must never be used to operate safety systems.
+    sources: [cisa-cpg, nist-sp-800-82r3, nrc-cyber]
+    related:
+      - control:multifactor-authentication
+      - control:defensive-architecture-levels
+      - technology:cyclotrons
+    last_verified: 2026-12-20
+
+  - slug: application-allowlisting
+    name: Application allowlisting
+    category: Protect
+    summary: Permitting only approved software to run on a system, which suits plant workstations and servers whose software rarely changes.
+    details:
+      csf_function: Protect
+      objective: Prevent unauthorised or malicious software from executing.
+      threats_addressed: [ot-targeted-malware, removable-media-malware, ransomware]
+      description: Maintains a list of approved executables and blocks everything else, with changes made through change control.
+      implementation_considerations:
+        - Test with vendors before deployment
+        - Start in audit mode and move to enforcement
+        - Update lists through change control
+      roles:
+        - OT engineers
+        - Vendors
+      evidence:
+        - Allowlist policies and change records
+      verification:
+        - Review blocked events and coverage
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Requires maintenance when software changes.
+      ot_safety_note: Deployment on plant systems needs vendor compatibility checks and testing.
+    sources: [nist-sp-800-82r3, cisa-cpg]
+    related:
+      - technology:engineering-workstations
+      - technology:distributed-control-system
+      - control:removable-media-controls
+    last_verified: 2026-12-20
+
+  - slug: patch-management
+    name: Patch management
+    category: Protect
+    summary: Planned, tested application of software and firmware updates, with risk-based scheduling for plant systems and compensating controls where updates are not possible.
+    details:
+      csf_function: Protect
+      objective: Reduce exposure to known weaknesses without disrupting safe operation.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware]
+      description: Business systems are patched promptly; plant systems are patched after vendor qualification and testing, often during outages.
+      implementation_considerations:
+        - Track vendor-approved patches for plant systems
+        - Test patches in representative environments
+        - Schedule with operations and outage planning
+      roles:
+        - IT and OT engineers
+        - Vendors
+      evidence:
+        - Patch status records and test results
+      verification:
+        - Review patch status against risk-based targets
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Some equipment cannot be patched during operation or at all.
+      ot_safety_note: A software update on a business computer connected to a plant control network contributed to an automatic shutdown at Hatch in 2008; updates to anything connected to plant systems must be tested and coordinated.
+    sources: [nist-sp-800-82r3, cisa-cpg]
+    related:
+      - control:vulnerability-management
+      - incident:hatch-2008-update
+      - safety:configuration-management
+    last_verified: 2026-12-20
+
+  - slug: secure-development-lifecycle
+    name: Secure development lifecycle
+    category: Protect
+    summary: Building security into the design, coding, testing and maintenance of software and digital systems, including those supplied by vendors.
+    details:
+      csf_function: Protect
+      objective: Reduce weaknesses in digital systems before they are deployed.
+      threats_addressed: [supply-chain-compromise, ot-targeted-malware, advanced-persistent-threat]
+      description: Applies secure design, code review, testing and secure delivery practices, alongside nuclear software quality assurance for safety-related systems.
+      implementation_considerations:
+        - Require secure development practices from suppliers
+        - Integrate with software quality assurance
+        - Protect development environments
+      roles:
+        - Vendors and developers
+        - Engineering and quality assurance
+      evidence:
+        - Supplier development practice evidence
+      verification:
+        - Review supplier evidence and testing results
+      standards:
+        - ISA/IEC 62443 series (secure product development)
+        - IEC 62645
+        - NRC Regulatory Guide 5.71
+      limitations: Visibility into vendor practices may be limited.
+      ot_safety_note: Security features must be compatible with safety system qualification.
+    sources: [isa-62443, nrc-cyber]
+    related:
+      - control:supply-chain-risk-management
+      - "GUIDED_BY regulation:iec-62645"
+      - technology:digital-instrumentation-control
+    last_verified: 2026-12-20
+
+  - slug: physical-protection-of-digital-assets
+    name: Physical protection of digital assets
+    category: Protect
+    summary: Physical measures, such as locked cabinets, protected areas and port controls, that stop unauthorised people from touching critical digital equipment.
+    details:
+      csf_function: Protect
+      objective: Prevent tampering through physical access.
+      threats_addressed: [physical-intrusion, insider-threat, removable-media-malware]
+      description: Integrates cybersecurity with the physical protection program so that critical digital assets sit in controlled areas with access logging and tamper evidence.
+      implementation_considerations:
+        - Locate critical assets in protected areas
+        - Use locked cabinets and tamper-evident seals
+        - Control and log access
+      roles:
+        - Security organisation
+        - Maintenance staff
+      evidence:
+        - Access records and seal checks
+      verification:
+        - Inspections of cabinets and ports
+      standards:
+        - NRC Regulatory Guide 5.71
+        - IAEA Nuclear Security Series
+      limitations: Authorised insiders retain physical access, so other controls are needed.
+      ot_safety_note: Physical controls must allow timely access for operators and maintenance in emergencies.
+    sources: [nrc-cyber, iaea-nuclear-security-series]
+    related:
+      - technology:physical-security-systems
+      - threat:physical-intrusion
+      - guidance:deter-detect-delay-respond
+    last_verified: 2026-12-20
+
+  - slug: secure-configuration-hardening
+    name: Secure configuration and hardening
+    category: Protect
+    summary: Removing unnecessary services, accounts and functions and applying secure settings so systems offer as few openings as possible.
+    details:
+      csf_function: Protect
+      objective: Reduce the attack surface of systems.
+      threats_addressed: [ransomware, ot-targeted-malware, advanced-persistent-threat]
+      description: Applies hardening guides and vendor recommendations, disables unused ports and services and changes default credentials.
+      implementation_considerations:
+        - Use vendor-approved hardening for plant systems
+        - Record hardened settings in baselines
+      roles:
+        - IT and OT engineers
+      evidence:
+        - Hardening checklists and baselines
+      verification:
+        - Periodic configuration audits
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Hardening must be maintained as systems change.
+      ot_safety_note: Changes must be tested to ensure required functions continue to operate.
+    sources: [nist-sp-800-82r3, cisa-cpg]
+    related:
+      - control:configuration-baselines
+      - technology:engineering-workstations
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- Detect
+  - slug: security-monitoring
+    name: Security monitoring
+    category: Detect
+    summary: Continuous watching of systems and networks for signs of compromise, with alerts triaged by trained staff.
+    details:
+      csf_function: Detect
+      objective: Detect intrusions and misuse early.
+      threats_addressed: [ransomware, advanced-persistent-threat, insider-threat, data-theft-ip]
+      description: Combines endpoint, network and log monitoring across business IT and the boundaries of plant systems, with defined triage and escalation.
+      implementation_considerations:
+        - Define use cases tied to the highest consequences
+        - Include operations in escalation paths for plant-related alerts
+      roles:
+        - Security operations staff
+      evidence:
+        - Monitoring coverage and alert handling records
+      verification:
+        - Test detection with exercises
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - NRC Regulatory Guide 5.71
+      limitations: Monitoring requires skilled staff and tuning.
+      ot_safety_note: Monitoring tools must not interfere with plant systems.
+    sources: [nist-csf-2, nrc-cyber]
+    related:
+      - control:ot-network-monitoring
+      - control:log-management
+      - control:anomaly-detection
+    last_verified: 2026-12-20
+
+  - slug: ot-network-monitoring
+    name: OT network monitoring
+    category: Detect
+    summary: Passive monitoring of plant network traffic to spot unexpected devices, connections and commands without disturbing equipment.
+    details:
+      csf_function: Detect
+      objective: Gain visibility of plant networks safely.
+      threats_addressed: [ot-targeted-malware, advanced-persistent-threat, removable-media-malware]
+      description: Uses passive network taps or mirror ports and OT-aware analysis to learn normal communications and flag deviations.
+      implementation_considerations:
+        - Use passive collection that cannot inject traffic
+        - Respect defensive level boundaries when moving monitoring data
+      roles:
+        - OT security analysts
+        - Engineering staff
+      evidence:
+        - Coverage maps and alert records
+      verification:
+        - Validate coverage against the asset inventory
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - MITRE ATT&CK for ICS
+      limitations: Encrypted or serial communications may be harder to analyse.
+      ot_safety_note: Monitoring equipment installation follows change control and must not affect plant communications.
+    sources: [nist-sp-800-82r3, mitre-attack-ics]
+    related:
+      - control:security-monitoring
+      - threat:ot-targeted-malware
+      - control:anomaly-detection
+    last_verified: 2026-12-20
+
+  - slug: anomaly-detection
+    name: Anomaly detection
+    category: Detect
+    summary: Identifying behaviour that departs from established normal patterns in networks, systems or processes.
+    details:
+      csf_function: Detect
+      objective: Catch unknown or novel threats that signatures miss.
+      threats_addressed: [advanced-persistent-threat, ot-targeted-malware, insider-threat]
+      description: Learns normal patterns in user activity, network traffic or process data and alerts on significant deviations, which are investigated by people with operational knowledge.
+      implementation_considerations:
+        - Establish baselines during known-good periods
+        - Tune to reduce false alarms
+      roles:
+        - Security analysts
+        - Plant engineers
+      evidence:
+        - Baselines and investigation records
+      verification:
+        - Review detection results after exercises
+      standards:
+        - NIST Cybersecurity Framework 2.0
+      limitations: Can produce false alarms; normal plant evolutions change patterns.
+      ot_safety_note: Alerts about plant behaviour are assessed with operators before any action.
+    sources: [nist-csf-2]
+    related:
+      - technology:ai-in-nuclear-operations
+      - control:ot-network-monitoring
+    last_verified: 2026-12-20
+
+  - slug: log-management
+    name: Log management
+    category: Detect
+    summary: Collecting, protecting and retaining security-relevant records so that events can be detected and investigated.
+    details:
+      csf_function: Detect
+      objective: Ensure the evidence needed for detection and investigation exists and is trustworthy.
+      threats_addressed: [insider-threat, advanced-persistent-threat, data-theft-ip]
+      description: Centralises logs from key systems, protects them from alteration and retains them for defined periods.
+      implementation_considerations:
+        - Prioritise logs from critical and boundary systems
+        - Synchronise clocks
+        - Protect log integrity
+      roles:
+        - Security operations
+      evidence:
+        - Log source inventory and retention settings
+      verification:
+        - Confirm logs are available for sampled events
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - NIST SP 800-82 Rev. 3
+      limitations: Some plant devices produce limited logs.
+      ot_safety_note: Log collection must respect defensive level data flow rules.
+    sources: [nist-csf-2, nist-sp-800-82r3]
+    related:
+      - control:forensic-readiness
+      - control:security-monitoring
+    last_verified: 2026-12-20
+
+  - slug: integrity-monitoring
+    name: Integrity monitoring
+    category: Detect
+    summary: Checking that software, logic, firmware and configuration on critical systems remain exactly as approved.
+    details:
+      csf_function: Detect
+      objective: Detect unauthorised or accidental changes to critical systems.
+      threats_addressed: [ot-targeted-malware, insider-threat, supply-chain-compromise]
+      description: Compares current states with approved baselines using checksums, vendor tools or manual verification.
+      implementation_considerations:
+        - Define what to check and how often
+        - Investigate every unexplained difference
+      roles:
+        - Engineers and security staff
+      evidence:
+        - Comparison records
+      verification:
+        - Review completion and follow-up of checks
+      standards:
+        - NIST SP 800-82 Rev. 3
+        - NRC Regulatory Guide 5.71
+      limitations: Manual checks can be infrequent.
+      ot_safety_note: Methods must be approved for use on plant equipment.
+    sources: [nist-sp-800-82r3, nrc-cyber]
+    related:
+      - control:configuration-baselines
+      - threat:ot-targeted-malware
+      - technology:programmable-logic-controllers
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- Respond
+  - slug: incident-response-plan
+    name: Cyber incident response plan
+    category: Respond
+    summary: A documented, practised plan for responding to cyber incidents, integrated with plant operations, security and emergency plans.
+    details:
+      csf_function: Respond
+      objective: Respond quickly and safely to limit harm.
+      threats_addressed: [ransomware, ot-targeted-malware, advanced-persistent-threat, ddos]
+      description: Defines roles, decision authority, communications, containment criteria and coordination with operations and emergency response organisations.
+      implementation_considerations:
+        - Align with emergency plans and operating procedures
+        - Pre-approve isolation criteria with operations
+        - Keep contact lists current
+      roles:
+        - Incident response team
+        - Operations and emergency preparedness leads
+      evidence:
+        - Approved plan and exercise records
+      verification:
+        - Exercise regularly and review results
+      standards:
+        - NIST SP 800-61
+        - NIST Cybersecurity Framework 2.0
+      limitations: Plans must be practised to be effective.
+      ot_safety_note: Operators maintain plant safety using procedures; cyber response supports, not overrides, them.
+    sources: [nist-sp-800-61, nist-csf-2]
+    related:
+      - control:tabletop-exercises
+      - control:cyber-incident-reporting
+      - guidance:emergency-drills-exercises
+    last_verified: 2026-12-20
+
+  - slug: cyber-incident-reporting
+    name: Cyber incident reporting
+    category: Respond
+    summary: Notifying regulators, government partners and others about cyber incidents within required timeframes.
+    details:
+      csf_function: Respond
+      objective: Meet legal duties and help partners defend themselves.
+      threats_addressed: [ransomware, advanced-persistent-threat, ot-targeted-malware, data-theft-ip]
+      description: NRC power reactor licensees have cyber event notification requirements; other organisations report to CISA, the FBI or sector regulators as applicable.
+      implementation_considerations:
+        - Map reporting obligations and timeframes
+        - Assign reporting responsibilities
+      roles:
+        - Licensing and regulatory affairs
+        - Incident response lead
+      evidence:
+        - Reporting procedure
+      verification:
+        - Test reporting during exercises
+      standards:
+        - NRC cybersecurity program resources
+        - NIST SP 800-61
+      limitations: Early reports may be incomplete and need updates.
+      ot_safety_note: Reporting must not delay actions needed for plant safety.
+    sources: [nrc-cyber, nist-sp-800-61]
+    related:
+      - control:incident-response-plan
+      - control:threat-intelligence-sharing
+      - org:nrc
+    last_verified: 2026-12-20
+
+  - slug: tabletop-exercises
+    name: Tabletop and integrated exercises
+    category: Respond
+    summary: Discussion-based and practical exercises that rehearse response to cyber incidents, including scenarios combined with plant events.
+    details:
+      csf_function: Respond
+      objective: Build readiness and find gaps before real incidents.
+      threats_addressed: [ransomware, ot-targeted-malware, disinformation]
+      description: Brings together IT, OT, operations, security, emergency preparedness, communications and leadership to work through scenarios.
+      implementation_considerations:
+        - Use realistic but non-sensitive scenarios
+        - Include simulator sessions for operators where possible
+        - Track improvement actions
+      roles:
+        - Exercise planners
+        - All response roles
+      evidence:
+        - Exercise reports and action tracking
+      verification:
+        - Confirm actions are closed
+      standards:
+        - NIST SP 800-61
+        - CISA resources
+      limitations: Exercises cannot reproduce every real-world pressure.
+      ot_safety_note: Exercises on plant systems must not affect actual equipment.
+    sources: [nist-sp-800-61, cisa-cpg]
+    related:
+      - technology:plant-simulators
+      - guidance:emergency-drills-exercises
+      - control:lessons-learned
+    last_verified: 2026-12-20
+
+  - slug: forensic-readiness
+    name: Forensic readiness
+    category: Respond
+    summary: Preparing in advance to collect and preserve evidence from IT and plant systems after an incident.
+    details:
+      csf_function: Respond
+      objective: Support investigation, recovery and any legal or regulatory processes.
+      threats_addressed: [advanced-persistent-threat, insider-threat, ot-targeted-malware]
+      description: Defines what evidence to keep, how to collect it safely from plant equipment and who may do so.
+      implementation_considerations:
+        - Agree evidence collection methods with vendors
+        - Train staff on preservation
+      roles:
+        - Incident responders
+        - Vendors and legal staff
+      evidence:
+        - Forensic procedures and tooling records
+      verification:
+        - Test collection during exercises
+      standards:
+        - NIST SP 800-61
+        - NIST SP 800-82 Rev. 3
+      limitations: Some plant devices hold little forensic data.
+      ot_safety_note: Evidence collection must never compromise plant safety or delay restoration of safety functions.
+    sources: [nist-sp-800-61, nist-sp-800-82r3]
+    related:
+      - control:log-management
+      - control:incident-response-plan
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- Recover
+  - slug: recovery-planning
+    name: Recovery planning
+    category: Recover
+    summary: Plans for restoring systems and operations after a cyber incident, in an agreed priority order.
+    details:
+      csf_function: Recover
+      objective: Return to normal operations safely and quickly.
+      threats_addressed: [ransomware, ot-targeted-malware, ddos, natural-hazards]
+      description: Defines restoration priorities, dependencies, verification steps and criteria for returning systems to service.
+      implementation_considerations:
+        - Identify dependencies between business and plant systems
+        - Define verification before reconnection
+      roles:
+        - System owners
+        - Operations and engineering
+      evidence:
+        - Recovery plans and test records
+      verification:
+        - Test recovery regularly
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - CISA StopRansomware Guide
+      limitations: Plans must be updated as systems change.
+      ot_safety_note: Restart of plant systems follows normal operating procedures and testing.
+    sources: [nist-csf-2, cisa-stopransomware]
+    related:
+      - control:offline-backups
+      - control:lessons-learned
+      - threat:ransomware
+    last_verified: 2026-12-20
+
+  - slug: offline-backups
+    name: Offline backups
+    category: Recover
+    summary: Copies of data, software and configurations kept where intruders cannot reach or alter them, and tested regularly.
+    details:
+      csf_function: Recover
+      objective: Ensure systems can be restored after destructive incidents.
+      threats_addressed: [ransomware, ot-targeted-malware, insider-threat]
+      description: Includes backups of business data, plant control logic, configurations and engineering files, stored offline or immutably.
+      implementation_considerations:
+        - Back up plant logic and configurations, not only business data
+        - Test restoration regularly
+      roles:
+        - IT and OT administrators
+      evidence:
+        - Backup inventory and test records
+      verification:
+        - Restore tests
+      standards:
+        - CISA StopRansomware Guide
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      limitations: Backups may carry dormant malware if not verified.
+      ot_safety_note: Restored plant configurations must be verified against approved baselines.
+    sources: [cisa-stopransomware, cisa-cpg]
+    related:
+      - control:recovery-planning
+      - control:configuration-baselines
+      - threat:ransomware
+    last_verified: 2026-12-20
+
+  - slug: lessons-learned
+    name: Lessons learned and corrective action
+    category: Recover
+    summary: Reviewing incidents and exercises to identify improvements and tracking them to completion through the corrective action program.
+    details:
+      csf_function: Recover
+      objective: Prevent recurrence and strengthen defences.
+      threats_addressed: [ransomware, ot-targeted-malware, insider-threat, supply-chain-compromise]
+      description: Uses the nuclear industry's established corrective action and operating experience processes for cyber events too.
+      implementation_considerations:
+        - Enter cyber findings into the corrective action program
+        - Share lessons through operating experience channels where appropriate
+      roles:
+        - Program manager
+        - Corrective action program staff
+      evidence:
+        - Corrective action records
+      verification:
+        - Check closure effectiveness
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - NIST SP 800-61
+      limitations: Lessons have value only if acted upon.
+      ot_safety_note: Corrective actions affecting plant systems follow change control.
+    sources: [nist-csf-2, nist-sp-800-61]
+    related:
+      - safety:corrective-action-program
+      - safety:operating-experience
+      - control:tabletop-exercises
+    last_verified: 2026-12-20

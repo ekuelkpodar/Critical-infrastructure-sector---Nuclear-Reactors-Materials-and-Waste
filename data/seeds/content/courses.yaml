@@ -1,0 +1,1441 @@
+table: learning_courses
+items:
+  # ------------------------------------------------------------------ BEGINNER
+  - slug: introduction-to-critical-infrastructure
+    name: Introduction to critical infrastructure
+    category: Beginner
+    level: beginner
+    summary: What critical infrastructure means, how the United States organizes it into 16 sectors, where the Nuclear Reactors, Materials, and Waste Sector fits, and why protecting it is a shared job between government and private owners.
+    details:
+      objectives:
+        - Explain in plain language what makes an asset or system critical infrastructure
+        - Name the 16 critical infrastructure sectors and describe how they are coordinated
+        - Describe the role of a Sector Risk Management Agency, of regulators and of private owners and operators
+        - Distinguish security from resilience and explain why both matter
+      further_reading: [cisa-sectors, cisa-nuclear-sector, nist-csf-2, fema-rep]
+    sources: [cisa-sectors, cisa-nuclear-sector, applied-insight-editorial]
+    last_verified: 2026-12-20
+    modules:
+      - slug: what-is-critical-infrastructure
+        title: What is critical infrastructure?
+        body:
+          - "Critical infrastructure is the set of systems and assets that a society depends on so heavily that losing them would seriously harm national security, the economy, public health or safety. Electricity, drinking water, hospitals, food production, communications and transport are familiar examples. Most people only notice these systems when they stop working, which is one reason they deserve deliberate study and planning."
+          - "In the United States, national policy groups this infrastructure into 16 sectors. The grouping is an organizing tool rather than a legal boundary. It gives government agencies, companies, researchers and educators a common vocabulary for planning, sharing information and setting priorities, and it helps everyone see how one sector's services support the others."
+          - "The word critical does not mean every building or company in a sector is equally important. It means that the services the sector provides, taken together, are essential. Much of the work of infrastructure protection is deciding which functions matter most, such as keeping the lights on or delivering medical isotopes on time, and how to keep those functions running."
+          - "Most critical infrastructure in the United States is owned and operated by private companies, not by government. That is why protection relies on partnership, voluntary guidance and information sharing as well as on laws and regulations. The nuclear sector is unusual because a strong, long-established federal regulator also licenses and inspects many of its facilities and activities."
+        key_terms:
+          - {term: Critical infrastructure, definition: "Systems and assets whose loss or disruption would have a debilitating effect on security, the economy, public health or safety."}
+          - {term: Sector, definition: "One of 16 groupings of related infrastructure used for national planning and coordination."}
+          - {term: Owner and operator, definition: "The organization that owns or runs an infrastructure asset and is responsible for its day-to-day safety and security."}
+        see_also: [/overview, /cross-sector]
+      - slug: the-sixteen-sectors
+        title: The 16 sectors and where Sector 14 fits
+        body:
+          - "The 16 sectors are Chemical; Commercial Facilities; Communications; Critical Manufacturing; Dams; Defense Industrial Base; Emergency Services; Energy; Financial Services; Food and Agriculture; Government Services and Facilities; Healthcare and Public Health; Information Technology; Nuclear Reactors, Materials, and Waste; Transportation Systems; and Water and Wastewater Systems. In this platform's numbering, the nuclear sector is Sector 14, and this Atlas is dedicated to it."
+          - "Each sector has a designated federal lead called a Sector Risk Management Agency. This agency works with companies, state and local governments and other federal bodies to understand risk and share guidance. For the Nuclear Reactors, Materials, and Waste Sector, the Sector Risk Management Agency is the Cybersecurity and Infrastructure Security Agency (CISA)."
+          - "The sector also has a primary civilian regulator, the U.S. Nuclear Regulatory Commission (NRC). The NRC licenses and inspects commercial reactors, many uses of radioactive materials and the storage and disposal of civilian waste. CISA's coordination role and the NRC's regulatory role are complementary: one convenes partners around risk and resilience, the other sets and enforces safety and security requirements."
+          - "Sectors are not sealed boxes. Nuclear plants supply electricity to every other sector and depend on the grid, water, transport and communications in return. Hospitals depend on a reliable supply of medical radioisotopes. These two-way connections are called interdependencies and they are a central theme of this Atlas and of the wider 16-sector platform."
+        key_terms:
+          - {term: Sector Risk Management Agency, definition: "The federal department or agency designated to lead coordination for a critical infrastructure sector; CISA for the nuclear sector."}
+          - {term: NRC, definition: "The U.S. Nuclear Regulatory Commission, the independent federal agency that licenses and regulates civilian uses of nuclear materials."}
+          - {term: Interdependency, definition: "A two-way reliance between sectors, where each needs goods or services from the other."}
+        see_also: [/cross-sector, /organizations/cisa, /organizations/nrc, /graph]
+      - slug: security-and-resilience
+        title: Security, resilience and shared responsibility
+        body:
+          - "Security is about preventing harm, whether the cause is deliberate, accidental or natural. Resilience is about being able to absorb a disruption, adapt, and recover quickly when prevention is not enough. Good infrastructure programs invest in both, and in the nuclear sector they sit alongside a third discipline, nuclear safety, which focuses on preventing accidents and limiting their consequences."
+          - "Risk is usually described as a combination of how likely something is to happen and how bad the consequences would be. Infrastructure managers cannot remove all risk, so they look for the measures that reduce the most risk for the resources available. The nuclear sector applies this idea formally through a graded approach, matching the strength of controls to the potential consequences."
+          - "An all-hazards approach means preparing for many kinds of events with a common set of capabilities. A plan for communicating with employees and the public, restoring systems and working with emergency responders is useful whether the cause is a storm, an equipment failure, a loss of offsite power or a cyber incident."
+          - "Responsibility is shared. Licensees and other owners manage their own facilities. Governments set requirements, provide guidance and coordinate response. Communities, workers, researchers and educators all contribute by understanding how these systems work and by asking informed questions, which is the reason this learning academy exists."
+        key_terms:
+          - {term: Resilience, definition: "The ability to prepare for, withstand, adapt to and recover from disruption."}
+          - {term: Risk, definition: "The potential for an unwanted outcome, considered in terms of likelihood and consequence."}
+          - {term: Graded approach, definition: "Applying controls in proportion to the potential consequences of a failure or event."}
+          - {term: All-hazards approach, definition: "Preparedness planning that builds capabilities useful across many types of incidents."}
+        see_also: [/resilience, /emergency, /physical-security/graded-approach]
+    quiz:
+      - q: How many critical infrastructure sectors does United States national policy define?
+        options: ["10", "12", "16", "20"]
+        answer: 2
+        explain: National policy organizes critical infrastructure into 16 sectors, and this Atlas covers the Nuclear Reactors, Materials, and Waste Sector.
+      - q: Which agency is the Sector Risk Management Agency for the Nuclear Reactors, Materials, and Waste Sector?
+        options: ["The Cybersecurity and Infrastructure Security Agency", "The Bureau of Labor Statistics", "The Energy Information Administration", "The Securities and Exchange Commission"]
+        answer: 0
+        explain: CISA is the designated Sector Risk Management Agency for the sector, while the NRC is the primary civilian regulator.
+      - q: What is the main role of the NRC in the nuclear sector?
+        options: ["Selling electricity to consumers", "Licensing and regulating civilian uses of nuclear materials", "Mining uranium", "Publishing employment statistics"]
+        answer: 1
+        explain: The NRC licenses and inspects commercial reactors, many radioactive material uses and civilian waste facilities.
+      - q: Which statement best describes resilience?
+        options: ["Preventing every possible incident", "Keeping all information secret", "Buying insurance against losses", "The ability to withstand disruption and recover quickly"]
+        answer: 3
+        explain: Resilience accepts that not every disruption can be prevented and focuses on absorbing, adapting and recovering.
+      - q: What does a graded approach mean?
+        options: ["Applying the same controls everywhere", "Matching the strength of controls to potential consequences", "Grading employees on exams", "Ranking facilities publicly by weakness"]
+        answer: 1
+        explain: A graded approach puts the strongest controls where the potential consequences are greatest.
+
+  - slug: introduction-to-the-nuclear-sector
+    name: Introduction to the nuclear sector
+    category: Beginner
+    level: beginner
+    summary: A first tour of the Nuclear Reactors, Materials, and Waste Sector, from power plants and research reactors to hospitals, industry and waste management, and why the sector is treated as critical infrastructure.
+    details:
+      objectives:
+        - Describe the main parts of the sector, including reactors, radioactive materials and waste
+        - Explain how nuclear energy contributes to U.S. electricity using dated official statistics
+        - Identify everyday uses of radioactive materials in medicine, industry and research
+        - Explain why the sector depends on, and supports, other critical infrastructure sectors
+      further_reading: [cisa-nuclear-sector, nrc, eia, world-nuclear-association]
+    sources: [cisa-nuclear-sector, nrc, eia, nrc-materials]
+    last_verified: 2026-12-20
+    modules:
+      - slug: what-the-sector-includes
+        title: What the sector includes
+        body:
+          - "The Nuclear Reactors, Materials, and Waste Sector covers far more than power plants. It includes commercial power reactors, research and test reactors, fuel cycle facilities that turn uranium into fuel, and the many organizations that use radioactive materials in hospitals, factories, laboratories and universities. It also includes the transport of radioactive materials and the storage and disposal of radioactive waste."
+          - "The sector's three words each point to a distinct area. Reactors produce electricity, heat or neutrons for research. Materials include radioactive sources and isotopes used in medicine and industry, as well as nuclear fuel. Waste includes everything from used fuel to slightly contaminated gloves and tools, each managed according to how radioactive it is and for how long."
+          - "Thousands of organizations hold licenses to possess or use radioactive materials, and the large majority of them are not power plants. A hospital nuclear medicine department, a company that checks pipeline welds with radiography and a university physics laboratory are all part of the sector, even though they look nothing like a reactor site."
+        key_terms:
+          - {term: Licensee, definition: "An organization authorized by the NRC or an Agreement State to possess or use radioactive material or operate a nuclear facility."}
+          - {term: Research and test reactor, definition: "A reactor used for science, education, testing or isotope production rather than commercial electricity."}
+          - {term: Radioactive material, definition: "Material containing atoms that are unstable and give off radiation as they decay."}
+        see_also: [/overview, /ecosystem, /facilities, /segments/civilian-nuclear-power]
+      - slug: nuclear-energy-in-context
+        title: Nuclear energy in context
+        body:
+          - "Nuclear power plants generate electricity without burning fuel. According to the U.S. Energy Information Administration (EIA), nuclear energy supplied roughly 18 to 19 percent of U.S. electricity generation in recent years. It has also provided about half of the country's carbon-free electricity, which makes it a significant part of discussions about clean and reliable power."
+          - "The United States operates the largest nuclear power fleet in the world. Most of its reactors are large light-water designs that began operating decades ago and have since received license renewals allowing extended operation. Nuclear plants typically run around the clock for long periods between refueling outages, which is why they are often described as baseload or firm generation."
+          - "Statistics like these are always tied to a year and a source. Shares shift as electricity demand changes, as plants retire or restart and as other sources grow. When this Atlas shows a figure, check the year, the publisher and whether it measures generation or capacity before drawing conclusions. The energy data literacy course explains these ideas in more detail."
+        key_terms:
+          - {term: Generation, definition: "The amount of electricity actually produced over a period, measured in megawatt-hours or terawatt-hours."}
+          - {term: Carbon-free electricity, definition: "Electricity produced without direct carbon dioxide emissions at the point of generation, such as nuclear, hydro, wind and solar."}
+          - {term: License renewal, definition: "An NRC approval allowing a reactor to operate beyond its original license term after a safety and environmental review."}
+        see_also: [/generation, /international, /reactors, /academy/energy-data-literacy]
+      - slug: why-the-sector-is-critical
+        title: Why the sector is critical
+        body:
+          - "The sector supports other sectors in direct ways. Its electricity powers homes, water systems and hospitals. Medical isotopes such as technetium-99m are used in tens of millions of diagnostic procedures worldwide each year. Industrial sources sterilize medical devices and inspect welds in pipelines and bridges. Research reactors and accelerators support materials science and isotope production."
+          - "The sector also depends on others. Reactors need a stable grid connection, cooling water, a reliable fuel supply chain, communications, transport and a skilled workforce. Isotope production and delivery depend on aviation and road transport because many medical isotopes decay within hours or days and cannot be stockpiled."
+          - "Because radioactive materials can cause harm if mishandled, the sector is subject to strict safety and security requirements. Most of what makes the sector work well, such as a strong safety culture, careful regulation, emergency planning and sharing of operating experience, is public and well documented, and that is the material this Atlas uses for learning."
+        key_terms:
+          - {term: Medical isotope, definition: "A radioactive isotope used to diagnose or treat disease."}
+          - {term: Supply chain, definition: "The network of suppliers, processes and transport that delivers materials and services to a facility."}
+          - {term: Safety culture, definition: "The shared values and behaviors that put safety first in an organization."}
+        see_also: [/cross-sector, /medicine, /industrial, /supply-chain]
+    quiz:
+      - q: Which of these is part of the Nuclear Reactors, Materials, and Waste Sector?
+        options: ["Only commercial power plants", "Only uranium mines", "Power reactors, radioactive material users, transport and waste management", "Only weapons facilities"]
+        answer: 2
+        explain: The sector is broad and includes reactors, materials licensees such as hospitals and industry, transport and waste management.
+      - q: According to EIA, roughly what share of U.S. electricity has nuclear energy supplied in recent years?
+        options: ["About 2 percent", "About 18 to 19 percent", "About 50 percent", "About 75 percent"]
+        answer: 1
+        explain: EIA data show nuclear supplied roughly 18 to 19 percent of U.S. electricity generation in recent years.
+      - q: Roughly what portion of U.S. carbon-free electricity has come from nuclear energy?
+        options: ["About half", "Almost none", "About one tenth", "All of it"]
+        answer: 0
+        explain: Nuclear has provided about half of U.S. carbon-free electricity in recent years.
+      - q: Why can many medical isotopes not be stockpiled?
+        options: ["They are illegal to store", "They are too large", "They are only made once a decade", "They decay within hours or days"]
+        answer: 3
+        explain: Short half-lives mean isotopes such as technetium-99m must be produced and delivered continuously.
+      - q: Which organization is an example of a materials licensee rather than a power plant?
+        options: ["A hospital nuclear medicine department", "A grid operator", "A coal mine", "A wind farm"]
+        answer: 0
+        explain: Hospitals that use radioactive drugs hold materials licenses and are part of the sector.
+
+  - slug: how-reactors-work
+    name: How reactors work
+    category: Beginner
+    level: beginner
+    summary: The basic physics and engineering of a nuclear reactor in plain language, from fission and chain reactions to the main parts of a power plant and the major reactor families.
+    details:
+      objectives:
+        - Explain fission and a controlled chain reaction in plain language
+        - Identify the roles of fuel, moderator, coolant, control rods and containment
+        - Compare pressurized water reactors and boiling water reactors
+        - Recognize other reactor families and what makes them different
+      further_reading: [nrc-reactors, nrc-backgrounders, doe-ne, iaea, world-nuclear-association]
+    sources: [nrc-reactors, nrc-glossary, doe-ne, iaea]
+    last_verified: 2026-12-20
+    modules:
+      - slug: fission-and-chain-reactions
+        title: Fission and the chain reaction
+        body:
+          - "Fission is the splitting of a heavy atomic nucleus, such as uranium-235, into two smaller nuclei. When a uranium-235 nucleus absorbs a slow neutron it can split, releasing a large amount of energy, mostly as the motion of the fragments, which quickly becomes heat. Each fission also releases a few new neutrons and some radiation."
+          - "If at least one of those new neutrons goes on to cause another fission, the process can sustain itself. This is a chain reaction. In a reactor, engineers keep the chain reaction steady, so that on average exactly one neutron from each fission causes another. This balanced condition is called criticality, and in reactor language it simply means steady operation, not danger."
+          - "Reactors control the chain reaction by adjusting how many neutrons are absorbed rather than causing fission. Control rods contain materials such as boron or hafnium that soak up neutrons. Some reactors also dissolve boron in the cooling water. Inserting rods or adding absorber slows the reaction, and fully inserting the rods shuts the reactor down in seconds."
+          - "Even after shutdown, the fission fragments in the fuel continue to decay and give off heat. This decay heat starts at a few percent of full power and falls over hours, days and years. Removing decay heat reliably is one of the most important safety functions in reactor design, as the accidents studied in later courses show."
+        key_terms:
+          - {term: Fission, definition: "The splitting of a heavy nucleus into lighter nuclei, releasing energy and neutrons."}
+          - {term: Criticality, definition: "The condition in which a chain reaction is self-sustaining at a steady rate."}
+          - {term: Control rod, definition: "A rod containing neutron-absorbing material used to control or stop the chain reaction."}
+          - {term: Decay heat, definition: "Heat produced by radioactive decay of fission products after a reactor is shut down."}
+        see_also: [/reactors, /safety/decay-heat-removal, /isotopes/u-235]
+      - slug: parts-of-a-power-plant
+        title: The main parts of a power plant
+        body:
+          - "Nuclear fuel for most power reactors is made of small ceramic pellets of uranium dioxide stacked inside long metal tubes called cladding, usually made of a zirconium alloy. Many tubes are bundled into fuel assemblies, and many assemblies form the reactor core inside a thick steel reactor vessel."
+          - "A moderator slows down the fast neutrons released by fission so that they are more likely to cause further fission in uranium-235. In most power reactors ordinary water serves as both moderator and coolant. The coolant carries heat away from the core to make steam, which spins a turbine connected to a generator, just as in other thermal power plants."
+          - "After passing through the turbine, steam is condensed back to water using a cooling system, which is why plants are often built near rivers, lakes or the sea, or use cooling towers. The cooling towers that many people associate with nuclear plants release water vapor, not radioactive material."
+          - "The reactor and its main systems sit inside a containment structure, typically a steel-lined, reinforced concrete building. Containment is one of several barriers that keep radioactive material from reaching the environment, alongside the ceramic fuel itself, the cladding and the reactor coolant system boundary."
+        key_terms:
+          - {term: Fuel assembly, definition: "A bundle of fuel rods held together in a fixed arrangement and loaded into the core as a unit."}
+          - {term: Moderator, definition: "A material that slows neutrons so they cause fission more efficiently."}
+          - {term: Coolant, definition: "A fluid that removes heat from the reactor core."}
+          - {term: Containment, definition: "A robust structure surrounding the reactor that helps prevent release of radioactive material."}
+        see_also: [/reactors/pwr, /safety/containment-concept, /materials/zirconium-alloys, /technology/reactor-protection-system]
+      - slug: reactor-families
+        title: Reactor families
+        body:
+          - "All operating U.S. power reactors are light-water reactors, meaning they use ordinary water as moderator and coolant. The pressurized water reactor (PWR) keeps its primary water under high pressure so it does not boil, then transfers heat to a separate loop through steam generators. Because the turbine steam never touches the core, the turbine side stays largely free of radioactivity."
+          - "The boiling water reactor (BWR) lets water boil directly in the core and sends that steam to the turbine. This removes the need for steam generators and simplifies the design, but the turbine building must be designed for some radioactivity in the steam. Both PWRs and BWRs have long operating records in the United States and worldwide."
+          - "Other countries and eras have used other designs. Pressurized heavy water reactors, such as the Canadian CANDU type, use heavy water as moderator and can run on natural uranium. The United Kingdom developed gas-cooled reactors moderated by graphite. The Soviet-designed RBMK combined graphite moderation with boiling water cooling, a design whose weaknesses became clear at Chernobyl."
+          - "Newer families include high-temperature gas-cooled reactors, sodium-cooled and lead-cooled fast reactors, molten salt reactors, small modular reactors and microreactors. They differ in coolant, operating temperature and fuel form, which changes how they achieve safety. The advanced reactors course explores these designs and the policy questions around them."
+        key_terms:
+          - {term: Pressurized water reactor, definition: "A light-water reactor that keeps its primary coolant under pressure and makes steam in a separate loop."}
+          - {term: Boiling water reactor, definition: "A light-water reactor in which water boils in the core and the steam drives the turbine directly."}
+          - {term: Heavy water, definition: "Water in which the hydrogen is the heavier isotope deuterium, used as a moderator in some reactors."}
+        see_also: [/reactors/pwr, /reactors/bwr, /reactors/phwr, /reactors/rbmk, /academy/advanced-reactors-and-the-future]
+    quiz:
+      - q: What happens when a uranium-235 nucleus fissions?
+        options: ["It turns into lead", "It splits into smaller nuclei, releasing energy and neutrons", "It absorbs heat from the coolant", "It becomes heavier"]
+        answer: 1
+        explain: Fission splits the nucleus, releasing energy and a few neutrons that can sustain a chain reaction.
+      - q: In reactor language, what does criticality mean?
+        options: ["A dangerous emergency", "A self-sustaining chain reaction at a steady rate", "The reactor is shut down", "The fuel has melted"]
+        answer: 1
+        explain: Criticality simply describes steady, self-sustaining operation.
+      - q: Why must decay heat be removed after a reactor shuts down?
+        options: ["Fission products keep producing heat as they decay", "The control rods produce heat", "The turbine keeps spinning", "It does not need to be removed"]
+        answer: 0
+        explain: Fission products continue to decay and generate heat, so cooling is needed long after shutdown.
+      - q: What is the main difference between a PWR and a BWR?
+        options: ["A PWR uses no water", "A BWR has no containment", "A PWR uses graphite as moderator", "In a BWR water boils in the core; in a PWR steam is made in a separate loop"]
+        answer: 3
+        explain: PWRs keep primary water from boiling and use steam generators; BWRs boil water in the core and send steam to the turbine.
+      - q: What do the cooling towers at many power plants release?
+        options: ["Radioactive gas", "Smoke from burning uranium", "Water vapor", "Carbon dioxide from fission"]
+        answer: 2
+        explain: Cooling towers release water vapor from the condenser cooling system.
+
+  - slug: nuclear-electricity-and-the-grid
+    name: Nuclear electricity and the grid
+    category: Beginner
+    level: beginner
+    summary: How nuclear plants fit into the electricity system, what makes their output distinctive, and how they depend on and support grid reliability.
+    details:
+      objectives:
+        - Explain how a nuclear plant delivers electricity to the grid
+        - Describe the operating characteristics that make nuclear output steady and predictable
+        - Explain why reactors depend on offsite power and how they are protected against its loss
+        - Discuss nuclear energy's role in national electricity statistics and decarbonization debates
+      further_reading: [eia, ember, nrc-reactors, doe-ne, ipcc-ar6-wg3]
+    sources: [eia, ember, nrc-reactors, doe-ne]
+    last_verified: 2026-12-20
+    modules:
+      - slug: from-reactor-to-outlet
+        title: From reactor to outlet
+        body:
+          - "A nuclear plant is a thermal power station. Heat from the reactor makes steam, the steam turns a turbine, and the turbine drives a generator. The generator's output passes through transformers at the plant switchyard, which raise the voltage so the power can travel efficiently over high-voltage transmission lines to substations and then to local distribution networks."
+          - "Large U.S. reactors each produce on the order of a thousand megawatts of electrical power, enough to make them some of the largest single sources on their regional grids. Grid operators plan for this by keeping reserves available in case a large unit trips offline unexpectedly, as any large generator occasionally does."
+          - "Electricity cannot easily be stored in large amounts, so supply and demand must be balanced every moment. Grid operators dispatch a mix of resources to do this. Nuclear plants usually run at or near full output whenever they are available, while other resources rise and fall to follow demand."
+        key_terms:
+          - {term: Switchyard, definition: "The plant area with transformers and breakers that connects generators to the transmission grid."}
+          - {term: Megawatt (MW), definition: "A unit of power equal to one million watts, used to describe generating capacity."}
+          - {term: Grid operator, definition: "An organization that balances supply and demand and manages the flow of power over a region's grid."}
+        see_also: [/generation, /technology/grid-interface-systems, /resilience/grid-reliability-contribution]
+      - slug: operating-characteristics
+        title: Operating characteristics
+        body:
+          - "Nuclear plants run for long stretches between refueling outages, typically 18 to 24 months for U.S. light-water reactors. During an outage, part of the core is replaced with fresh fuel and extensive maintenance and inspections are done. Because fuel is loaded for many months at a time, plants are not exposed to day-to-day fuel delivery disruptions."
+          - "The U.S. nuclear fleet's capacity factor, the share of its maximum possible output that it actually produces over a year, has been above 90 percent in recent years according to EIA, higher than other major sources. This reflects both the technology and decades of improvement in maintenance, outage planning and operations shared across the industry."
+          - "Most U.S. plants operate at steady full power, partly for economic reasons, since their fuel is inexpensive relative to their fixed costs. Some reactors in other countries, notably in France, routinely adjust output to follow demand. Flexible operation is a growing topic as grids add more variable wind and solar generation."
+        key_terms:
+          - {term: Refueling outage, definition: "A planned shutdown to replace part of the fuel and carry out maintenance and inspections."}
+          - {term: Capacity factor, definition: "Actual generation over a period divided by the maximum possible generation at full capacity for the same period."}
+          - {term: Load following, definition: "Adjusting a plant's output up and down to track changes in electricity demand."}
+        see_also: [/generation, /reactors, /academy/energy-data-literacy]
+      - slug: depending-on-the-grid
+        title: Depending on the grid and supporting it
+        body:
+          - "Reactors need electricity as well as producing it. Pumps, valves, instruments and control systems that keep the core cooled after shutdown normally draw power from the offsite grid. If offsite power is lost, the reactor shuts down automatically and on-site emergency diesel generators start to power safety systems. Batteries provide backup for instruments and controls."
+          - "Loss of all alternating current power, called station blackout, is a long-studied scenario. U.S. regulations require plants to be able to cope with a station blackout for a defined period, and after the 2011 Fukushima Daiichi accident the NRC required additional portable equipment and strategies to maintain cooling during extended loss of power."
+          - "Nuclear plants also support grid reliability by providing large amounts of steady power and by contributing physical inertia from their massive spinning turbines, which helps stabilize grid frequency. Because they hold months of fuel on site, they can keep operating through fuel supply disruptions that affect other sources, a property that system planners value during extreme weather."
+          - "Nuclear energy's role in decarbonization is widely discussed. Life-cycle assessments summarized by the Intergovernmental Panel on Climate Change place its greenhouse gas emissions per unit of electricity among the lowest of any source. Debates continue about cost, construction timelines and waste, which this Atlas presents with sources rather than taking sides."
+        key_terms:
+          - {term: Offsite power, definition: "Electricity supplied to a plant from the external grid for its own equipment."}
+          - {term: Station blackout, definition: "Loss of all offsite and on-site alternating current power at a nuclear plant."}
+          - {term: Grid inertia, definition: "Stored rotational energy in large generators that resists sudden changes in grid frequency."}
+        see_also: [/technology/emergency-power-systems, /cyber/loss-of-offsite-power, /resilience/diverse-flexible-coping, /environment/lifecycle-emissions]
+    quiz:
+      - q: What does a plant switchyard do?
+        options: ["Stores spent fuel", "Raises voltage and connects the generator to the transmission grid", "Cools the reactor core", "Enriches uranium"]
+        answer: 1
+        explain: The switchyard uses transformers and breakers to connect the plant's output to high-voltage lines.
+      - q: According to EIA, the U.S. nuclear fleet's capacity factor in recent years has been
+        options: ["below 30 percent", "about 50 percent", "about 70 percent", "above 90 percent"]
+        answer: 3
+        explain: EIA reports U.S. nuclear capacity factors above 90 percent in recent years, the highest of major sources.
+      - q: What happens if a reactor loses offsite power?
+        options: ["It shuts down and emergency diesel generators power safety systems", "It keeps running at full power without cooling", "Nothing, because it needs no electricity", "The grid operator restarts it remotely"]
+        answer: 0
+        explain: Loss of offsite power triggers shutdown, and on-site emergency power supports cooling and instruments.
+      - q: What is a station blackout?
+        options: ["A planned refueling outage", "A cyber attack on the grid", "Loss of all offsite and on-site AC power", "A power outage in a nearby town"]
+        answer: 2
+        explain: Station blackout is loss of all alternating current power, a scenario plants must be able to cope with.
+      - q: Why are nuclear plants less exposed to day-to-day fuel delivery disruptions?
+        options: ["They use no fuel", "Fuel is loaded for many months at a time", "Fuel is delivered by pipeline", "They import fuel daily"]
+        answer: 1
+        explain: Refueling occurs every 18 to 24 months, so plants hold long-term fuel on site in the core.
+
+  - slug: radiation-basics
+    name: Radiation basics
+    category: Beginner
+    level: beginner
+    summary: What radiation is, the main types, how it is measured, where everyday exposure comes from, and how half-life shapes the behavior of radioactive materials.
+    details:
+      objectives:
+        - Distinguish ionizing from non-ionizing radiation and name the main types of ionizing radiation
+        - Explain radioactive decay and half-life with examples
+        - Use the basic units of activity and dose, including becquerels, grays and sieverts
+        - Describe the main sources of everyday radiation exposure in the United States
+      further_reading: [epa-radtown, ncrp, nrc-backgrounders, iaea-livechart, unscear]
+    sources: [epa-radiation, epa-radtown, ncrp, nrc-glossary, iaea-livechart]
+    last_verified: 2026-12-20
+    modules:
+      - slug: what-radiation-is
+        title: What radiation is
+        body:
+          - "Radiation is energy traveling as waves or particles. Visible light, radio waves and microwaves are non-ionizing radiation: they do not carry enough energy to knock electrons off atoms. Ionizing radiation does carry that much energy, which allows it to change molecules, including DNA in living cells. This is what makes it useful in medicine and industry and why it must be managed carefully."
+          - "Alpha particles are heavy and stop within a few centimeters of air or a sheet of paper, so they are mainly a concern if alpha-emitting material gets inside the body. Beta particles are electrons that travel further and can be stopped by a thin layer of plastic or metal. Gamma rays and X-rays are penetrating electromagnetic radiation that requires dense materials such as lead or concrete for shielding."
+          - "Neutrons are released by fission and some other nuclear reactions. They are uncharged and very penetrating, and they are best shielded by materials rich in hydrogen, such as water and concrete. Neutron radiation is mainly found in and around operating reactors and certain specialized sources rather than in everyday settings."
+        key_terms:
+          - {term: Ionizing radiation, definition: "Radiation with enough energy to remove electrons from atoms and alter molecules."}
+          - {term: Alpha particle, definition: "A heavy, positively charged particle of two protons and two neutrons, easily stopped by paper or skin."}
+          - {term: Gamma ray, definition: "High-energy electromagnetic radiation emitted from a nucleus, shielded by dense materials."}
+        see_also: [/radiation-protection, /radiation-protection/radiation-units, /radiation-protection/time-distance-shielding]
+      - slug: decay-and-half-life
+        title: Radioactive decay and half-life
+        body:
+          - "Radioactive atoms have unstable nuclei that change spontaneously into other nuclei, giving off radiation as they do. The half-life is the time it takes for half of the atoms in a sample to decay. After one half-life, half remains; after two, a quarter; after ten half-lives, about one thousandth remains. Each radionuclide has its own fixed half-life."
+          - "Half-lives span an enormous range. Fluorine-18, used in PET scans, has a half-life of about 110 minutes. Technetium-99m, the workhorse of diagnostic imaging, lasts about 6 hours, and its parent molybdenum-99 about 66 hours. Iodine-131 has a half-life of about 8 days, cobalt-60 about 5.27 years and cesium-137 about 30 years."
+          - "Some naturally occurring radionuclides decay extremely slowly. Uranium-235 has a half-life of about 704 million years and uranium-238 about 4.47 billion years, roughly the age of the Earth, which is why uranium is still found in nature. Plutonium-239, produced in reactors, has a half-life of about 24,100 years."
+          - "Half-life shapes practical decisions. Short-lived medical isotopes give useful images while fading quickly from the body, but they must be made and delivered continuously. Long-lived materials in waste need isolation for long periods. A short half-life generally means a sample is more intensely radioactive for its size, while a long half-life means the radioactivity persists."
+        key_terms:
+          - {term: Half-life, definition: "The time for half of the radioactive atoms in a sample to decay."}
+          - {term: Radionuclide, definition: "A specific radioactive form of an element, such as cesium-137."}
+          - {term: Decay chain, definition: "A series of decays in which one radionuclide turns into another until a stable nucleus is reached."}
+        see_also: [/isotopes, /isotopes/tc-99m, /isotopes/f-18, /isotopes/cs-137, /isotopes/u-238]
+      - slug: units-and-everyday-exposure
+        title: Units and everyday exposure
+        body:
+          - "Activity, the rate of decay, is measured in becquerels (one decay per second) or in the older unit, curies. Absorbed dose, the energy deposited in material, is measured in grays. Effective dose, which accounts for the type of radiation and the sensitivity of different organs, is measured in sieverts or in rem in older U.S. usage. One sievert equals 100 rem."
+          - "Everyone is exposed to natural background radiation from cosmic rays, from radioactive elements in rocks and soil, from potassium-40 and carbon-14 inside our own bodies and, most significantly, from radon gas that can accumulate indoors. Background levels vary with geology and altitude."
+          - "According to the National Council on Radiation Protection and Measurements (NCRP Report 160), the average person in the United States receives an effective dose of about 6.2 millisieverts per year. Roughly half of that comes from natural sources, mainly radon, and roughly half from medical procedures such as CT scans and nuclear medicine. Nuclear power contributes only a tiny fraction."
+          - "These numbers give context, not a verdict. Regulators set dose limits well below levels where harmful effects have been observed and require that doses be kept as low as reasonably achievable. The radiation protection course explains how limits and the ALARA principle work in practice."
+        key_terms:
+          - {term: Becquerel (Bq), definition: "The SI unit of radioactivity, equal to one decay per second."}
+          - {term: Sievert (Sv), definition: "The SI unit of effective dose, reflecting potential biological effect; 1 Sv equals 100 rem."}
+          - {term: Background radiation, definition: "Radiation from natural sources such as cosmic rays, soil, radon and the human body."}
+        see_also: [/radiation-protection/natural-background-radiation, /radiation-protection/radon, /radiation-protection/radiation-units, /academy/radiation-protection-alara]
+    quiz:
+      - q: Which type of radiation is stopped by a sheet of paper?
+        options: ["Gamma rays", "Neutrons", "Alpha particles", "X-rays"]
+        answer: 2
+        explain: Alpha particles are heavy and stopped by paper or the outer layer of skin, though they matter if taken into the body.
+      - q: After three half-lives, what fraction of a radioactive sample remains?
+        options: ["One half", "One eighth", "One third", "One quarter"]
+        answer: 1
+        explain: Each half-life halves the amount, so after three half-lives one eighth remains.
+      - q: What is the approximate half-life of technetium-99m?
+        options: ["About 6 hours", "About 8 days", "About 30 years", "About 110 minutes"]
+        answer: 0
+        explain: Technetium-99m has a half-life of about 6 hours, which suits diagnostic imaging.
+      - q: According to NCRP Report 160, what is the average annual effective dose to a person in the United States?
+        options: ["About 0.01 mSv", "About 50 mSv", "About 1,000 mSv", "About 6.2 mSv"]
+        answer: 3
+        explain: NCRP Report 160 estimates about 6.2 mSv per year, roughly half natural and half medical.
+      - q: Which is the largest single natural source of radiation dose for most people in the United States?
+        options: ["Nuclear power plants", "Radon gas", "Smoke detectors", "Mobile phones"]
+        answer: 1
+        explain: Radon is the largest natural contributor; mobile phones emit non-ionizing radiation.
+
+  - slug: the-nuclear-fuel-cycle
+    name: The nuclear fuel cycle
+    category: Beginner
+    level: beginner
+    summary: Follow uranium from the ground to the reactor and on to storage and disposal, and learn why each stage matters for energy security, safety and policy.
+    details:
+      objectives:
+        - Name the stages of the nuclear fuel cycle in order and describe what happens at each
+        - Distinguish the front end, the reactor stage and the back end of the cycle
+        - Explain the difference between natural uranium, low-enriched uranium and HALEU at a definitional level
+        - Describe why fuel supply security has become a policy issue
+      further_reading: [doe-ne, nrc-materials, world-nuclear-association, iaea, gao]
+    sources: [doe-ne, nrc-materials, nrc-waste, world-nuclear-association, iaea]
+    last_verified: 2026-12-20
+    modules:
+      - slug: the-front-end
+        title: The front end, from ore to fuel
+        body:
+          - "The fuel cycle begins with uranium mining. Uranium is extracted either by conventional mining followed by milling, which crushes the ore and chemically separates the uranium, or by in-situ recovery, which circulates a solution through underground ore to dissolve uranium and pump it to the surface. Both produce uranium ore concentrate, often called yellowcake."
+          - "Natural uranium is mostly uranium-238, with only about 0.7 percent uranium-235, the isotope that fissions most readily with slow neutrons. Light-water reactors need a higher proportion of uranium-235. To prepare for that, the concentrate is first converted into uranium hexafluoride, a compound that becomes a gas at modest temperatures and is suitable for enrichment."
+          - "Enrichment increases the proportion of uranium-235. Commercial reactor fuel is low-enriched uranium, defined as less than 20 percent uranium-235, and today's light-water reactor fuel is typically enriched to about 5 percent or less. Many advanced reactor designs plan to use high-assay low-enriched uranium (HALEU), which falls between 5 and 20 percent. Enrichment plants are tightly regulated and safeguarded."
+          - "At a fuel fabrication plant the enriched uranium is converted to uranium dioxide powder, pressed into pellets, baked into a hard ceramic and loaded into cladding tubes, which are assembled into fuel assemblies. Quality control at this stage is strict because the fuel and cladding form the first barriers against release of radioactive material."
+        key_terms:
+          - {term: Uranium ore concentrate, definition: "A uranium oxide powder, often called yellowcake, produced by milling or in-situ recovery."}
+          - {term: Uranium hexafluoride, definition: "A uranium compound used in conversion and enrichment because it is easily turned into a gas."}
+          - {term: Low-enriched uranium, definition: "Uranium with less than 20 percent uranium-235; commercial reactor fuel is typically about 5 percent or less."}
+          - {term: HALEU, definition: "High-assay low-enriched uranium, enriched to between 5 and 20 percent uranium-235."}
+        see_also: [/fuel-cycle, /fuel-cycle/mining-and-milling, /fuel-cycle/conversion, /fuel-cycle/enrichment, /fuel-cycle/fuel-fabrication, /materials/haleu]
+      - slug: in-the-reactor
+        title: In the reactor
+        body:
+          - "Fuel assemblies typically spend several years in a power reactor, with a fraction of the core replaced at each refueling outage. During this time, uranium-235 fissions, some uranium-238 absorbs neutrons and becomes plutonium, and part of that plutonium also fissions and contributes energy. The fuel gradually accumulates fission products that absorb neutrons and reduce its usefulness."
+          - "When fuel can no longer efficiently sustain the chain reaction, it is removed as spent or used nuclear fuel. It is still physically the same assembly, but it is now highly radioactive and hot from decay heat. Most of its mass is still uranium, with a few percent fission products and a smaller amount of plutonium and other heavy elements."
+          - "Engineers track how much energy has been extracted from fuel, a quantity called burnup. Higher burnup means more energy from the same fuel, and the industry has steadily increased burnup over decades, with regulators reviewing the effects on fuel performance, storage and transport. Accident-tolerant fuels are being developed to perform better under accident conditions."
+        key_terms:
+          - {term: Spent nuclear fuel, definition: "Fuel removed from a reactor after use; highly radioactive and thermally hot."}
+          - {term: Fission product, definition: "An atom formed when a heavy nucleus splits; many are radioactive."}
+          - {term: Burnup, definition: "A measure of how much energy has been extracted from a quantity of nuclear fuel."}
+        see_also: [/fuel-cycle/irradiation, /emerging-tech/accident-tolerant-fuel, /waste/spent-nuclear-fuel]
+      - slug: the-back-end-and-supply-security
+        title: The back end and supply security
+        body:
+          - "After removal, spent fuel is placed in a water-filled pool at the reactor site. The water cools the fuel and shields workers from radiation. After several years, when decay heat has dropped, fuel can be moved into dry storage casks, sealed steel containers surrounded by concrete or steel shielding, which cool passively by natural air flow."
+          - "Two broad strategies exist for the back end. In an open or once-through cycle, used in the United States, spent fuel is treated as waste and destined for a deep geologic repository. In a closed cycle, used in some other countries, spent fuel is reprocessed to recover uranium and plutonium for new fuel. Reprocessing raises cost, waste and nonproliferation questions that remain a matter of policy debate."
+          - "Every stage of the cycle depends on a small number of specialized suppliers worldwide, and transport links them together. In recent years the United States has paid particular attention to conversion, enrichment and HALEU supply. A 2024 law banned imports of Russian low-enriched uranium, with waivers possible for a transition period, and federal programs aim to expand domestic capacity."
+        key_terms:
+          - {term: Dry cask storage, definition: "Storage of spent fuel in sealed, shielded casks that cool by natural air circulation."}
+          - {term: Once-through cycle, definition: "A fuel cycle in which spent fuel is not reprocessed and is ultimately disposed of as waste."}
+          - {term: Reprocessing, definition: "Chemical separation of usable uranium and plutonium from spent fuel; not done commercially in the United States."}
+        see_also: [/fuel-cycle/wet-storage, /fuel-cycle/dry-storage, /fuel-cycle/reprocessing, /regulations/russian-uranium-import-ban, /resilience/fuel-supply-security]
+    quiz:
+      - q: What is the approximate proportion of uranium-235 in natural uranium?
+        options: ["About 0.7 percent", "About 5 percent", "About 20 percent", "About 90 percent"]
+        answer: 0
+        explain: Natural uranium is about 0.7 percent uranium-235; the rest is almost entirely uranium-238.
+      - q: Why is uranium converted to uranium hexafluoride before enrichment?
+        options: ["It is less radioactive", "It becomes a gas at modest temperatures, suitable for enrichment", "It is the final fuel form", "It removes uranium-235"]
+        answer: 1
+        explain: Uranium hexafluoride is used because it can be handled as a gas in the enrichment process.
+      - q: How is HALEU defined?
+        options: ["Natural uranium", "Uranium above 90 percent uranium-235", "Uranium enriched to between 5 and 20 percent uranium-235", "Depleted uranium"]
+        answer: 2
+        explain: HALEU is high-assay low-enriched uranium, between 5 and 20 percent uranium-235.
+      - q: Which back-end strategy does the United States currently follow?
+        options: ["Commercial reprocessing of all fuel", "Disposal at sea", "Burning spent fuel in coal plants", "A once-through cycle with storage pending geologic disposal"]
+        answer: 3
+        explain: The United States uses a once-through cycle; spent fuel is stored pending a permanent repository.
+      - q: Why is spent fuel first stored in pools?
+        options: ["Water cools it and shields radiation while decay heat is high", "Pools are cheaper than air", "Water makes it non-radioactive", "Pools are the permanent disposal option"]
+        answer: 0
+        explain: Pools remove decay heat and provide shielding until the fuel can move to dry casks.
+
+  - slug: nuclear-medicine-fundamentals
+    name: Nuclear medicine fundamentals
+    category: Beginner
+    level: beginner
+    summary: How radioactive drugs help diagnose and treat disease, the key medical isotopes and their half-lives, and how the isotope supply chain and regulation keep patients safe.
+    details:
+      objectives:
+        - Explain how radiopharmaceuticals are used in diagnostic imaging and therapy
+        - Describe the roles of technetium-99m, fluorine-18, iodine-131 and newer therapeutic isotopes
+        - Explain why the medical isotope supply chain is fragile and how it has been strengthened
+        - Identify the agencies that regulate medical uses of radioactive materials
+      further_reading: [snmmi, nrc-materials, iaea, oecd-nea, ncrp]
+    sources: [snmmi, nrc-materials, iaea-livechart, oecd-nea, ncrp]
+    last_verified: 2026-12-20
+    modules:
+      - slug: how-nuclear-medicine-works
+        title: How nuclear medicine works
+        body:
+          - "Nuclear medicine uses small amounts of radioactive material attached to carrier molecules, together called radiopharmaceuticals. The carrier is chosen because the body takes it up in a particular organ or process, such as bone growth, heart blood flow or tumor metabolism. The radioactive label lets doctors see where the drug goes or deliver radiation precisely where it is needed."
+          - "Most nuclear medicine imaging shows how organs function rather than only how they look. A gamma camera or SPECT scanner detects gamma rays emitted from inside the body. A PET scanner detects pairs of gamma rays produced when positrons from the tracer meet electrons. Combining these images with CT or MRI shows function and anatomy together."
+          - "Therapy uses radionuclides that deposit their energy over very short distances, typically beta or alpha emitters. When attached to a molecule that targets cancer cells or a specific tissue, they can deliver a high dose to the target while limiting dose to surrounding healthy tissue. The idea of pairing a diagnostic image with a matching therapy is called theranostics."
+        key_terms:
+          - {term: Radiopharmaceutical, definition: "A drug containing a radioactive atom, used for diagnosis or therapy."}
+          - {term: SPECT, definition: "Single-photon emission computed tomography, a 3D imaging method that detects gamma rays from a tracer."}
+          - {term: PET, definition: "Positron emission tomography, imaging that detects paired gamma rays from positron-emitting tracers."}
+          - {term: Theranostics, definition: "Using matched diagnostic and therapeutic radiopharmaceuticals that target the same biology."}
+        see_also: [/medicine, /applications/pet-imaging, /applications/spect-imaging, /technology/medical-imaging-systems]
+      - slug: key-medical-isotopes
+        title: Key medical isotopes
+        body:
+          - "Technetium-99m is the most widely used diagnostic isotope, used in tens of millions of procedures worldwide each year for bone, heart, kidney and other scans. Its half-life of about 6 hours and its clean gamma emission make it ideal for imaging. Hospitals obtain it from generators containing its parent, molybdenum-99, which has a half-life of about 66 hours."
+          - "Fluorine-18, with a half-life of about 110 minutes, is the most common PET isotope. It is made in cyclotrons and attached to a sugar-like molecule that accumulates in tissues using a lot of glucose, which helps detect and stage many cancers. Its short half-life means it must be produced near where it is used and delivered within hours."
+          - "Iodine-131, with a half-life of about 8 days, has been used for decades to treat overactive thyroid and thyroid cancer, because the thyroid naturally concentrates iodine. Newer targeted therapies use isotopes such as lutetium-177 attached to molecules that bind to certain prostate and neuroendocrine tumors, and alpha emitters such as radium-223 for cancer that has spread to bone."
+        key_terms:
+          - {term: Technetium generator, definition: "A shielded device containing molybdenum-99 from which technetium-99m is drawn off as needed."}
+          - {term: Cyclotron, definition: "A particle accelerator used to produce short-lived isotopes such as fluorine-18."}
+          - {term: Radioligand therapy, definition: "Treatment using a radioactive atom attached to a molecule that binds to specific cells."}
+        see_also: [/isotopes/tc-99m, /isotopes/mo-99, /isotopes/f-18, /isotopes/i-131, /isotopes/lu-177, /applications/radioligand-therapy]
+      - slug: supply-chain-and-regulation
+        title: Supply chain and regulation
+        body:
+          - "Because molybdenum-99 decays in days, it cannot be stockpiled. It has historically been produced by irradiating targets in a small number of research reactors worldwide, then processed and shipped quickly to generator manufacturers. When two major producing reactors were offline at the same time in 2009 and 2010, many hospitals faced shortages and had to postpone or substitute procedures."
+          - "That experience led to international efforts, coordinated in part through the OECD Nuclear Energy Agency, to improve supply reliability, encourage full-cost pricing, maintain reserve capacity and convert production away from highly enriched uranium targets. In the United States, new domestic production approaches have been developed to reduce reliance on a few foreign sources."
+          - "Medical uses are regulated by several agencies. The Food and Drug Administration approves radiopharmaceuticals as drugs. The NRC, or an Agreement State, licenses the possession and medical use of radioactive material under rules such as 10 CFR Part 35, which covers training, dose records and safety procedures. Professional societies such as SNMMI publish practice guidelines."
+          - "Patient safety rests on justification and optimization. Each procedure should be justified by its expected benefit, and the activity administered should be the least needed for a good result. Staff follow radiation protection practices, and patients receive instructions after certain therapies to limit dose to family members."
+        key_terms:
+          - {term: Agreement State, definition: "A state that has signed an agreement with the NRC to regulate certain radioactive materials within its borders."}
+          - {term: 10 CFR Part 35, definition: "The NRC regulation governing the medical use of byproduct material."}
+          - {term: Justification, definition: "The principle that a radiation exposure should do more good than harm."}
+        see_also: [/regulations/10-cfr-35, /resilience/isotope-supply-resilience, /incidents/mo-99-shortage-2009, /radiation-protection/medical-exposure-justification]
+    quiz:
+      - q: What is a radiopharmaceutical?
+        options: ["A drug containing a radioactive atom used for diagnosis or therapy", "A machine that produces X-rays", "A shielding material", "A type of reactor fuel"]
+        answer: 0
+        explain: Radiopharmaceuticals pair a radioactive atom with a carrier molecule that targets a tissue or process.
+      - q: Which isotope is the most widely used in diagnostic nuclear medicine?
+        options: ["Cobalt-60", "Uranium-235", "Technetium-99m", "Cesium-137"]
+        answer: 2
+        explain: Technetium-99m is used in tens of millions of procedures worldwide each year.
+      - q: Why must fluorine-18 be produced relatively near where it is used?
+        options: ["It is too heavy to ship", "Its half-life is about 110 minutes", "It is illegal to transport", "It only works at night"]
+        answer: 1
+        explain: Fluorine-18's short half-life means it must be delivered within hours of production.
+      - q: Which agency approves radiopharmaceuticals as drugs in the United States?
+        options: ["The Department of Energy", "The Environmental Protection Agency", "The Energy Information Administration", "The Food and Drug Administration"]
+        answer: 3
+        explain: The FDA approves radiopharmaceuticals; the NRC or Agreement States license the radioactive material and its medical use.
+      - q: Why did the 2009 to 2010 period matter for medical isotopes?
+        options: ["Two major producing reactors were offline at once, causing shortages", "Technetium-99m was banned", "A new isotope replaced all others", "Hospitals stopped using imaging"]
+        answer: 0
+        explain: Simultaneous reactor outages caused molybdenum-99 shortages and prompted supply reforms.
+
+  - slug: industrial-and-research-uses
+    name: Industrial and research uses
+    category: Beginner
+    level: beginner
+    summary: How radioactive sources and radiation serve industry, agriculture, space exploration and science, and how these uses are kept safe and secure.
+    details:
+      objectives:
+        - Describe major industrial uses of radiation such as radiography, gauging and sterilization
+        - Explain how research reactors and accelerators support science and isotope production
+        - Recognize energy and space applications such as radioisotope power systems
+        - Explain the basic safety and security expectations for radioactive sources
+      further_reading: [nrc-materials, iaea, doe-ne, epa-radtown, iaea-nuclear-security-series]
+    sources: [nrc-materials, iaea, doe-ne, epa-radtown]
+    last_verified: 2026-12-20
+    modules:
+      - slug: radiation-in-industry
+        title: Radiation in industry
+        body:
+          - "Industrial radiography uses gamma sources such as iridium-192 or X-ray machines to look inside welds, castings and pipes, much as a medical X-ray looks inside the body. It helps verify the integrity of pipelines, pressure vessels, bridges and aircraft parts without cutting them open. Radiographers work under strict licensing, training and dosimetry requirements."
+          - "Nuclear gauges use small sealed sources to measure the density, thickness or fill level of materials. Road builders use portable gauges to check soil compaction, and factories use fixed gauges to control the thickness of paper, plastic film and metal sheet. Well-logging tools lowered into boreholes help geologists understand rock formations."
+          - "Large irradiation facilities expose products to intense gamma radiation from cobalt-60 or to electron beams and X-rays. This sterilizes a large share of single-use medical devices, such as syringes and gloves, without heat or chemicals and without making the products radioactive. Similar techniques are used to irradiate some foods to reduce pathogens and to sterilize insects for pest control."
+          - "Some consumer products contain tiny amounts of radioactive material. Many home smoke detectors use americium-241 to detect smoke particles, and some exit signs and watch dials glow using tritium. These products are designed and licensed so that the dose to users is negligible."
+        key_terms:
+          - {term: Industrial radiography, definition: "Inspection of materials using gamma rays or X-rays to reveal internal flaws."}
+          - {term: Sealed source, definition: "Radioactive material permanently encased in a capsule designed to prevent leakage."}
+          - {term: Irradiation, definition: "Exposing a product to radiation, for example to sterilize it; it does not make the product radioactive."}
+        see_also: [/industrial, /applications/industrial-radiography, /applications/nuclear-gauges, /applications/medical-device-sterilization, /applications/smoke-detectors]
+      - slug: radiation-in-science
+        title: Radiation in science
+        body:
+          - "Research reactors and spallation sources produce beams of neutrons that scientists use to study the structure of materials, from battery electrodes to proteins. Because neutrons interact with atomic nuclei rather than electrons, they reveal details, such as the positions of light atoms like hydrogen, that X-rays can miss."
+          - "Neutron activation analysis makes trace elements in a sample briefly radioactive, so their characteristic gamma rays can be measured. It is used in geology, archaeology, environmental science and forensics. Research reactors also test how fuels and materials behave under irradiation, information that supports both existing plants and advanced reactor development."
+          - "Natural radioactivity is a scientific clock. Radiocarbon dating measures carbon-14, which has a half-life of about 5,700 years, to date once-living material up to roughly 50,000 years old. Environmental scientists use radioactive and stable isotopes as tracers to follow water, sediment and pollutants through ecosystems."
+        key_terms:
+          - {term: Neutron scattering, definition: "A technique that bounces neutrons off a sample to reveal its atomic structure and motion."}
+          - {term: Neutron activation analysis, definition: "Measuring elements in a sample by making them briefly radioactive with neutrons."}
+          - {term: Tracer, definition: "A detectable substance, often isotopic, used to follow a process or pathway."}
+        see_also: [/science, /applications/neutron-scattering, /applications/neutron-activation-analysis, /applications/radiocarbon-dating, /reactors/research-pool-reactor]
+      - slug: energy-space-and-source-security
+        title: Energy, space and source security
+        body:
+          - "Radioisotope power systems convert the decay heat of plutonium-238 into electricity. They have powered spacecraft for decades, including missions to the outer planets and rovers on Mars, where sunlight is too weak or unreliable for solar panels. Researchers also study nuclear reactors as a source of process heat for industry and hydrogen production."
+          - "Sealed sources are safe when properly controlled but can cause serious harm if lost, stolen or abandoned. The 1987 Goiânia accident in Brazil, in which a medical teletherapy source was left in an abandoned clinic and later opened, caused deaths and widespread contamination. The IAEA's report on the accident became a foundation for international source safety and security practices."
+          - "U.S. rules require licensees to track and secure higher-activity sources. NRC regulations in 10 CFR Part 37 set security requirements for the most significant categories of radioactive material, including access controls, background checks and coordination with local law enforcement. The IAEA Code of Conduct promotes similar practices worldwide, along with programs to recover disused sources."
+        key_terms:
+          - {term: Radioisotope power system, definition: "A device that turns heat from radioactive decay into electricity, often used in spacecraft."}
+          - {term: Orphan source, definition: "A radioactive source that is outside regulatory control because it was lost, abandoned or stolen."}
+          - {term: 10 CFR Part 37, definition: "The NRC regulation on physical protection of category 1 and category 2 quantities of radioactive material."}
+        see_also: [/applications/radioisotope-power-systems, /isotopes/pu-238, /incidents/goiania-1987, /regulations/10-cfr-37, /physical-security/radioactive-source-security]
+    quiz:
+      - q: What does industrial radiography do?
+        options: ["Generates electricity", "Inspects welds and castings for internal flaws using radiation", "Produces medical isotopes", "Sterilizes food"]
+        answer: 1
+        explain: Radiography uses gamma rays or X-rays to see inside objects without damaging them.
+      - q: Does sterilizing medical devices with gamma radiation make them radioactive?
+        options: ["Yes, permanently", "Yes, for a few days", "No", "Only if they are plastic"]
+        answer: 2
+        explain: Gamma irradiation sterilizes products without making them radioactive.
+      - q: Why are neutrons useful for studying materials?
+        options: ["They interact with nuclei and can reveal light atoms such as hydrogen", "They are visible to the eye", "They heat samples evenly", "They are cheaper than light"]
+        answer: 0
+        explain: Neutrons interact with nuclei, revealing details that X-rays may miss.
+      - q: Which isotope powers radioisotope power systems on spacecraft?
+        options: ["Technetium-99m", "Iodine-131", "Cobalt-60", "Plutonium-238"]
+        answer: 3
+        explain: Plutonium-238's decay heat is converted to electricity in radioisotope power systems.
+      - q: What key lesson came from the 1987 Goiânia accident?
+        options: ["Sources must be tracked and secured throughout their life, including when disused", "Smoke detectors are dangerous", "Reactors need taller cooling towers", "Medical isotopes should be stockpiled"]
+        answer: 0
+        explain: An abandoned teletherapy source caused deaths and contamination, shaping source safety and security practice.
+
+  # ------------------------------------------------------------------ INTERMEDIATE
+  - slug: radioactive-waste-management
+    name: Radioactive waste management
+    category: Intermediate
+    level: intermediate
+    summary: How radioactive waste is classified, stored and disposed of in the United States and internationally, and the policy history behind the search for a permanent repository.
+    details:
+      objectives:
+        - Explain the main U.S. waste classes and how they differ from the IAEA classification
+        - Describe how spent fuel is stored today in pools and dry casks
+        - Summarize the Nuclear Waste Policy Act of 1982 and the current state of U.S. disposal policy
+        - Explain how low-level waste is managed through compacts and licensed disposal facilities
+      further_reading: [nrc-waste, doe-em, nwtrb, iaea-safety-standards, gao, oecd-nea]
+    sources: [nrc-waste, doe-em, nwtrb, iaea-safety-standards, gao]
+    last_verified: 2026-12-20
+    modules:
+      - slug: classifying-waste
+        title: Classifying radioactive waste
+        body:
+          - "Radioactive waste is classified mainly by how radioactive it is, how much heat it produces and how long it remains hazardous. In the United States, classification also depends on where the waste came from, a legacy of how the laws were written. The main categories are spent nuclear fuel, high-level waste, transuranic waste, low-level waste and uranium mill tailings."
+          - "High-level waste is the highly radioactive material from reprocessing spent fuel, mostly from past defense programs. Transuranic waste contains elements heavier than uranium, such as plutonium, above defined concentrations, and comes mainly from defense activities. Commercial spent fuel is not reprocessed in the United States but is managed with similar long-term isolation in mind."
+          - "Low-level waste is a broad category defined largely by exclusion. It includes contaminated clothing, tools, filters, resins and some medical and research waste. NRC rules in 10 CFR Part 61 divide it into Class A, B and C by concentration of certain radionuclides, with Class A the least hazardous. Waste exceeding Class C limits is called greater-than-Class-C waste."
+          - "The IAEA uses a different scheme based on activity and half-life, ranging from exempt and very short-lived waste through very low, low and intermediate-level waste to high-level waste, each matched with a suitable disposal approach. Comparing the two systems helps when reading international statistics."
+        key_terms:
+          - {term: High-level waste, definition: "Highly radioactive material from reprocessing spent fuel, requiring deep geologic disposal."}
+          - {term: Transuranic waste, definition: "Waste contaminated with elements heavier than uranium above defined concentrations."}
+          - {term: Low-level waste, definition: "Radioactive waste not classified as high-level, transuranic or spent fuel, divided into Classes A, B and C."}
+        see_also: [/waste, /waste/high-level-waste, /waste/transuranic-waste, /waste/class-a-llw, /waste/iaea-waste-classes]
+      - slug: storing-spent-fuel
+        title: Storing spent fuel today
+        body:
+          - "Commercial spent fuel is stored at or near the reactors that used it. Fresh from the core, it goes into steel-lined concrete pools where water removes decay heat and shields radiation. As pools filled over the decades, utilities began moving older, cooler fuel into dry casks at independent spent fuel storage installations licensed under 10 CFR Part 72."
+          - "Dry casks are designed to contain the fuel, shield radiation and remove heat passively, without pumps or power. The NRC and the Nuclear Waste Technical Review Board have studied how casks and fuel age over long storage periods, and licensees run aging management programs when storage licenses are renewed."
+          - "Storage was never meant to be the final answer. The NRC has concluded that spent fuel can be stored safely for extended periods, but most experts and policymakers agree that permanent disposal is still needed. Proposals for consolidated interim storage away from reactor sites have been the subject of licensing actions, court cases and debate about consent."
+        key_terms:
+          - {term: Spent fuel pool, definition: "A deep, water-filled, steel-lined concrete basin used to cool and shield recently discharged fuel."}
+          - {term: Independent spent fuel storage installation, definition: "A licensed facility for dry storage of spent fuel, often at a reactor site."}
+          - {term: Consolidated interim storage, definition: "Centralized storage of spent fuel from multiple sites pending permanent disposal."}
+        see_also: [/waste/spent-nuclear-fuel, /fuel-cycle/dry-storage, /regulations/10-cfr-72, /waste-governance/interim-storage-policy]
+      - slug: disposal-policy-and-governance
+        title: Disposal policy and governance
+        body:
+          - "The scientific consensus for long-lived, high-activity waste is deep geologic disposal: placing waste in engineered packages hundreds of meters underground in a stable rock formation, so that natural and engineered barriers together isolate it for many thousands of years. Finland and Sweden have made the most progress toward operating such repositories for spent fuel."
+          - "The Nuclear Waste Policy Act of 1982 made the federal government responsible for disposing of commercial spent fuel and high-level waste, created a fee-funded Nuclear Waste Fund and set out a siting process. Amendments in 1987 focused characterization on a single site in Nevada. Licensing of that project stalled around 2010, and the United States still has no operating repository for spent fuel."
+          - "The Department of Energy has since pursued a consent-based siting approach, which seeks willing host communities through engagement, information and partnership. Separately, the Waste Isolation Pilot Plant has disposed of defense transuranic waste in deep salt since 1999, showing that geologic disposal can operate in the United States, and offering lessons after a 2014 radiological release that led to a multi-year shutdown."
+          - "Low-level waste follows a different path. The Low-Level Radioactive Waste Policy Act made states responsible for disposal of most commercial low-level waste and encouraged them to form regional compacts. A small number of licensed near-surface disposal facilities receive this waste, with requirements matched to each class."
+        key_terms:
+          - {term: Deep geologic repository, definition: "A disposal facility deep underground that uses natural and engineered barriers to isolate long-lived waste."}
+          - {term: Nuclear Waste Policy Act, definition: "The 1982 law establishing federal responsibility and a framework for disposal of spent fuel and high-level waste."}
+          - {term: Consent-based siting, definition: "An approach that seeks informed, willing host communities for waste facilities."}
+          - {term: Low-level waste compact, definition: "An agreement among states to manage low-level waste disposal regionally."}
+        see_also: [/regulations/nwpa, /waste-governance, /waste-governance/consent-based-siting, /waste-governance/deep-geologic-repository-concept, /incidents/wipp-2014, /waste-governance/llw-compacts]
+    quiz:
+      - q: Under 10 CFR Part 61, which class of low-level waste is the least hazardous?
+        options: ["Class A", "Class B", "Class C", "Greater-than-Class-C"]
+        answer: 0
+        explain: Class A has the lowest concentrations of the radionuclides that define the classes.
+      - q: How is dry cask storage cooled?
+        options: ["By pumped seawater", "By refrigeration units", "Passively by natural air circulation", "By liquid nitrogen"]
+        answer: 2
+        explain: Dry casks remove decay heat passively without pumps or power.
+      - q: What did the Nuclear Waste Policy Act of 1982 establish?
+        options: ["Commercial reprocessing", "Federal responsibility for disposal and a fee-funded Nuclear Waste Fund", "A ban on nuclear power", "State ownership of reactors"]
+        answer: 1
+        explain: The NWPA made disposal a federal responsibility funded by fees on nuclear electricity.
+      - q: Which countries have made the most progress toward operating spent fuel repositories?
+        options: ["Brazil and Argentina", "Australia and New Zealand", "Canada and Mexico", "Finland and Sweden"]
+        answer: 3
+        explain: Finland and Sweden have advanced furthest toward operating deep geologic repositories for spent fuel.
+      - q: What is consent-based siting?
+        options: ["Seeking informed, willing host communities for waste facilities", "Siting by federal order alone", "Choosing the cheapest site", "Siting only on military land"]
+        answer: 0
+        explain: Consent-based siting emphasizes engagement and partnership with willing communities.
+
+  - slug: nuclear-safety-principles
+    name: Nuclear safety principles
+    category: Intermediate
+    level: intermediate
+    summary: The core ideas that keep reactors and other nuclear facilities safe, including fundamental safety functions, defense in depth, design principles, risk assessment and safety culture.
+    details:
+      objectives:
+        - State the fundamental safety functions and explain why each matters
+        - Explain defense in depth and its levels
+        - Describe design principles such as redundancy, diversity, independence and passive safety
+        - Explain how deterministic analysis, probabilistic risk assessment and safety culture work together
+      further_reading: [iaea-safety-standards, nrc-backgrounders, nrc-reactors, oecd-nea]
+    sources: [iaea-safety-standards, nrc-reactors, nrc-backgrounders, nrc-glossary]
+    last_verified: 2026-12-20
+    modules:
+      - slug: fundamental-safety-functions
+        title: Fundamental safety functions
+        body:
+          - "The IAEA's Fundamental Safety Principles set out the overall goal: to protect people and the environment from harmful effects of ionizing radiation. For a reactor, that goal translates into three fundamental safety functions that must be achieved at all times: control the reactivity of the core, cool the fuel and confine radioactive material."
+          - "Controlling reactivity means keeping the chain reaction under control and being able to shut it down reliably. Cooling the fuel means removing heat during operation and removing decay heat after shutdown, for as long as needed. Confining radioactive material means keeping it inside the fuel, the cladding, the reactor coolant system and containment."
+          - "These functions connect directly to the lessons of past accidents. At Three Mile Island cooling was lost through a combination of equipment failure and operator misunderstanding. At Fukushima Daiichi, flooding disabled power needed for cooling. Designs, procedures and training aim to make sure each function can be maintained through many different failure combinations."
+        key_terms:
+          - {term: Fundamental safety functions, definition: "Control of reactivity, cooling of fuel and confinement of radioactive material."}
+          - {term: Reactivity, definition: "A measure of how far a reactor is from a steady chain reaction."}
+          - {term: Confinement, definition: "Keeping radioactive material within its intended barriers."}
+        see_also: [/safety/fundamental-safety-functions, /regulations/iaea-sf-1, /safety/decay-heat-removal]
+      - slug: defense-in-depth-and-design
+        title: Defense in depth and design principles
+        body:
+          - "Defense in depth means providing several independent layers of protection so that if one fails, others still work. The IAEA describes five levels: preventing abnormal operation and failures; detecting and controlling deviations; controlling design-basis accidents with safety systems; managing severe accidents to limit their progression; and mitigating the consequences of any significant release through emergency response."
+          - "Physical barriers mirror these levels: the ceramic fuel pellet, the cladding, the reactor coolant pressure boundary and the containment. Each is designed with margin, and each is monitored. A strong program never relies on a single barrier or a single layer of protection."
+          - "Safety systems apply redundancy, providing more than one train of equipment for the same task; diversity, using different technologies so that a common flaw does not disable all of them; and independence, keeping trains physically and electrically separated. The single-failure criterion requires that safety functions still work if any one active component fails."
+          - "Passive safety features rely on natural forces such as gravity, natural circulation and stored energy instead of pumps and operator action. Many newer designs use passive cooling to remove decay heat for extended periods without power, reducing reliance on emergency diesel generators."
+        key_terms:
+          - {term: Defense in depth, definition: "Multiple independent layers of protection, so that no single failure leads to harm."}
+          - {term: Redundancy, definition: "Providing more than one component or system to perform the same safety function."}
+          - {term: Single-failure criterion, definition: "A design requirement that safety functions are maintained despite any single active failure."}
+          - {term: Passive safety, definition: "Safety functions performed by natural forces without active components or power."}
+        see_also: [/safety/defense-in-depth, /safety/redundancy-diversity-independence, /safety/single-failure-criterion, /safety/passive-safety, /safety/containment-concept]
+      - slug: analysis-risk-and-culture
+        title: Analysis, risk and safety culture
+        body:
+          - "Deterministic safety analysis examines a defined set of design-basis events, such as a pipe break or loss of power, using conservative assumptions to show that safety limits are met. Probabilistic risk assessment (PRA) asks a broader question: what combinations of failures could lead to core damage or release, and how likely are they? Together they show both whether the design meets its requirements and where risk is concentrated."
+          - "The NRC uses risk insights in its Reactor Oversight Process, which combines inspections and performance indicators to judge plant performance in areas such as initiating events, mitigating systems, barrier integrity and emergency preparedness. Findings are rated by safety significance, and oversight increases when performance declines."
+          - "Technology alone does not guarantee safety. Safety culture describes the values and behaviors that put safety ahead of competing goals. Its elements include a questioning attitude, open reporting of problems without fear of blame, conservative decision making and leaders who model these behaviors. Weak safety culture contributed to events such as the Davis-Besse reactor head degradation found in 2002."
+          - "Operating experience programs collect lessons from events at one plant and share them across the industry and internationally. Corrective action programs make sure problems are identified, evaluated and fixed, and that their causes are addressed. These learning loops are among the most important reasons for the improved performance of nuclear plants over recent decades."
+        key_terms:
+          - {term: Probabilistic risk assessment, definition: "A systematic analysis of possible accident sequences and their likelihood and consequences."}
+          - {term: Reactor Oversight Process, definition: "The NRC's framework for inspecting and assessing reactor performance using risk-informed findings and indicators."}
+          - {term: Corrective action program, definition: "A licensee process to identify, evaluate and resolve problems and their causes."}
+        see_also: [/safety/probabilistic-risk-assessment, /safety/reactor-oversight-process, /safety/safety-culture, /safety/operating-experience, /incidents/davis-besse-head-2002]
+    quiz:
+      - q: Which is NOT one of the three fundamental safety functions?
+        options: ["Control reactivity", "Cool the fuel", "Confine radioactive material", "Maximize electricity output"]
+        answer: 3
+        explain: The three functions are controlling reactivity, cooling fuel and confining radioactive material.
+      - q: What does diversity mean in safety system design?
+        options: ["Using different technologies so one common flaw cannot disable all systems", "Hiring staff from different backgrounds", "Building reactors in different countries", "Using several identical pumps"]
+        answer: 0
+        explain: Diversity protects against common-cause failures by using different designs or principles.
+      - q: What does probabilistic risk assessment add to deterministic analysis?
+        options: ["It replaces all inspections", "It ignores equipment failures", "It identifies failure combinations and their likelihood", "It sets electricity prices"]
+        answer: 2
+        explain: PRA examines many accident sequences and how likely they are, showing where risk is concentrated.
+      - q: Which is an element of a healthy safety culture?
+        options: ["Hiding minor problems", "A questioning attitude and open reporting", "Production over safety", "Avoiding procedures"]
+        answer: 1
+        explain: A questioning attitude and willingness to report problems without fear are core safety culture traits.
+      - q: What do passive safety features rely on?
+        options: ["Operators acting quickly", "Natural forces such as gravity and natural circulation", "Diesel generators only", "Computer control only"]
+        answer: 1
+        explain: Passive features use natural forces rather than pumps, power or operator action.
+
+  - slug: radiation-protection-alara
+    name: Radiation protection and ALARA
+    category: Intermediate
+    level: intermediate
+    summary: How workers, patients and the public are protected from radiation through justification, optimization, dose limits, monitoring and the practical tools of time, distance and shielding.
+    details:
+      objectives:
+        - Explain the three principles of radiation protection, justification, optimization and dose limitation
+        - State the NRC annual dose limits for workers and members of the public
+        - Apply time, distance and shielding to reduce dose in practical situations
+        - Distinguish external exposure from contamination and describe how dose is monitored
+      further_reading: [icrp, ncrp, nrc-backgrounders, epa-radiation, iaea-safety-standards, unscear]
+    sources: [icrp, ncrp, nrc, epa-radiation, iaea-safety-standards]
+    last_verified: 2026-12-20
+    modules:
+      - slug: principles-and-limits
+        title: Principles and dose limits
+        body:
+          - "Modern radiation protection, developed by the International Commission on Radiological Protection (ICRP) and adopted in national rules, rests on three principles. Justification: any activity involving radiation should do more good than harm. Optimization: doses should be kept as low as reasonably achievable, economic and social factors being taken into account. Dose limitation: individual doses from planned activities should stay below set limits."
+          - "In the United States, NRC regulations in 10 CFR Part 20 limit occupational effective dose to 50 millisieverts (5 rem) per year and dose to members of the public from licensed operations to 1 millisievert (0.1 rem) per year. Additional limits apply to specific organs, the lens of the eye, the skin and extremities, and to declared pregnant workers. The ICRP recommends a lower occupational limit averaged over five years, and some countries have adopted it."
+          - "Dose limits are not a line between safe and dangerous. They are set well below doses at which harmful effects have been observed. For regulatory purposes, radiation protection assumes that risk rises in proportion to dose even at low doses, the linear no-threshold model. This cautious assumption is the reason optimization applies to all doses, not only those near the limits."
+          - "Medical exposure of patients is handled differently. There are no dose limits for patients, because the exposure is intended to benefit them. Instead, justification and optimization apply to each procedure, supported by reference levels that help facilities compare and improve their practices."
+        key_terms:
+          - {term: ALARA, definition: "As low as reasonably achievable; the principle of optimizing radiation protection."}
+          - {term: Dose limit, definition: "A regulatory ceiling on individual dose from planned activities, such as 50 mSv per year for U.S. workers."}
+          - {term: Linear no-threshold model, definition: "A cautious regulatory assumption that radiation risk is proportional to dose with no safe threshold."}
+        see_also: [/radiation-protection, /radiation-protection/dose-limits, /regulations/10-cfr-20, /radiation-protection/medical-exposure-justification]
+      - slug: time-distance-shielding
+        title: Time, distance and shielding
+        body:
+          - "Three simple tools reduce external dose. Time: the less time spent near a source, the lower the dose, so work is planned and rehearsed to be efficient. Distance: dose rate from a small source falls with the square of distance, so doubling distance cuts dose rate to roughly a quarter. Long-handled tools and remote handling put distance to work."
+          - "Shielding places material between people and the source. Dense materials such as lead, steel and concrete attenuate gamma rays, plastic stops beta particles and water or concrete slows and absorbs neutrons. Spent fuel pools, hot cells and medical syringe shields all apply the same idea at different scales."
+          - "ALARA programs at nuclear plants and hospitals combine these tools with planning. Before a high-dose task, teams review dose rates, plan routes, use temporary shielding, track collective dose and debrief afterward to capture lessons. Over the decades, such programs have greatly reduced average occupational doses at U.S. reactors."
+        key_terms:
+          - {term: Inverse square law, definition: "The principle that radiation intensity from a point source decreases with the square of distance."}
+          - {term: Collective dose, definition: "The sum of doses received by a group of people, used to plan and track ALARA performance."}
+          - {term: Hot cell, definition: "A heavily shielded enclosure for handling highly radioactive material remotely."}
+        see_also: [/radiation-protection/time-distance-shielding, /emerging-tech/robotics-remote-handling, /safety/human-performance]
+      - slug: contamination-and-monitoring
+        title: Contamination and monitoring
+        body:
+          - "Exposure and contamination are different. Exposure means radiation from a source reaches a person; when the source is removed the exposure stops. Contamination means radioactive material is where it should not be, on skin, clothing or surfaces, or taken inside the body by breathing, swallowing or through wounds, where it continues to give dose until it decays or is removed."
+          - "Contamination control relies on containing radioactive material, establishing controlled areas, using protective clothing, surveying people and equipment when they leave and keeping work areas clean. Internal dose is estimated from measurements such as whole-body counting or analysis of samples, combined with models of how materials move in the body."
+          - "Workers who may receive significant doses wear dosimeters, such as optically stimulated luminescence badges or electronic dosimeters with alarms, and their doses are recorded and reported. Fixed area monitors and portable survey instruments measure dose rates and airborne radioactivity, and environmental monitoring around facilities checks that releases remain within limits."
+        key_terms:
+          - {term: Contamination, definition: "Radioactive material in an unintended place, such as on surfaces or inside the body."}
+          - {term: Dosimeter, definition: "A device worn by a person to measure the radiation dose they receive."}
+          - {term: Controlled area, definition: "An area where access is limited to manage exposure to radiation and radioactive material."}
+        see_also: [/radiation-protection/contamination-control, /radiation-protection/dosimetry, /technology/dosimetry-systems, /technology/radiation-monitoring-systems]
+    quiz:
+      - q: What is the NRC annual occupational effective dose limit?
+        options: ["1 mSv (0.1 rem)", "6.2 mSv", "50 mSv (5 rem)", "1,000 mSv (100 rem)"]
+        answer: 2
+        explain: 10 CFR Part 20 limits occupational effective dose to 50 mSv (5 rem) per year.
+      - q: What is the NRC annual dose limit for members of the public from licensed operations?
+        options: ["1 mSv (0.1 rem)", "50 mSv (5 rem)", "20 mSv", "There is none"]
+        answer: 0
+        explain: The public dose limit from licensed operations is 1 mSv (0.1 rem) per year.
+      - q: If you double your distance from a small gamma source, the dose rate becomes roughly
+        options: ["double", "the same", "one half", "one quarter"]
+        answer: 3
+        explain: Under the inverse square law, doubling distance reduces dose rate to about one quarter.
+      - q: How does contamination differ from exposure?
+        options: ["They are identical", "Contamination is radioactive material in an unintended place that keeps giving dose until removed or decayed", "Exposure is always internal", "Contamination only affects machines"]
+        answer: 1
+        explain: Contamination persists where it lands or is taken in; exposure stops when the source is removed.
+      - q: Why are there no dose limits for patients?
+        options: ["The exposure is intended to benefit them, so justification and optimization apply instead", "Patients cannot be exposed", "Hospitals are exempt from rules", "Doses in medicine are always zero"]
+        answer: 0
+        explain: Medical exposure is managed through justification and optimization rather than fixed limits.
+
+  - slug: nuclear-regulatory-framework
+    name: The nuclear regulatory framework
+    category: Intermediate
+    level: intermediate
+    summary: Who regulates the civilian nuclear sector in the United States, the laws and regulations that shape it, how licensing and oversight work, and how international conventions and standards fit in.
+    details:
+      objectives:
+        - Describe the roles of the NRC, Agreement States, DOE, EPA, DOT and other agencies
+        - Identify the major laws, including the Atomic Energy Act and the Energy Reorganization Act
+        - Explain the main reactor licensing pathways under 10 CFR Parts 50, 52 and 53
+        - Describe how public participation and international instruments shape regulation
+      further_reading: [nrc, nrc-backgrounders, iaea-safety-standards, gao, oecd-nea]
+    sources: [nrc, nrc-backgrounders, nrc-reactors, iaea-safety-standards, gao]
+    last_verified: 2026-12-20
+    modules:
+      - slug: laws-and-agencies
+        title: Laws and agencies
+        body:
+          - "The Atomic Energy Act of 1954 opened civilian nuclear technology to private industry and established the basic framework for licensing nuclear materials and facilities. The Energy Reorganization Act of 1974 split the former Atomic Energy Commission, creating the Nuclear Regulatory Commission as an independent safety regulator and separating promotion of nuclear energy from its regulation."
+          - "The NRC is led by a commission of up to five members appointed by the President and confirmed by the Senate. It licenses and inspects commercial reactors, fuel cycle facilities, materials users and waste facilities. Under the Agreement State program, a majority of states have taken over regulation of most radioactive materials users within their borders, under standards compatible with the NRC's."
+          - "Other agencies share the field. The Department of Energy runs national laboratories, supports research and development and manages defense waste cleanup, largely under its own oversight. The Environmental Protection Agency sets generally applicable environmental radiation standards. The Department of Transportation and the NRC jointly regulate radioactive material shipments. CISA coordinates security and resilience across the sector as its Sector Risk Management Agency."
+        key_terms:
+          - {term: Atomic Energy Act, definition: "The 1954 law establishing the framework for civilian use and regulation of nuclear materials."}
+          - {term: Energy Reorganization Act, definition: "The 1974 law that created the NRC and separated nuclear regulation from promotion."}
+          - {term: Agreement State program, definition: "Arrangements under which states regulate certain radioactive materials in place of the NRC."}
+        see_also: [/regulations, /regulations/atomic-energy-act, /regulations/energy-reorganization-act, /organizations/nrc, /organizations/organization-of-agreement-states]
+      - slug: licensing-and-oversight
+        title: Licensing and oversight
+        body:
+          - "Most operating U.S. reactors were licensed under 10 CFR Part 50, a two-step process with a construction permit followed by an operating license. 10 CFR Part 52, adopted in 1989, added combined licenses, design certifications and early site permits, so that design and siting issues can be resolved before construction begins."
+          - "For advanced reactors, the NRC has been developing 10 CFR Part 53, a risk-informed, technology-inclusive framework that focuses on safety outcomes rather than prescriptive requirements written for light-water reactors. The ADVANCE Act of 2024 directed the NRC to modernize its processes and support efficient reviews of new technologies, and 2025 executive orders called for faster licensing timelines."
+          - "Licensing is only the start. The NRC's resident inspectors are stationed at each operating power plant, and regional and headquarters specialists conduct further inspections. The Reactor Oversight Process uses inspection findings and performance indicators to determine the level of oversight. Enforcement tools range from notices of violation to civil penalties and orders."
+          - "Licenses can be renewed. Reactor operating licenses are issued for an initial term of up to 40 years and can be renewed for 20-year periods after review of aging management and environmental impacts. Several plants have received subsequent license renewals that would allow operation for up to 80 years."
+        key_terms:
+          - {term: Combined license, definition: "A Part 52 license authorizing both construction and operation of a reactor."}
+          - {term: Design certification, definition: "An NRC rule approving a standard reactor design for use in future applications."}
+          - {term: Resident inspector, definition: "An NRC inspector stationed full time at an operating power plant."}
+        see_also: [/regulations/10-cfr-50, /regulations/10-cfr-52, /regulations/10-cfr-53, /regulations/advance-act-2024, /safety/reactor-oversight-process, /simulation]
+      - slug: participation-and-international
+        title: Public participation and international instruments
+        body:
+          - "Openness is one of the NRC's stated principles of good regulation. Rulemakings are published in the Federal Register for comment, many licensing actions offer opportunities to request a hearing, and environmental reviews under the National Environmental Policy Act include public meetings. Most agency documents are available through its public document system."
+          - "Some information is deliberately withheld. Safeguards information and certain security-related details are protected by law because their release could help someone cause harm. This Atlas follows the same boundary, describing how regulation works without discussing protected details of specific facilities."
+          - "Internationally, the IAEA develops safety standards and nuclear security guidance that many countries adopt in national law. Binding treaties include the Convention on Nuclear Safety, the Joint Convention on the Safety of Spent Fuel Management and on the Safety of Radioactive Waste Management, and the amended Convention on the Physical Protection of Nuclear Material. Parties report on their implementation and review one another's reports."
+        key_terms:
+          - {term: Safeguards information, definition: "A category of sensitive security information protected from public disclosure by U.S. law."}
+          - {term: Convention on Nuclear Safety, definition: "An international treaty committing parties to maintain high levels of safety at land-based civil nuclear power plants."}
+          - {term: Joint Convention, definition: "The international treaty on the safety of spent fuel and radioactive waste management."}
+        see_also: [/regulations/convention-nuclear-safety, /regulations/joint-convention, /regulations/cppnm-a, /organizations/iaea]
+    quiz:
+      - q: Which law created the NRC?
+        options: ["The Nuclear Waste Policy Act of 1982", "The Energy Reorganization Act of 1974", "The Clean Air Act", "The ADVANCE Act of 2024"]
+        answer: 1
+        explain: The Energy Reorganization Act of 1974 created the NRC and separated regulation from promotion.
+      - q: What is an Agreement State?
+        options: ["A state that owns a reactor", "A state that has banned nuclear power", "A state that regulates certain radioactive materials in place of the NRC", "A state that hosts a national laboratory"]
+        answer: 2
+        explain: Agreement States regulate most radioactive materials users within their borders under compatible standards.
+      - q: What does a Part 52 combined license authorize?
+        options: ["Both construction and operation of a reactor", "Only uranium mining", "Only spent fuel transport", "Only research"]
+        answer: 0
+        explain: A combined license resolves construction and operation in one license.
+      - q: For how long are reactor license renewals issued?
+        options: ["5 years", "10 years", "100 years", "20 years"]
+        answer: 3
+        explain: Renewals extend an operating license by 20-year periods after review.
+      - q: Why is some nuclear security information withheld from the public?
+        options: ["To hide safety violations", "Because its release could help someone cause harm", "Because it is too technical", "It is never withheld"]
+        answer: 1
+        explain: Safeguards information is protected by law because disclosure could aid malicious acts.
+
+  - slug: nuclear-cybersecurity-fundamentals
+    name: Nuclear cybersecurity fundamentals
+    category: Intermediate
+    level: intermediate
+    summary: Why digital systems matter for nuclear safety and security, how the NRC's cyber rule is structured, what threats the sector faces, and what public incidents teach defenders.
+    details:
+      objectives:
+        - Explain how operational technology at nuclear facilities differs from enterprise IT
+        - Describe the purpose and scope of 10 CFR 73.54 and related guidance at a high level
+        - Name major threat categories and the defensive principles that address them
+        - Draw defensive lessons from publicly documented incidents
+      further_reading: [nrc-cyber, nist-csf-2, nist-sp-800-82r3, iaea-nuclear-security-series, cisa-nuclear-sector]
+    sources: [nrc-cyber, nist-csf-2, nist-sp-800-82r3, cisa-nuclear-sector, iaea-nuclear-security-series]
+    last_verified: 2026-12-20
+    modules:
+      - slug: digital-systems-in-the-sector
+        title: Digital systems in the sector
+        body:
+          - "Nuclear facilities use two broad kinds of digital systems. Enterprise information technology handles email, business systems, document management and work planning. Operational technology monitors and controls physical processes: plant process computers, digital instrumentation and control, radiation monitors, security systems and the controllers that run pumps and valves. Hospitals and industrial licensees have their own operational technology, such as imaging systems and irradiator controls."
+          - "Many U.S. plants were designed with analog controls, and digital equipment has been introduced gradually through upgrades and replacements. Digital systems bring better diagnostics and fewer moving parts, but also new questions about software quality, common-cause failure and cybersecurity. Regulators review digital safety system upgrades carefully for these reasons."
+          - "Operational technology priorities differ from enterprise IT. Safety and availability come first, equipment may run for decades, changes require careful testing and some devices cannot be patched quickly or run standard security software. Defenders therefore emphasize architecture, segmentation, strict change control and monitoring rather than relying only on frequent updates."
+        key_terms:
+          - {term: Operational technology, definition: "Hardware and software that monitors or controls physical equipment and processes."}
+          - {term: Digital instrumentation and control, definition: "Computer-based systems that measure plant conditions and control equipment."}
+          - {term: Common-cause failure, definition: "A single cause, such as a software flaw, that disables multiple components at once."}
+        see_also: [/technology, /technology/digital-instrumentation-control, /technology/plant-process-computer, /technology/enterprise-it, /cyber]
+      - slug: the-nrc-cyber-rule
+        title: The NRC cyber rule and related guidance
+        body:
+          - "The NRC's cybersecurity rule for power reactors, 10 CFR 73.54, was issued in 2009. It requires licensees to protect digital computer and communication systems and networks associated with safety and important-to-safety functions, security functions, emergency preparedness functions including offsite communications, and support systems whose failure would affect those functions. These are often abbreviated as SSEP functions."
+          - "Each licensee must maintain an NRC-approved cybersecurity plan and program, identify the critical digital assets that support SSEP functions, apply defensive measures to them and maintain the program over time through monitoring, assessments, training and incident response. NRC Regulatory Guide 5.71 describes one acceptable approach, and the industry document NEI 08-09 offers a template that the NRC has accepted."
+          - "Separate NRC rules require licensees to report certain cyber incidents, and the NRC inspects cybersecurity programs as part of its oversight. Beyond the NRC, CISA provides threat information, assessments and voluntary guidance, and frameworks such as the NIST Cybersecurity Framework 2.0 and NIST SP 800-82 Revision 3 help organizations structure their programs."
+        key_terms:
+          - {term: 10 CFR 73.54, definition: "The NRC regulation requiring power reactor licensees to protect digital assets associated with safety, security and emergency preparedness functions."}
+          - {term: Critical digital asset, definition: "A digital device or system that performs or supports a safety, security or emergency preparedness function."}
+          - {term: Regulatory Guide 5.71, definition: "NRC guidance describing an acceptable approach to meeting the power reactor cybersecurity rule."}
+        see_also: [/regulations/10-cfr-73-54, /regulations/nrc-rg-5-71, /regulations/nei-08-09, /cyber-defense/critical-digital-asset-inventory, /regulations/nist-csf-2]
+      - slug: threats-and-lessons
+        title: Threats and public lessons
+        body:
+          - "The sector faces the same broad threats as other infrastructure: ransomware and phishing against business networks, compromised suppliers and counterfeit parts, malware carried on removable media, insiders who misuse access and sophisticated state-sponsored actors. Physical events such as storms and loss of offsite power can also disrupt digital systems. Defensive principles are similar across all of them: know your assets, limit connectivity, control changes, watch for anomalies and prepare to respond."
+          - "Public incidents provide concrete lessons. In 2003, the Slammer worm reached the business network at the Davis-Besse plant, which was shut down at the time, through a connection that bypassed its firewall, and made a safety parameter display unavailable for several hours. The lesson was that every network connection must be known and controlled, including those of contractors."
+          - "In 2006, operators at Browns Ferry Unit 3 manually shut down the reactor after recirculation pump controllers failed during excessive network traffic. In 2008, a software update on a business-network computer at Hatch Unit 2 caused control-system data to reset, triggering an automatic shutdown. Both events showed how plant networks and business systems can interact in unexpected ways."
+          - "Stuxnet, discovered in 2010, was malware designed to damage industrial equipment at an enrichment facility abroad, and it is widely believed to have spread through removable media into isolated networks. It demonstrated that isolation alone is not enough and that removable media, supply chains and engineering workstations need strong controls."
+        key_terms:
+          - {term: Removable media, definition: "Portable storage such as USB drives, which can carry malware across network boundaries."}
+          - {term: Supply chain compromise, definition: "An attack that reaches a target through a trusted supplier's products or services."}
+          - {term: Anomaly detection, definition: "Monitoring that flags behavior differing from an established normal baseline."}
+        see_also: [/cyber/ransomware, /cyber/removable-media-malware, /cyber/supply-chain-compromise, /incidents/davis-besse-slammer-2003, /incidents/browns-ferry-2006-network, /incidents/hatch-2008-update, /incidents/stuxnet-2010]
+    quiz:
+      - q: Which functions does 10 CFR 73.54 require licensees to protect digital assets for?
+        options: ["Marketing and sales", "Safety, security and emergency preparedness, plus support systems", "Billing only", "Weather forecasting"]
+        answer: 1
+        explain: The rule covers digital systems associated with safety, security and emergency preparedness functions and their support systems.
+      - q: What is a critical digital asset?
+        options: ["Any employee laptop", "A company's stock", "A digital device or system that performs or supports an SSEP function", "A backup generator"]
+        answer: 2
+        explain: Critical digital assets are those that perform or support safety, security or emergency preparedness functions.
+      - q: What lesson came from the 2003 Davis-Besse Slammer worm event?
+        options: ["Every network connection, including contractors', must be known and controlled", "Worms cannot affect plants", "Firewalls are unnecessary", "Plants should not use computers"]
+        answer: 0
+        explain: The worm entered through a connection that bypassed the firewall, showing the need to control all connections.
+      - q: Why can operational technology not always be patched quickly?
+        options: ["Patches are illegal", "It has no software", "Vendors forbid all changes forever", "Safety and availability come first and changes require careful testing"]
+        answer: 3
+        explain: OT changes must be tested carefully so that they do not disrupt safety or operations.
+      - q: What did Stuxnet demonstrate?
+        options: ["Isolated networks cannot be affected", "Isolation alone is not enough; removable media and supply chains need controls", "Malware only affects office computers", "Cyber attacks cannot cause physical damage"]
+        answer: 1
+        explain: Stuxnet showed that malware can cross into isolated networks and damage physical equipment.
+
+  - slug: physical-protection-principles
+    name: Physical protection principles
+    category: Intermediate
+    level: intermediate
+    summary: The concepts behind protecting nuclear facilities, materials and radioactive sources, from the graded approach and deter-detect-delay-respond to insider threat mitigation and security culture.
+    details:
+      objectives:
+        - Explain the graded approach and the deter, detect, delay, respond model at a conceptual level
+        - Describe insider threat mitigation, including trustworthiness and reliability programs
+        - Explain how radioactive sources and shipments are protected under NRC rules
+        - Describe the role of security culture and international instruments
+      further_reading: [nrc, iaea-nuclear-security-series, nrc-materials, cisa-nuclear-sector]
+    sources: [nrc, iaea-nuclear-security-series, nrc-materials, cisa-nuclear-sector]
+    last_verified: 2026-12-20
+    modules:
+      - slug: concepts-of-physical-protection
+        title: Concepts of physical protection
+        body:
+          - "Physical protection aims to prevent theft of nuclear and radioactive material and sabotage of facilities and shipments. Like safety, it follows a graded approach: protection is proportionate to the potential consequences, so a large power reactor or a facility handling significant nuclear material has far more stringent measures than a laboratory with small sources."
+          - "A common conceptual model has four functions. Deterrence discourages attempts through visible, credible protection. Detection notices an attempt as early as possible. Delay slows an adversary so that responders have time to act. Response interrupts and neutralizes the attempt. The functions work together: detection is only valuable if delay gives enough time for an effective response."
+          - "In the United States, NRC regulations in 10 CFR Part 73 set physical protection requirements for power reactors and certain nuclear materials, and licensees must protect against design basis threats defined by the NRC. The specific contents of threat assessments and site security plans are protected information and are not discussed in this Atlas."
+        key_terms:
+          - {term: Physical protection, definition: "Measures to prevent theft of nuclear or radioactive material and sabotage of facilities or shipments."}
+          - {term: "Deter, detect, delay, respond", definition: "A conceptual model of the complementary functions of a physical protection system."}
+          - {term: Design basis threat, definition: "A regulator-defined description of adversary attributes that a protection system must be designed against; details are not public."}
+        see_also: [/physical-security, /physical-security/graded-approach, /physical-security/deter-detect-delay-respond, /regulations/10-cfr-73]
+      - slug: people-and-insiders
+        title: People, insiders and security culture
+        body:
+          - "Insiders, people with authorized access, are a special concern because they know the facility and its systems. Insider mitigation combines prevention, such as background checks, psychological assessment and behavioral observation, with protection measures such as limiting access to what each role needs and requiring two-person rules for sensitive tasks."
+          - "U.S. power reactor licensees operate access authorization programs that assess trustworthiness and reliability before granting unescorted access, and fitness-for-duty programs that address drug and alcohol use and fatigue. Workers are trained to recognize and report concerning behavior, and these programs are reviewed by the NRC."
+          - "Security culture, a concept promoted by the IAEA Nuclear Security Series, parallels safety culture. It means that everyone in an organization understands that security matters, follows procedures, challenges unusual situations and reports concerns. Strong security culture and strong safety culture support each other, and both depend on leaders who model the expected behavior."
+        key_terms:
+          - {term: Insider, definition: "A person with authorized access who could misuse it, knowingly or unknowingly."}
+          - {term: Access authorization, definition: "A program that evaluates trustworthiness and reliability before granting unescorted access."}
+          - {term: Security culture, definition: "The beliefs, attitudes and behaviors that support effective nuclear security."}
+        see_also: [/physical-security/insider-threat-mitigation, /physical-security/trustworthiness-reliability, /physical-security/security-culture, /cyber/insider-threat]
+      - slug: sources-shipments-and-new-challenges
+        title: Sources, shipments and new challenges
+        body:
+          - "Radioactive sources used in medicine, industry and research are protected according to their category, which reflects the potential consequences if they were misused. NRC rules in 10 CFR Part 37 require licensees with the higher categories to control access, conduct background checks, monitor sources, coordinate with local law enforcement and track certain shipments. Agreement States apply equivalent requirements."
+          - "Transport security adds measures for materials in transit, such as advance notifications, planning and communications with authorities. Spent fuel and certain nuclear material shipments use robust, tested packages that are regulated for both safety and security. Transport security details are not published."
+          - "New challenges continue to appear. Small uncrewed aircraft, or drones, raise questions about surveillance and interference, and agencies have studied how facilities should detect and report them. Cyber and physical security are increasingly integrated, because security systems such as cameras and access controls are themselves digital and need protection."
+          - "Internationally, the amended Convention on the Physical Protection of Nuclear Material sets binding obligations for protecting nuclear material and facilities, and IAEA recommendations such as Nuclear Security Series No. 13 guide national programs. The IAEA Code of Conduct on the Safety and Security of Radioactive Sources supports similar practices for sources."
+        key_terms:
+          - {term: Source category, definition: "A ranking of radioactive sources by the potential consequences of misuse, used to grade security measures."}
+          - {term: Transport security, definition: "Measures to protect nuclear and radioactive material from theft or sabotage during shipment."}
+          - {term: Uncrewed aircraft system, definition: "A drone and its control equipment."}
+        see_also: [/physical-security/radioactive-source-security, /physical-security/transport-security, /physical-security/drone-awareness, /regulations/10-cfr-37, /regulations/iaea-nss-13]
+    quiz:
+      - q: In the deter, detect, delay, respond model, why is delay important?
+        options: ["It reduces electricity costs", "It gives responders time to act after detection", "It replaces detection", "It is only for paperwork"]
+        answer: 1
+        explain: Delay buys time between detection and the arrival of an effective response.
+      - q: What does a graded approach to physical protection mean?
+        options: ["All facilities have identical security", "Security is optional for small sites", "Protection is proportionate to potential consequences", "Security plans are published online"]
+        answer: 2
+        explain: The strongest measures go where the potential consequences are greatest.
+      - q: What is the purpose of access authorization programs?
+        options: ["To assess trustworthiness and reliability before granting unescorted access", "To sell visitor tickets", "To track electricity use", "To grant access to everyone"]
+        answer: 0
+        explain: Access authorization evaluates individuals before they receive unescorted access to sensitive areas.
+      - q: Which NRC regulation sets security requirements for category 1 and 2 radioactive sources?
+        options: ["10 CFR Part 20", "10 CFR Part 61", "10 CFR Part 52", "10 CFR Part 37"]
+        answer: 3
+        explain: 10 CFR Part 37 covers physical protection of category 1 and category 2 quantities of radioactive material.
+      - q: Why are details of site security plans not discussed in this Atlas?
+        options: ["They are protected information whose disclosure could aid malicious acts", "They do not exist", "They are identical everywhere", "They are too short"]
+        answer: 0
+        explain: Security plan and threat details are protected, and the Atlas follows public disclosure boundaries.
+
+  - slug: radiological-emergency-preparedness
+    name: Radiological emergency preparedness
+    category: Intermediate
+    level: intermediate
+    summary: How nuclear plants, governments and communities plan for radiological emergencies, from emergency classification and planning zones to protective actions, public communication and recovery.
+    details:
+      objectives:
+        - Describe the four NRC emergency classification levels
+        - Explain the plume exposure and ingestion pathway emergency planning zones
+        - Describe protective actions including evacuation, sheltering and potassium iodide
+        - Explain how FEMA, the NRC, states and localities share responsibility and test plans
+      further_reading: [fema-rep, nrc-backgrounders, epa-radiation, iaea-safety-standards]
+    sources: [fema-rep, nrc, nrc-backgrounders, epa-radiation]
+    last_verified: 2026-12-20
+    modules:
+      - slug: planning-and-classification
+        title: Planning and emergency classification
+        body:
+          - "Every U.S. nuclear power plant must have an emergency plan approved by the NRC, and the surrounding state and local governments maintain offsite plans that FEMA evaluates. This shared structure, strengthened after the 1979 Three Mile Island accident, is designed so that the plant, responders and the public know their roles before anything goes wrong."
+          - "Plants classify events into four emergency classification levels of increasing seriousness. A Notification of Unusual Event indicates a potential degradation of safety with no release expected. An Alert involves actual or potential substantial degradation of safety. A Site Area Emergency involves actual or likely major failures of plant functions needed to protect the public. A General Emergency involves actual or imminent substantial core damage with potential for release beyond the site."
+          - "Each classification triggers defined notifications to state and local authorities and the NRC, staffing of emergency response facilities and, at the higher levels, recommendations for protective actions. Most declared events are at the lowest level and end without any effect on the public, which reflects conservative, early classification rather than danger."
+        key_terms:
+          - {term: Emergency classification level, definition: "One of four categories, from Notification of Unusual Event to General Emergency, describing event severity."}
+          - {term: Emergency plan, definition: "A documented set of arrangements for responding to an emergency, required for each nuclear plant."}
+          - {term: Emergency response facility, definition: "A facility staffed during an emergency to support response, such as a technical support center or emergency operations facility."}
+        see_also: [/emergency, /emergency/radiological-emergency-roles, /incidents/three-mile-island-1979, /simulation]
+      - slug: planning-zones-and-protective-actions
+        title: Planning zones and protective actions
+        body:
+          - "For large power reactors, planning focuses on two emergency planning zones. The plume exposure pathway zone, about 10 miles in radius, is where direct exposure to an airborne release or inhaling radioactive material is the main concern, and detailed plans exist for evacuation and sheltering. The ingestion pathway zone, about 50 miles in radius, is where contaminated food and water are the main concern."
+          - "Protective actions are chosen to reduce dose. Evacuation moves people away from the affected area. Sheltering in place, staying indoors with windows and doors closed, can be the better choice for a short release or when evacuation would be hazardous. Restrictions on food, milk and water protect against ingestion. EPA's Protective Action Guides help officials decide when actions are warranted."
+          - "Potassium iodide, often called KI, saturates the thyroid with stable iodine so that it absorbs less radioactive iodine. It protects only the thyroid and only against radioactive iodine, so it supplements but does not replace evacuation or sheltering. Some states distribute it to residents within the plume zone, and officials advise when to take it."
+          - "Planning zones are not fixed by geography alone. A 2023 NRC rule allows small modular reactors and other new technologies to size their plume exposure zone based on their potential accident consequences, which may result in a smaller zone, subject to NRC review."
+        key_terms:
+          - {term: Plume exposure pathway EPZ, definition: "The roughly 10-mile zone around a large power reactor with detailed plans for evacuation and sheltering."}
+          - {term: Ingestion pathway EPZ, definition: "The roughly 50-mile zone where protective actions focus on food and water."}
+          - {term: Shelter in place, definition: "Staying indoors with windows and doors closed to reduce exposure during a release."}
+          - {term: Potassium iodide, definition: "A stable iodine compound that protects the thyroid from radioactive iodine uptake."}
+        see_also: [/emergency/emergency-planning-zones, /emergency/protective-actions, /emergency/potassium-iodide, /isotopes/i-131]
+      - slug: communication-exercises-and-recovery
+        title: Communication, exercises and recovery
+        body:
+          - "Timely, consistent public information is part of protection. Communities near plants have alert and notification systems such as sirens and emergency alert messages, and residents receive annual information about what to do. During an event, joint information centers coordinate messages from the utility and government agencies so that the public hears one clear story."
+          - "Plans are tested. Each power plant site conducts evaluated exercises with offsite organizations at least every two years under the FEMA Radiological Emergency Preparedness program and the NRC, along with frequent drills of individual functions such as notification, dose assessment and medical response. Findings from exercises drive corrective actions and plan updates."
+          - "Recovery begins once a release is controlled. It involves characterizing contamination, deciding when people can return, managing waste from cleanup and supporting affected communities over the long term. Experience after Chernobyl and Fukushima Daiichi showed that the social, economic and psychological effects of evacuation and long displacement can be as significant as radiation doses, which now shapes planning internationally."
+        key_terms:
+          - {term: Joint information center, definition: "A facility where response organizations coordinate public information during an emergency."}
+          - {term: Evaluated exercise, definition: "A full-scale exercise in which regulators assess the performance of onsite and offsite response organizations."}
+          - {term: Reentry, definition: "The controlled return of people to an area after a release has been characterized and controlled."}
+        see_also: [/emergency/public-alerting-communication, /emergency/emergency-drills-exercises, /emergency/recovery-and-reentry, /simulation]
+    quiz:
+      - q: Which is the most serious NRC emergency classification level?
+        options: ["Notification of Unusual Event", "Alert", "Site Area Emergency", "General Emergency"]
+        answer: 3
+        explain: A General Emergency involves actual or imminent substantial core damage with potential offsite release.
+      - q: Approximately how large is the plume exposure pathway EPZ for a large power reactor?
+        options: ["About 1 mile", "About 10 miles", "About 50 miles", "About 200 miles"]
+        answer: 1
+        explain: The plume exposure pathway EPZ is about 10 miles; the ingestion pathway EPZ is about 50 miles.
+      - q: What does potassium iodide protect against?
+        options: ["Radioactive iodine uptake by the thyroid", "All radiation", "External gamma radiation", "Radioactive cesium"]
+        answer: 0
+        explain: KI protects only the thyroid and only against radioactive iodine.
+      - q: Which agency evaluates offsite radiological emergency plans around nuclear power plants?
+        options: ["The Energy Information Administration", "The Food and Drug Administration", "FEMA", "The Bureau of Labor Statistics"]
+        answer: 2
+        explain: FEMA's REP program evaluates offsite plans, while the NRC oversees onsite plans.
+      - q: What did experience after Chernobyl and Fukushima Daiichi show about recovery?
+        options: ["Recovery takes only days", "Social and psychological effects of displacement can be very significant", "Evacuation has no downsides", "Contamination always disappears quickly"]
+        answer: 1
+        explain: Long displacement brought serious social, economic and psychological effects that now shape planning.
+
+  - slug: lessons-from-nuclear-incidents
+    name: Lessons from nuclear incidents
+    category: Intermediate
+    level: intermediate
+    summary: What official investigations of major nuclear and radiological events found, and how their lessons reshaped design, operations, regulation, emergency planning and safety culture.
+    details:
+      objectives:
+        - Read an incident account critically, separating documented facts, findings and unknowns
+        - Summarize the official findings of Three Mile Island, Chernobyl and Fukushima Daiichi
+        - Describe lessons from other events such as Browns Ferry 1975, Goiânia, Tokaimura and Davis-Besse
+        - Explain how the INES scale communicates event significance
+      further_reading: [iaea-ines, nrc-backgrounders, iaea, oecd-nea, unscear, nrc-event-reports]
+    sources: [iaea-ines, nrc-backgrounders, iaea, unscear, nrc-event-reports]
+    last_verified: 2026-12-20
+    modules:
+      - slug: how-to-learn-from-events
+        title: How to learn from events
+        body:
+          - "The nuclear sector has a long tradition of learning from experience, including events at other plants and in other countries. Official investigations by regulators, independent commissions and the IAEA establish what happened, why it happened and what should change. This course draws on those investigations and presents their lessons, not speculation."
+          - "A careful reader separates three things. Documented facts are what investigators confirmed. Findings are their conclusions about causes and contributing factors. Unknowns are questions that remained open or estimates that carry uncertainty. Many events involve a chain of technical, human and organizational factors rather than a single cause."
+          - "The International Nuclear and Radiological Event Scale (INES) communicates the significance of events to the public on a scale from 0 to 7. Levels 1 to 3 are incidents and levels 4 to 7 are accidents, with each step representing roughly a tenfold increase in severity. Only two events, Chernobyl in 1986 and Fukushima Daiichi in 2011, have been rated level 7."
+        key_terms:
+          - {term: INES, definition: "The International Nuclear and Radiological Event Scale, a 0 to 7 scale for communicating event significance."}
+          - {term: Root cause, definition: "A fundamental reason for an event that, if corrected, prevents recurrence."}
+          - {term: Operating experience, definition: "Information about events and good practices that is shared to prevent problems elsewhere."}
+        see_also: [/incidents, /safety/operating-experience, /safety/corrective-action-program]
+      - slug: three-major-reactor-accidents
+        title: Three major reactor accidents
+        body:
+          - "In March 1979, Unit 2 at Three Mile Island in Pennsylvania suffered a partial core meltdown. A relief valve stuck open while indications led operators to believe it had closed, and they reduced emergency cooling. Offsite releases were very small, and studies found no detectable health effects on the public. Investigations found weaknesses in training, control room design, procedures and emergency planning, leading to sweeping reforms and the creation of the Institute of Nuclear Power Operations."
+          - "In April 1986, Unit 4 at Chernobyl in the Soviet Union was destroyed during a test at low power. The RBMK design had flaws that could cause power to rise rapidly under certain conditions, and operating rules were violated. Explosions and a graphite fire released large amounts of radioactive material across Europe. The accident was rated INES level 7, and it led to international peer review through the World Association of Nuclear Operators and to wide adoption of the concept of safety culture."
+          - "In March 2011, the Great East Japan Earthquake and tsunami struck Fukushima Daiichi. The tsunami exceeded the plant's design basis, flooded emergency power equipment and caused an extended station blackout. Three reactor cores were damaged, hydrogen explosions damaged buildings, and significant releases led to large evacuations. Also rated INES level 7, the accident prompted worldwide reassessment of external hazards and coping strategies."
+          - "In the United States, Fukushima lessons led the NRC to require strategies and portable equipment to maintain cooling during extended loss of power, reliable spent fuel pool instrumentation, reevaluation of flooding and seismic hazards and improved emergency staffing and communications. Japan reorganized its regulator to strengthen independence."
+        key_terms:
+          - {term: Partial meltdown, definition: "Damage in which part of a reactor core overheats and melts."}
+          - {term: Design basis, definition: "The range of conditions and events a facility is designed to withstand with specified margins."}
+          - {term: Extended loss of AC power, definition: "A prolonged station blackout scenario addressed by post-Fukushima mitigation strategies."}
+        see_also: [/incidents/three-mile-island-1979, /incidents/chernobyl-1986, /incidents/fukushima-daiichi-2011, /reactors/rbmk, /safety/severe-accident-management]
+      - slug: other-events-and-lasting-lessons
+        title: Other events and lasting lessons
+        body:
+          - "In 1975, a fire at Browns Ferry in Alabama started when a candle used to check for air leaks ignited cable insulation and damaged control cables for safety equipment. The reactor was safely shut down, but the event led to major new fire protection requirements, including separation of redundant safety cables. It is a classic example of how a small, ordinary hazard can defeat redundancy."
+          - "In 1987 in Goiânia, Brazil, an abandoned medical teletherapy source containing cesium-137 was removed and opened, causing four deaths and widespread contamination. In 1999 at Tokaimura, Japan, workers at a fuel conversion facility used an unapproved procedure and caused a criticality accident that killed two of them. Both events highlighted control of radioactive material, procedural discipline and regulatory oversight beyond reactors."
+          - "In 2002, inspectors found that boric acid leaking at Davis-Besse had corroded a large cavity in the reactor vessel head, leaving only a thin stainless steel liner. Investigations emphasized missed warning signs and production pressure, and the NRC and industry strengthened safety culture and inspection practices. In 2014, a radiological release at the Waste Isolation Pilot Plant, traced to a reaction inside a waste drum, showed that waste characterization and safety culture are vital in disposal operations."
+          - "Across these events, common themes recur: respect for small anomalies, clear procedures followed with understanding, independent oversight, robust defense in depth, preparation for beyond-design-basis events, honest reporting and a culture that learns. These are the same principles taught throughout this academy."
+        key_terms:
+          - {term: Criticality accident, definition: "An unintended self-sustaining chain reaction outside a reactor, releasing a burst of radiation."}
+          - {term: Production pressure, definition: "Pressure to maintain schedules or output that can erode safety margins."}
+          - {term: Beyond-design-basis event, definition: "An event more severe than those a facility was explicitly designed for."}
+        see_also: [/incidents/browns-ferry-fire-1975, /incidents/goiania-1987, /incidents/tokaimura-1999, /incidents/davis-besse-head-2002, /incidents/wipp-2014, /safety/criticality-safety]
+    quiz:
+      - q: Which two events have been rated INES level 7?
+        options: ["Three Mile Island and Windscale", "Browns Ferry and Davis-Besse", "Chernobyl and Fukushima Daiichi", "Goiânia and Tokaimura"]
+        answer: 2
+        explain: Chernobyl in 1986 and Fukushima Daiichi in 2011 are the only events rated level 7.
+      - q: What happened at Three Mile Island in 1979?
+        options: ["A partial meltdown with very small offsite releases", "A tsunami flooded the plant", "A graphite fire spread across Europe", "A source was stolen"]
+        answer: 0
+        explain: TMI Unit 2 suffered a partial core meltdown, but offsite releases were very small.
+      - q: What triggered the extended station blackout at Fukushima Daiichi?
+        options: ["A cyber attack", "Operator sabotage", "A test at low power", "A tsunami that exceeded the design basis and flooded emergency power equipment"]
+        answer: 3
+        explain: The tsunami disabled power needed for cooling, leading to core damage in three units.
+      - q: Which organization was created after Three Mile Island to promote excellence among U.S. operators?
+        options: ["The Nuclear Waste Technical Review Board", "The Institute of Nuclear Power Operations", "The Energy Information Administration", "The Bureau of Labor Statistics"]
+        answer: 1
+        explain: INPO was established in 1979 to promote high standards of safety and reliability.
+      - q: What lesson did the 1975 Browns Ferry fire highlight?
+        options: ["Small ordinary hazards can defeat redundancy, so redundant cables need separation", "Fire cannot affect nuclear plants", "Candles are required for leak testing", "Reactors need no fire protection"]
+        answer: 0
+        explain: The fire damaged redundant control cables, leading to new fire protection and separation requirements.
+
+  - slug: environmental-stewardship
+    name: Environmental stewardship
+    category: Intermediate
+    level: intermediate
+    summary: The environmental footprint of nuclear energy and radioactive materials across their life cycle, including emissions, land and water use, effluent monitoring, mining legacies, decommissioning and community engagement.
+    details:
+      objectives:
+        - Compare the life-cycle greenhouse gas emissions of nuclear power with other sources using published assessments
+        - Describe land use, water use and thermal discharge considerations
+        - Explain how effluents and the environment around facilities are monitored
+        - Describe the legacy of uranium mining and how decommissioning restores sites
+      further_reading: [ipcc-ar6-wg3, epa-radiation, nrc-backgrounders, doe-em, unscear]
+    sources: [ipcc-ar6-wg3, epa-radiation, nrc, doe-em, unscear]
+    last_verified: 2026-12-20
+    modules:
+      - slug: emissions-land-and-water
+        title: Emissions, land and water
+        body:
+          - "Nuclear plants emit no carbon dioxide while generating electricity. Emissions occur across the life cycle, in mining, fuel processing, construction and decommissioning. Life-cycle assessments summarized in the IPCC's Sixth Assessment Report place nuclear power's emissions per unit of electricity among the lowest of any source, comparable to wind. Results vary with assumptions such as enrichment methods and the electricity mix used in the supply chain."
+          - "Nuclear plants produce a large amount of electricity from a compact site, so their direct land use per unit of energy is small compared with many other sources. Mining, fuel cycle facilities and waste storage add to the footprint, and land use comparisons depend heavily on what is counted."
+          - "Like other thermal power plants, nuclear plants use water for cooling. Once-through cooling withdraws large volumes and returns warmer water, while cooling towers withdraw less but consume more through evaporation. Thermal discharges and cooling water intakes are regulated under the Clean Water Act to protect fish and aquatic ecosystems, and hot weather can occasionally force plants to reduce output."
+        key_terms:
+          - {term: Life-cycle assessment, definition: "An analysis of environmental impacts across all stages of a product or system, from raw materials to disposal."}
+          - {term: Thermal discharge, definition: "Release of heated cooling water to a lake, river or sea."}
+          - {term: Once-through cooling, definition: "A cooling method that withdraws water, passes it through a condenser and returns it warmer."}
+        see_also: [/environment, /environment/lifecycle-emissions, /environment/land-use, /environment/water-use-thermal-discharge, /resilience/climate-adaptation]
+      - slug: effluents-and-monitoring
+        title: Effluents and environmental monitoring
+        body:
+          - "Nuclear facilities release small, controlled amounts of radioactive material in liquid and gaseous effluents during normal operation. NRC regulations limit these releases and require that doses to the public be kept as low as reasonably achievable, well below the public dose limit. Licensees measure and report effluents, and the reports are publicly available."
+          - "Radiological environmental monitoring programs sample air, water, sediment, milk, fish and vegetation around facilities to confirm that releases have the expected small effects. Results are compared with background measurements and with samples taken before the plant operated. States often run independent monitoring as well."
+          - "Groundwater protection gained attention in the mid-2000s after tritium was found in groundwater at several plants from leaking pipes and systems. Although the doses involved were very small, the events affected public trust. The industry adopted a groundwater protection initiative to improve monitoring, leak detection and communication with communities and regulators."
+        key_terms:
+          - {term: Effluent, definition: "A controlled liquid or gaseous release from a facility to the environment."}
+          - {term: Radiological environmental monitoring program, definition: "Routine sampling of the environment around a facility to measure radioactivity."}
+          - {term: Tritium, definition: "A radioactive isotope of hydrogen produced in reactors, with low-energy beta emission."}
+        see_also: [/environment/effluent-monitoring, /environment/groundwater-protection, /isotopes/h-3, /regulations/10-cfr-20]
+      - slug: legacies-decommissioning-and-community
+        title: Legacies, decommissioning and community
+        body:
+          - "Uranium mining in the mid-twentieth century left legacies that persist today, including abandoned mines and mill tailings, with lasting effects on communities such as those on Navajo Nation lands. The Uranium Mill Tailings Radiation Control Act of 1978 created programs to stabilize and clean up tailings, and federal agencies continue to work on abandoned mine cleanup with affected communities."
+          - "When a reactor permanently shuts down, it must be decommissioned: radioactive materials are removed and the site is decontaminated so that the license can be terminated. Licensees can dismantle promptly or place the plant in safe storage for a period before dismantling, but NRC rules require decommissioning to be completed within 60 years. Licensees must maintain decommissioning funds throughout operation."
+          - "Several U.S. reactor sites have been fully decommissioned, with land released for other uses while spent fuel often remains in dry storage awaiting a disposal solution. The Department of Energy's Office of Environmental Management carries out cleanup of former defense nuclear sites, one of the largest environmental programs in the world."
+          - "Stewardship includes people. Effective programs share information openly, involve local governments and tribal nations, listen to concerns and support economic transitions when plants close. Trust earned over decades is easily lost, which is why transparency is treated as part of environmental performance."
+        key_terms:
+          - {term: Decommissioning, definition: "Safely removing a facility from service and reducing residual radioactivity so the license can be terminated."}
+          - {term: Mill tailings, definition: "Residues from processing uranium ore that contain naturally occurring radioactive materials."}
+          - {term: Decommissioning fund, definition: "Money set aside by a licensee to pay for decommissioning."}
+        see_also: [/environment/uranium-mining-legacy, /environment/site-restoration, /environment/community-engagement, /segments/decommissioning, /waste/mill-tailings, /regulations/umtrca]
+    quiz:
+      - q: According to life-cycle assessments summarized by the IPCC, nuclear power's greenhouse gas emissions per unit of electricity are
+        options: ["among the highest of any source", "similar to coal", "among the lowest, comparable to wind", "impossible to estimate"]
+        answer: 2
+        explain: Life-cycle assessments place nuclear among the lowest-emitting sources, comparable to wind.
+      - q: What is the purpose of a radiological environmental monitoring program?
+        options: ["To sample air, water, food and sediment to confirm releases have small effects", "To measure electricity sales", "To count employees", "To forecast weather"]
+        answer: 0
+        explain: These programs check the environment around facilities for radioactivity.
+      - q: Within how many years must NRC-licensed reactor decommissioning be completed?
+        options: ["5 years", "20 years", "200 years", "60 years"]
+        answer: 3
+        explain: NRC rules require decommissioning to be completed within 60 years of permanent shutdown.
+      - q: Which law created programs to stabilize and clean up uranium mill tailings?
+        options: ["The Nuclear Waste Policy Act", "The Uranium Mill Tailings Radiation Control Act of 1978", "The Price-Anderson Act", "The ADVANCE Act"]
+        answer: 1
+        explain: UMTRCA of 1978 addressed uranium mill tailings at active and inactive sites.
+      - q: Which regulates thermal discharges and cooling water intakes at power plants?
+        options: ["The Clean Water Act", "The Atomic Energy Act only", "The Russian uranium import ban", "No law"]
+        answer: 0
+        explain: Thermal discharges and intakes are regulated under the Clean Water Act.
+
+  - slug: energy-data-literacy
+    name: Energy data literacy
+    category: Intermediate
+    level: intermediate
+    summary: How to read the electricity and workforce statistics in this Atlas correctly, including generation versus capacity, capacity factor, shares, time periods, differences between sources and suppressed values.
+    details:
+      objectives:
+        - Distinguish generation (MWh, TWh) from capacity (MW, GW) and convert between common units
+        - Calculate and interpret capacity factor and share of generation
+        - Explain why annual and monthly data and different publishers such as EIA and Ember can differ
+        - Handle suppressed and missing values correctly, including in BLS QCEW data, without treating them as zero
+      further_reading: [eia, ember, bls-qcew, iaea-pris, census-naics]
+    sources: [eia, ember, bls-qcew, applied-insight-editorial]
+    last_verified: 2026-12-20
+    modules:
+      - slug: generation-versus-capacity
+        title: Generation versus capacity
+        body:
+          - "Capacity and generation are the two most commonly confused numbers in energy. Capacity is the maximum rate at which a plant can produce electricity, measured in megawatts (MW) or gigawatts (GW). Generation is the amount of electricity actually produced over a period of time, measured in megawatt-hours (MWh), gigawatt-hours (GWh) or terawatt-hours (TWh). Capacity is like the top speed of a car; generation is the distance it actually travels."
+          - "The units step up by thousands: 1,000 MWh is 1 GWh and 1,000 GWh is 1 TWh. A 1,000 MW reactor running at full power for every one of the 8,760 hours in a year would produce 8,760,000 MWh, or 8.76 TWh. National statistics are usually reported in thousand megawatt-hours or terawatt-hours, so check the unit label on every chart."
+          - "Statistics also distinguish gross generation, measured at the generator terminals, from net generation, which subtracts the electricity the plant uses for its own pumps and equipment. EIA reports net generation. Nameplate and summer or winter capacity ratings can also differ, so a capacity figure should always be read with its definition."
+        key_terms:
+          - {term: Capacity, definition: "The maximum output a generator can deliver at a moment, in MW or GW."}
+          - {term: Generation, definition: "Electricity actually produced over a period, in MWh, GWh or TWh."}
+          - {term: Net generation, definition: "Gross generation minus the electricity a plant uses for its own operation."}
+        see_also: [/generation, /data, /international]
+      - slug: capacity-factor-and-share
+        title: Capacity factor and share of generation
+        body:
+          - "Capacity factor connects the two. It is actual generation divided by the generation that would have occurred at full capacity for the whole period. If a 1,000 MW unit produced 7.9 TWh in a year, its capacity factor would be about 90 percent. Planned refueling outages, unplanned outages and reduced output all lower capacity factor. The U.S. nuclear fleet has averaged above 90 percent in recent years according to EIA."
+          - "Share of generation is a source's generation divided by total generation over the same period and area. A source can have a modest share of capacity but a larger share of generation if it runs at high capacity factors, which is the case for nuclear. Comparing shares of capacity with shares of generation is a common source of confusion in public debate."
+          - "Annual and monthly data tell different stories. Nuclear generation dips in spring and autumn, when many plants schedule refueling outages during periods of lower demand. A single month's share is therefore not a good guide to the annual figure. Recent monthly data are also often preliminary and revised later, so the latest months should be read with care."
+        key_terms:
+          - {term: Capacity factor, definition: "Actual generation divided by maximum possible generation at full capacity over the same period."}
+          - {term: Share of generation, definition: "One source's generation as a percentage of total generation for the same period and area."}
+          - {term: Preliminary data, definition: "Early estimates published before complete data are available, subject to revision."}
+        see_also: [/generation, /reactors, /simulation]
+      - slug: sources-gaps-and-provenance
+        title: Sources, gaps and provenance
+        body:
+          - "Different publishers can report slightly different numbers for the same country and year. The EIA compiles U.S. data from surveys of power plants. Ember compiles data from national sources worldwide into a consistent format and may estimate recent periods before official data arrive. Differences in coverage, such as small-scale rooftop solar, net versus gross accounting, revision timing and rounding explain most gaps. This Atlas labels each figure with its source and retrieval date rather than mixing them."
+          - "Employment data in this Atlas come from the Bureau of Labor Statistics Quarterly Census of Employment and Wages (QCEW), organized by industry codes such as NAICS 221113, Nuclear Electric Power Generation. When an industry in a state has very few employers, BLS suppresses the figure so that individual businesses cannot be identified. Suppressed cells are marked as not disclosed."
+          - "Never treat a suppressed or missing value as zero. A blank cell usually means the number exists but is not shown, or has not been reported yet. Adding up only the visible state values will undercount a national total, and charting missing values as zero creates false drops. The Atlas shows suppressed and missing values explicitly and notes when totals include undisclosed data."
+          - "Finally, distinguish real data from synthetic data. The simulation laboratory uses clearly labeled synthetic scenarios to teach concepts such as fleet availability or isotope supply disruptions. Synthetic values are for learning and must never be cited as statistics about real facilities."
+        key_terms:
+          - {term: QCEW, definition: "The Bureau of Labor Statistics Quarterly Census of Employment and Wages, a count of employment and wages by industry and area."}
+          - {term: Suppressed value, definition: "A figure withheld by a statistical agency to protect the confidentiality of individual employers."}
+          - {term: Provenance, definition: "A record of where a figure came from, including publisher, dataset, unit and retrieval date."}
+          - {term: Synthetic data, definition: "Artificially generated values used for teaching or simulation, not real measurements."}
+        see_also: [/data, /economy, /industries, /simulation, /reports]
+    quiz:
+      - q: Which unit measures generation rather than capacity?
+        options: ["Megawatt (MW)", "Gigawatt (GW)", "Terawatt-hour (TWh)", "Kilowatt (kW)"]
+        answer: 2
+        explain: Watt-hours measure energy produced over time; watts measure capacity or power.
+      - q: A 1,000 MW unit running at full power all year would produce about how much electricity?
+        options: ["8.76 TWh", "1,000 MWh", "8.76 MWh", "87.6 TWh"]
+        answer: 0
+        explain: 1,000 MW times 8,760 hours equals 8,760,000 MWh, or 8.76 TWh.
+      - q: Why does nuclear generation often dip in spring and autumn?
+        options: ["Uranium is unavailable", "Many refueling outages are scheduled in lower-demand seasons", "Plants close for holidays", "Statistics are not collected"]
+        answer: 1
+        explain: Refueling outages are typically scheduled when electricity demand is lower.
+      - q: How should a suppressed value in BLS QCEW data be treated?
+        options: ["As zero", "As the national average", "As an error to delete", "As an undisclosed value that exists but is not shown"]
+        answer: 3
+        explain: Suppressed values protect employer confidentiality; treating them as zero undercounts totals.
+      - q: Why can EIA and Ember report slightly different figures?
+        options: ["Differences in coverage, net versus gross accounting, revision timing and estimation", "One of them is always wrong", "They measure different countries only", "Electricity is impossible to measure"]
+        answer: 0
+        explain: Methodological and timing differences explain most small gaps between publishers.
+
+  # ------------------------------------------------------------------ ADVANCED
+  - slug: defensive-architecture
+    name: Defensive architecture for nuclear digital systems
+    category: Advanced
+    level: advanced
+    summary: A concept-level course on defense in depth for digital instrumentation and control, covering security levels and zones, one-way data transfer, removable media control, critical digital assets and program maintenance, with reference to 10 CFR 73.54 and RG 5.71.
+    details:
+      objectives:
+        - Explain defense in depth for digital systems and how it parallels nuclear safety defense in depth
+        - Describe security levels, zones and conduits and the role of one-way data transfer at a conceptual level
+        - Explain how critical digital assets are identified, protected and kept in a known configuration
+        - Describe removable media, supply chain, monitoring and response controls that sustain a program
+      further_reading: [nrc-cyber, nist-sp-800-82r3, nist-csf-2, iaea-nuclear-security-series, isa-62443]
+    sources: [nrc-cyber, nist-sp-800-82r3, nist-csf-2, iaea-nuclear-security-series, isa-62443]
+    last_verified: 2026-12-20
+    modules:
+      - slug: defense-in-depth-for-digital-systems
+        title: Defense in depth for digital systems
+        body:
+          - "Defense in depth in cybersecurity mirrors the safety concept: several independent layers of protection so that the failure of one does not expose the most important functions. Layers include governance and policy, physical protection of equipment, network architecture, device hardening, access control, monitoring and incident response. No single product or technique is relied upon on its own."
+          - "The NRC's cyber rule, 10 CFR 73.54, requires power reactor licensees to implement defense in depth for digital assets associated with safety, security and emergency preparedness functions. Regulatory Guide 5.71 describes an acceptable approach that combines a defensive architecture with technical, operational and management security controls. IAEA guidance and international standards such as ISA/IEC 62443 and IEC 62645 express similar ideas for industrial and nuclear systems."
+          - "Defensive design begins with consequences. Rather than asking which devices are easiest to protect, teams ask which functions would cause the most harm if compromised and work outward from there. This consequence-based thinking aligns cybersecurity with plant safety analysis and makes it easier to explain priorities to engineers, operators and leaders."
+        key_terms:
+          - {term: Defense in depth (cyber), definition: "Multiple independent layers of security controls protecting important digital functions."}
+          - {term: Consequence-based risk assessment, definition: "Prioritizing protection according to the potential consequences of a function being compromised."}
+          - {term: Security control, definition: "A safeguard or countermeasure that protects a system's confidentiality, integrity or availability."}
+        see_also: [/cyber-defense, /cyber-defense/consequence-based-risk-assessment, /regulations/10-cfr-73-54, /regulations/nrc-rg-5-71, /regulations/isa-iec-62443, /regulations/iec-62645]
+      - slug: levels-zones-and-one-way-transfer
+        title: Security levels, zones and one-way data transfer
+        body:
+          - "A defensive architecture groups systems into levels or zones according to the importance of the functions they support. RG 5.71 describes a series of concentric defensive levels in which the systems performing the most important safety and security functions sit in the innermost, most protected levels. ISA/IEC 62443 uses the related idea of zones connected by controlled pathways called conduits, and IAEA guidance assigns graded computer security levels."
+          - "Communication between levels is tightly limited. In the RG 5.71 approach, data may leave the most protected levels only through one-way, deterministic devices that physically allow information to flow out, for example to a plant data historian, while preventing any data or commands from flowing back in. This lets engineers and managers use plant data without creating a path into the systems that matter most."
+          - "Lower levels, such as corporate networks, are protected with firewalls, segmentation and monitoring, but they are assumed to be more exposed. Remote access, if allowed at all, is restricted to outer levels and tightly controlled. The architecture is documented and periodically verified, because an undocumented connection can quietly undo the whole design, as early public incidents showed."
+        key_terms:
+          - {term: Defensive level, definition: "A tier in a defensive architecture grouping systems of similar importance with matching protection."}
+          - {term: Zone and conduit, definition: "ISA/IEC 62443 concepts for grouping assets with common security requirements and controlling communication between groups."}
+          - {term: One-way data transfer, definition: "A hardware-enforced connection that permits data to flow in only one direction, often called a data diode."}
+        see_also: [/cyber-defense/defensive-architecture-levels, /cyber-defense/one-way-data-transfer, /cyber-defense/network-segmentation, /cyber-defense/secure-remote-access, /technology/data-historians]
+      - slug: assets-media-and-sustainment
+        title: Critical digital assets, removable media and sustainment
+        body:
+          - "Licensees identify critical digital assets by tracing which digital devices perform or support safety, security and emergency preparedness functions, including support systems such as power and ventilation controls. Each asset is documented, assessed and protected with appropriate controls, and its approved configuration is recorded as a baseline so that unauthorized changes can be detected."
+          - "Removable media and portable devices are a well-known path across architectural boundaries. Programs restrict which media may be used, scan media at dedicated stations before use, control laptops used for maintenance and log their use. Supply chain controls extend protection to vendors: verifying software and hardware integrity, controlling updates and requiring suppliers to follow secure development practices."
+          - "A program must be sustained. Continuous monitoring watches for anomalies on networks and devices, logs are retained for analysis, and vulnerability information is evaluated against each asset. Incident response plans define how to detect, contain and recover from cyber events, and tabletop exercises test them. Licensees report certain cyber incidents to the NRC, and lessons feed back into the program."
+          - "Mature programs measure themselves. Assessments of governance, asset inventory, architecture, monitoring and response, such as the maturity assessment offered in this Atlas, help organizations find gaps. Results should be used to prioritize improvements and never shared publicly in ways that would reveal a specific site's weaknesses."
+        key_terms:
+          - {term: Configuration baseline, definition: "A documented, approved configuration against which changes are detected and controlled."}
+          - {term: Removable media control, definition: "Policies and technical measures that restrict and scan portable storage before use on protected systems."}
+          - {term: Continuous monitoring, definition: "Ongoing observation of systems and networks to detect security-relevant changes and anomalies."}
+        see_also: [/cyber-defense/critical-digital-asset-inventory, /cyber-defense/removable-media-controls, /cyber-defense/configuration-baselines, /cyber-defense/supply-chain-risk-management, /cyber-defense/incident-response-plan, /assessment]
+    quiz:
+      - q: How does cyber defense in depth relate to nuclear safety defense in depth?
+        options: ["They are unrelated", "Both rely on multiple independent layers so one failure does not expose important functions", "Cyber defense uses a single firewall", "Safety defense in depth replaces cybersecurity"]
+        answer: 1
+        explain: Both concepts layer independent protections around the most important functions.
+      - q: In the RG 5.71 approach, how may data leave the most protected levels?
+        options: ["Through any open network port", "Through email", "Only through one-way, deterministic devices", "Through wireless access points"]
+        answer: 2
+        explain: One-way devices allow data out while preventing data or commands from flowing back in.
+      - q: Why is a configuration baseline recorded for each critical digital asset?
+        options: ["So unauthorized changes can be detected", "To speed up the network", "To publish it online", "To avoid inspections"]
+        answer: 0
+        explain: Baselines make it possible to detect and control changes to protected assets.
+      - q: Which practice addresses the risk of removable media?
+        options: ["Allowing any USB drive", "Disabling all monitoring", "Using shared passwords", "Restricting approved media and scanning it at dedicated stations before use"]
+        answer: 3
+        explain: Restricting and scanning media reduces the chance of carrying malware across boundaries.
+      - q: How should results of a cybersecurity maturity assessment be used?
+        options: ["To prioritize improvements, without publicly revealing a site's weaknesses", "To post rankings of vulnerable sites", "To replace incident response", "To avoid regulation"]
+        answer: 0
+        explain: Assessments guide improvement and must not be published in ways that expose specific weaknesses.
+
+  - slug: advanced-reactors-and-the-future
+    name: Advanced reactors and the future of the sector
+    category: Advanced
+    level: advanced
+    summary: Small modular reactors, microreactors, non-light-water designs and fusion, together with the fuel, licensing, workforce and policy questions that will shape the next era of the nuclear sector.
+    details:
+      objectives:
+        - Describe small modular reactors and microreactors and the design goals behind them
+        - Compare major non-light-water reactor families by coolant, fuel and safety approach
+        - Explain fuel, supply chain and licensing challenges, including HALEU and modernized NRC frameworks
+        - Discuss emerging technologies and the open questions about cost, deployment and waste
+      further_reading: [doe-ne, nrc-reactors, iaea, oecd-nea, world-nuclear-association, gao]
+    sources: [doe-ne, nrc-reactors, iaea, oecd-nea, world-nuclear-association]
+    last_verified: 2026-12-20
+    modules:
+      - slug: smrs-and-microreactors
+        title: Small modular reactors and microreactors
+        body:
+          - "Small modular reactors (SMRs) are generally defined by the IAEA as reactors producing up to about 300 megawatts of electricity per unit. Their goals are to reduce construction risk through factory fabrication of standardized modules, to allow capacity to be added in steps and to use simpler, often passive, safety features. Many SMR designs are light-water reactors that build on decades of experience."
+          - "Microreactors are smaller still, typically producing a few megawatts to tens of megawatts, and are intended for remote communities, military installations, industrial sites or disaster recovery. Some are designed to be transported whole and to run for years without refueling. Their small size changes the economics and the regulatory approach to staffing, security and emergency planning."
+          - "Progress has been real but gradual. The NRC certified its first small modular reactor design in 2023. At the same time, cost estimates for first-of-a-kind projects have proven uncertain, and at least one prominent early SMR project was cancelled in 2023. Whether SMRs can reach lower costs through series production remains one of the sector's key open questions."
+        key_terms:
+          - {term: Small modular reactor, definition: "A reactor of up to about 300 MWe per unit designed for factory fabrication and modular deployment."}
+          - {term: Microreactor, definition: "A very small reactor, typically a few to tens of megawatts, often transportable."}
+          - {term: First-of-a-kind, definition: "The first deployment of a new design, which usually carries higher cost and schedule risk."}
+        see_also: [/reactors/light-water-smr, /reactors/microreactor, /segments/advanced-reactors, /safety/passive-safety]
+      - slug: non-light-water-designs
+        title: Non-light-water designs
+        body:
+          - "High-temperature gas-cooled reactors use helium coolant and graphite moderator, with fuel in the form of TRISO particles, tiny kernels coated in layers of carbon and ceramic that retain fission products at very high temperatures. Their high outlet temperatures make them attractive for industrial process heat as well as electricity."
+          - "Fast reactors do not slow down their neutrons. Sodium-cooled fast reactors have operated in several countries, and lead-cooled designs are under development. Fast reactors can use fuel more efficiently and can be designed to consume some long-lived elements, but they bring their own engineering challenges such as handling reactive or heavy liquid metal coolants."
+          - "Molten salt reactors use salts that are liquid at high temperature as coolant, and in some designs the fuel is dissolved in the salt itself. They operate at low pressure and high temperature. The United States operated an experimental molten salt reactor in the 1960s, and several companies are now developing commercial concepts. In 2023 the NRC issued its first construction permit in decades for a non-light-water reactor, a test reactor using molten salt coolant and TRISO fuel."
+          - "Each design changes how the fundamental safety functions are achieved. Low-pressure coolants reduce the driving force for releases, high-temperature fuels resist damage and large thermal margins slow accident progression. These features must still be demonstrated through testing, analysis and licensing review, and each design brings new questions for fuel supply, waste forms and security."
+        key_terms:
+          - {term: TRISO fuel, definition: "Fuel made of small uranium kernels coated in carbon and ceramic layers that retain fission products at high temperature."}
+          - {term: Fast reactor, definition: "A reactor in which the chain reaction is sustained by fast, unmoderated neutrons."}
+          - {term: Molten salt reactor, definition: "A reactor using molten salt as coolant and, in some designs, as the fuel carrier."}
+        see_also: [/reactors/htgr, /reactors/sfr, /reactors/lfr, /reactors/msr, /materials/triso-fuel, /materials/molten-salts]
+      - slug: fuel-licensing-and-emerging-technology
+        title: Fuel, licensing and emerging technology
+        body:
+          - "Many advanced designs need HALEU, enriched to between 5 and 20 percent uranium-235, which is not yet produced commercially at scale in the United States. The Department of Energy has programs to support HALEU availability, and the 2024 ban on Russian uranium imports increased attention on domestic conversion and enrichment capacity. Fuel supply is now as much a policy issue as a technical one."
+          - "Licensing is adapting. The NRC has been developing a technology-inclusive framework under 10 CFR Part 53, and the ADVANCE Act of 2024 directed efficiency improvements and support for advanced reactor reviews. Executive orders in 2025 called for faster licensing decisions and expanded deployment. The Department of Energy's demonstration programs share costs for first-of-a-kind projects. How these changes affect safety, cost and timelines will be watched closely."
+          - "Other technologies may reshape the sector. Accident-tolerant fuels aim to improve performance in existing reactors. Digital twins, advanced manufacturing, online monitoring and artificial intelligence could improve design, maintenance and operations if they are introduced with careful verification and cybersecurity. Reactors could supply heat and electricity for hydrogen production and industry."
+          - "Fusion energy, which joins light nuclei rather than splitting heavy ones, is advancing through public and private research. In 2023 the NRC decided to regulate fusion machines under its existing byproduct material framework rather than as utilization facilities like fission reactors. Commercial fusion power has not yet been demonstrated, and timelines remain uncertain."
+        key_terms:
+          - {term: Technology-inclusive regulation, definition: "Requirements written in terms of safety outcomes rather than features of a particular reactor technology."}
+          - {term: Accident-tolerant fuel, definition: "Fuel and cladding designed to better withstand loss of cooling compared with conventional fuel."}
+          - {term: Fusion, definition: "The joining of light atomic nuclei, releasing energy; the process that powers the Sun."}
+        see_also: [/materials/haleu, /regulations/10-cfr-53, /regulations/advance-act-2024, /regulations/executive-orders-2025-nuclear, /emerging-tech, /emerging-tech/fusion-energy-tech, /reactors/fusion-concepts]
+    quiz:
+      - q: How does the IAEA generally define a small modular reactor?
+        options: ["Any reactor built after 2020", "A reactor of up to about 300 MWe per unit", "A reactor larger than 1,000 MWe", "A reactor used only in submarines"]
+        answer: 1
+        explain: SMRs are generally defined as up to about 300 MWe per unit, designed for modular construction.
+      - q: What is special about TRISO fuel?
+        options: ["It is liquid at room temperature", "It contains no uranium", "Coated particles retain fission products at very high temperatures", "It can only be used in light-water reactors"]
+        answer: 2
+        explain: TRISO particles have carbon and ceramic layers that retain fission products at high temperatures.
+      - q: Why is HALEU a policy concern?
+        options: ["Many advanced designs need it and it is not yet produced commercially at scale in the United States", "It is banned worldwide", "It is used only in medicine", "It has no uses"]
+        answer: 0
+        explain: Advanced designs depend on HALEU, and domestic supply is still being developed.
+      - q: How did the NRC decide in 2023 to regulate fusion machines?
+        options: ["As fission power reactors", "It decided not to regulate them", "As uranium mills", "Under its byproduct material framework"]
+        answer: 3
+        explain: The NRC chose its byproduct material framework rather than the framework for fission reactors.
+      - q: What is a key open question for SMRs?
+        options: ["Whether series production can lower costs compared with first-of-a-kind projects", "Whether they produce electricity", "Whether they need any regulation", "Whether they use fission"]
+        answer: 0
+        explain: First-of-a-kind costs have been uncertain; series production is expected but not yet proven to lower them.

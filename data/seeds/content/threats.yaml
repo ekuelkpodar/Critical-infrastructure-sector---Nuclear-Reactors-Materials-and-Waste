@@ -1,0 +1,651 @@
+table: threat_categories
+items:
+  # ------------------------------------------------------- Cyber
+  - slug: ransomware
+    name: Ransomware
+    category: Cyber
+    summary: Ransomware is malicious software that makes systems or data unusable, usually by encrypting them, so that criminals can demand payment. Many groups also steal data and threaten to publish it.
+    details:
+      business_consequences:
+        - Loss of business systems used for work management, procedures, records and scheduling
+        - Disruption to outage planning, fuel deliveries or isotope distribution that depend on business IT
+        - Delays to patient care where hospital nuclear medicine and oncology systems are affected
+        - Recovery costs, regulatory notifications and reputational harm
+      defensive_principles:
+        - Design plant systems so that loss of business IT cannot affect safety or security functions
+        - Limit spread through defensive architecture, segmentation and least privilege
+        - Make recovery dependable through backups that intruders cannot reach
+        - Decide in advance who has authority to isolate networks
+      prevention:
+        - Require multifactor authentication for remote access, email and privileged accounts
+        - Remediate known exploited vulnerabilities on internet-facing systems promptly
+        - Allow only one-way data flows from plant systems to business networks
+        - Train staff to recognise and report suspicious messages
+      detection:
+        - Centralise logs and alert on unusual authentication and administrative activity
+        - Watch for unexpected large-scale file changes or data transfers
+        - Monitor boundaries between defensive levels for unapproved traffic
+      incident_response:
+        - Activate the incident response plan with operations and security staff involved from the start
+        - Isolate affected systems according to pre-approved criteria
+        - Preserve evidence and meet NRC and other notification requirements
+        - Report to CISA or the FBI
+      recovery:
+        - Restore from offline, tested backups in an agreed priority order
+        - Rebuild or verify systems before reconnecting them
+        - Reset credentials that may have been exposed
+        - Capture lessons learned and update plans
+      workforce_education:
+        - Recognising and reporting phishing and unusual system behaviour
+        - Manual fallback procedures for essential business processes
+        - What to do when a ransom note or lockout appears
+      guidance:
+        - CISA StopRansomware Guide
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST SP 800-61 incident response recommendations
+    sources: [cisa-stopransomware, cisa-cpg, nist-sp-800-61]
+    related:
+      - threat:phishing-social-engineering
+      - "MITIGATED_BY control:offline-backups"
+      - "MITIGATED_BY control:multifactor-authentication"
+      - "MITIGATED_BY control:one-way-data-transfer"
+      - technology:enterprise-it
+      - sector:healthcare-and-public-health
+    last_verified: 2026-12-20
+
+  - slug: phishing-social-engineering
+    name: Phishing and social engineering
+    category: Cyber
+    summary: Phishing and social engineering use deceptive messages, calls or in-person approaches to trick people into revealing credentials, opening harmful files or bypassing procedures.
+    details:
+      business_consequences:
+        - Stolen credentials that open the way to further intrusion
+        - Malware introduced onto business systems
+        - Disclosure of sensitive but unclassified or proprietary information
+        - Fraudulent payments or supplier changes
+      defensive_principles:
+        - Assume some messages will get through and make reporting easy
+        - Reduce the value of stolen passwords through multifactor authentication
+        - Verify unusual requests through a separate, known channel
+      prevention:
+        - Filter email and web content and mark external messages
+        - Use phishing-resistant authentication where possible
+        - Train staff with realistic, supportive exercises
+        - Define verification steps for changes to payments, access or procedures
+      detection:
+        - Provide a simple reporting button and analyse reports quickly
+        - Alert on unusual sign-ins and mailbox rule changes
+      incident_response:
+        - Reset affected credentials and revoke sessions
+        - Search for and remove similar messages
+        - Check whether further access occurred
+      recovery:
+        - Restore any altered accounts or data
+        - Share indicators with information-sharing partners
+      workforce_education:
+        - Common warning signs of deceptive messages and calls
+        - Why reporting quickly matters even after a mistake
+        - Not discussing sensitive security information with unverified contacts
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+    sources: [cisa-cpg, nist-csf-2]
+    related:
+      - threat:ransomware
+      - threat:insider-threat
+      - "MITIGATED_BY control:multifactor-authentication"
+      - "MITIGATED_BY control:workforce-training"
+      - incident:khnp-2014
+    last_verified: 2026-12-20
+
+  - slug: advanced-persistent-threat
+    name: Advanced persistent threats
+    category: Cyber
+    summary: Advanced persistent threats are well-resourced actors, often state-sponsored, who seek long-term, stealthy access to networks for espionage or to prepare for disruption.
+    details:
+      business_consequences:
+        - Loss of sensitive technical, commercial or regulatory information
+        - Undetected presence that could later be used to disrupt operations
+        - Costly, lengthy investigation and remediation
+        - Erosion of trust among partners and regulators
+      defensive_principles:
+        - Protect the most consequential assets most strongly, using a consequence-based approach
+        - Assume a determined actor may gain a foothold in business networks
+        - Combine prevention with monitoring and threat-informed defence
+      prevention:
+        - Maintain strict boundaries between business networks and plant systems
+        - Control privileged access and remote access tightly
+        - Manage vulnerabilities and harden configurations
+        - Vet suppliers and secure the supply chain
+      detection:
+        - Monitor networks and endpoints for unusual behaviour over long periods
+        - Use threat intelligence from government and sector partners
+        - Hunt proactively for signs of compromise using defensive knowledge bases
+      incident_response:
+        - Coordinate with NRC, CISA, FBI and sector partners
+        - Plan containment carefully so that the actor is fully removed
+        - Preserve forensic evidence
+      recovery:
+        - Rebuild compromised systems from trusted sources
+        - Reset credentials and trust relationships
+        - Review architecture and detection coverage
+      workforce_education:
+        - Awareness that targeted approaches may look legitimate
+        - Reporting unusual contacts or requests for information
+      guidance:
+        - MITRE ATT&CK for ICS as a defensive knowledge base
+        - NRC cybersecurity program resources
+        - CISA industrial control systems resources
+    sources: [mitre-attack-ics, nrc-cyber, cisa-ics]
+    related:
+      - threat:ot-targeted-malware
+      - threat:data-theft-ip
+      - "MITIGATED_BY control:threat-intelligence-sharing"
+      - "MITIGATED_BY control:ot-network-monitoring"
+      - "MITIGATED_BY control:defensive-architecture-levels"
+    last_verified: 2026-12-20
+
+  - slug: ot-targeted-malware
+    name: OT-targeted malware
+    category: Cyber
+    summary: OT-targeted malware is malicious software designed to affect industrial control systems and the physical processes they run, rather than only business data.
+    details:
+      business_consequences:
+        - Potential disruption of plant operations or equipment damage
+        - Loss of confidence in plant indications and controls
+        - Extended outages for verification and recovery
+        - Heightened regulatory and public scrutiny
+      defensive_principles:
+        - Keep safety functions independent and protected at the highest defensive level
+        - Prevent unauthorised changes to control logic and configuration
+        - Ensure plant safety analysis does not depend on the correct operation of non-safety digital systems
+      prevention:
+        - Use one-way data transfer and strong isolation for the most critical systems
+        - Control removable media and portable devices entering plant areas
+        - Apply application allowlisting on workstations and servers
+        - Verify software and firmware integrity before installation
+      detection:
+        - Monitor OT networks passively for unexpected communications
+        - Compare control logic and configurations against approved baselines
+        - Watch for process behaviour that does not match operator actions
+      incident_response:
+        - Involve operations, engineering and safety staff in all decisions
+        - Place the plant in a safe, stable state according to procedures
+        - Notify the NRC and coordinate with CISA and vendors
+      recovery:
+        - Restore logic and configurations from verified offline copies
+        - Re-test equipment before returning it to service
+        - Update monitoring and controls based on lessons
+      workforce_education:
+        - Recognising abnormal control system behaviour
+        - Strict adherence to media and change control procedures
+      guidance:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+        - MITRE ATT&CK for ICS
+    sources: [nrc-cyber, nist-sp-800-82r3, mitre-attack-ics]
+    related:
+      - incident:stuxnet-2010
+      - technology:programmable-logic-controllers
+      - "MITIGATED_BY control:integrity-monitoring"
+      - "MITIGATED_BY control:removable-media-controls"
+      - "GUIDED_BY regulation:nrc-rg-5-71"
+    last_verified: 2026-12-20
+
+  - slug: removable-media-malware
+    name: Malware on removable media and portable devices
+    category: Cyber
+    summary: USB drives, laptops, test equipment and other portable devices can carry malicious software into isolated networks, which is why isolated systems still need strong media controls.
+    details:
+      business_consequences:
+        - Infection of systems that are otherwise isolated from networks
+        - Corruption of maintenance data or configuration
+        - Delays while affected equipment is checked and cleaned
+      defensive_principles:
+        - Treat isolation as necessary but not sufficient
+        - Control every path by which data enters critical systems
+      prevention:
+        - Scan media at dedicated kiosks before use in plant areas
+        - Use approved, controlled media and portable devices only
+        - Disable or block unused ports where practical
+        - Require vendors to follow site media procedures
+      detection:
+        - Log media use on critical systems
+        - Monitor for unexpected software or file changes
+      incident_response:
+        - Quarantine the device and affected systems
+        - Identify where else the media has been used
+      recovery:
+        - Clean or rebuild affected systems from trusted sources
+        - Reinforce procedures and training
+      workforce_education:
+        - Why personal or unknown media must never be connected
+        - How to use scanning kiosks and approved devices
+      guidance:
+        - NRC Regulatory Guide 5.71
+        - NIST SP 800-82 Rev. 3
+        - IAEA Nuclear Security Series computer security guidance
+    sources: [nrc-cyber, nist-sp-800-82r3, iaea-nuclear-security-series]
+    related:
+      - "MITIGATED_BY control:removable-media-controls"
+      - "MITIGATED_BY control:application-allowlisting"
+      - threat:ot-targeted-malware
+      - incident:stuxnet-2010
+      - technology:engineering-workstations
+    last_verified: 2026-12-20
+
+  - slug: ddos
+    name: Denial of service
+    category: Cyber
+    summary: Denial-of-service attacks overwhelm websites, networks or services with traffic so that legitimate users cannot reach them.
+    details:
+      business_consequences:
+        - Unavailable public websites and communications, including during emergencies
+        - Disrupted customer, supplier or partner portals
+        - Diverted staff attention during other incidents
+      defensive_principles:
+        - Plant safety and control systems must not depend on internet-facing services
+        - Plan alternative communication channels for emergencies
+      prevention:
+        - Use upstream traffic filtering and protection services
+        - Design public services to scale and degrade gracefully
+      detection:
+        - Monitor traffic levels and service availability
+      incident_response:
+        - Engage service providers and activate traffic filtering
+        - Use alternative channels for public and emergency messaging
+      recovery:
+        - Review capacity and protection arrangements
+      workforce_education:
+        - Knowing the backup communication channels
+      guidance:
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST Cybersecurity Framework 2.0
+    sources: [cisa-cpg, nist-csf-2]
+    related:
+      - threat:disinformation
+      - guidance:public-alerting-communication
+      - "MITIGATED_BY control:incident-response-plan"
+      - "MITIGATED_BY control:recovery-planning"
+    last_verified: 2026-12-20
+
+  - slug: data-theft-ip
+    name: Data theft and intellectual property loss
+    category: Information
+    summary: Theft of sensitive information, such as security-related information, proprietary designs, personal data or export-controlled technology, can harm organisations, national security and individuals.
+    details:
+      business_consequences:
+        - Loss of competitive advantage for reactor, fuel and isotope developers
+        - Exposure of personal or patient information
+        - Potential export control and regulatory violations
+        - Information that could help adversaries plan further actions
+      defensive_principles:
+        - Know what information is sensitive and where it lives
+        - Apply need-to-know and protect information through its lifecycle
+      prevention:
+        - Classify and label sensitive information, including security-related information
+        - Control access and encrypt data in storage and transit
+        - Manage supplier and partner data sharing contractually
+        - Govern use of external cloud and AI services
+      detection:
+        - Monitor for unusual data access and transfers
+        - Watch for unexpected publication of internal documents
+      incident_response:
+        - Contain the loss and determine what was taken
+        - Meet notification duties to regulators and affected people
+      recovery:
+        - Mitigate harm, for example by changing affected security arrangements
+        - Strengthen controls and training
+      workforce_education:
+        - Handling sensitive and export-controlled information
+        - Care when publishing, presenting or using external tools
+      guidance:
+        - NIST Cybersecurity Framework 2.0
+        - NRC security program resources
+    sources: [nist-csf-2, nrc-security]
+    related:
+      - threat:advanced-persistent-threat
+      - threat:insider-threat
+      - incident:khnp-2014
+      - "MITIGATED_BY control:identity-access-management"
+      - "MITIGATED_BY control:log-management"
+    last_verified: 2026-12-20
+
+  - slug: disinformation
+    name: Disinformation and misinformation
+    category: Information
+    summary: False or misleading information about nuclear facilities, radiation or incidents can spread quickly, causing unnecessary fear, harmful actions or loss of trust in authorities.
+    details:
+      business_consequences:
+        - Public confusion during emergencies, for example about protective actions
+        - Pressure on hospitals and officials from people who are not at risk
+        - Reputational harm to operators and regulators
+      defensive_principles:
+        - Build trust through timely, accurate and consistent public information
+        - Plan communications for emergencies in advance with public authorities
+      prevention:
+        - Publish clear educational material on radiation and protective actions
+        - Maintain verified official channels
+      detection:
+        - Monitor public channels for false claims about facilities or events
+      incident_response:
+        - Correct false information quickly through official channels
+        - Coordinate messages with emergency management agencies
+      recovery:
+        - Review what spread and why, and improve public communication
+      workforce_education:
+        - Directing questions to official spokespeople
+        - Avoiding sharing unverified information
+      guidance:
+        - FEMA Radiological Emergency Preparedness program resources
+        - EPA radiation education resources
+    sources: [fema-rep, epa-radtown]
+    related:
+      - guidance:public-alerting-communication
+      - guidance:protective-actions
+      - guidance:community-engagement
+      - threat:ddos
+      - incident:fukushima-daiichi-2011
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Insider and supply chain
+  - slug: insider-threat
+    name: Insider threat
+    category: Insider and supply chain
+    summary: An insider threat is the possibility that someone with authorised access - an employee, contractor or vendor - misuses it, deliberately or unwittingly, to cause harm.
+    details:
+      business_consequences:
+        - Sabotage of equipment or systems
+        - Theft of material or sensitive information
+        - Damage to safety and security culture
+      defensive_principles:
+        - Combine trustworthiness and reliability programmes with technical controls
+        - Apply least privilege and separation of duties
+        - Foster a culture in which concerns can be raised safely
+      prevention:
+        - Conduct background checks and access authorisation under applicable programmes
+        - Use two-person rules for sensitive tasks where appropriate
+        - Remove access promptly when roles change
+        - Control privileged accounts
+      detection:
+        - Behavioural observation programmes
+        - Monitor privileged and unusual activity
+      incident_response:
+        - Follow defined procedures with security, HR and legal staff
+        - Preserve evidence and notify regulators as required
+      recovery:
+        - Restore affected systems and review access controls
+      workforce_education:
+        - Recognising and reporting concerning behaviour
+        - Personal responsibility for security
+      guidance:
+        - NRC security program resources
+        - IAEA Nuclear Security Series guidance on preventive and protective measures against insider threats
+    sources: [nrc-security, iaea-nuclear-security-series]
+    related:
+      - guidance:insider-threat-mitigation
+      - guidance:trustworthiness-reliability
+      - "MITIGATED_BY control:privileged-access-management"
+      - "MITIGATED_BY control:identity-access-management"
+      - guidance:security-culture
+    last_verified: 2026-12-20
+
+  - slug: supply-chain-compromise
+    name: Supply chain compromise
+    category: Insider and supply chain
+    summary: A supply chain compromise occurs when hardware, software, firmware or services are tampered with or weakened before or during delivery, introducing risk into systems that trust them.
+    details:
+      business_consequences:
+        - Compromised components installed in critical systems
+        - Costly inspection, replacement and requalification
+        - Delays to outages, upgrades or new construction
+      defensive_principles:
+        - Know suppliers and their own suppliers for critical items
+        - Verify what is received, not only who sent it
+      prevention:
+        - Include security requirements in procurement and contracts
+        - Verify integrity of software and firmware before installation
+        - Assess supplier security practices
+        - Control vendor access during installation and maintenance
+      detection:
+        - Inspect and test critical items on receipt
+        - Monitor for unexpected behaviour after installation
+      incident_response:
+        - Quarantine affected items and notify suppliers, regulators and partners
+      recovery:
+        - Replace or reinstall from trusted sources
+        - Update supplier qualification
+      workforce_education:
+        - Procurement and receiving staff roles in security
+      guidance:
+        - NRC Regulatory Guide 5.71 supply chain considerations
+        - ISA/IEC 62443 series
+        - NIST Cybersecurity Framework 2.0
+    sources: [nrc-cyber, isa-62443, nist-csf-2]
+    related:
+      - threat:counterfeit-parts
+      - "MITIGATED_BY control:supply-chain-risk-management"
+      - "MITIGATED_BY control:secure-development-lifecycle"
+      - guidance:supply-chain-quality
+    last_verified: 2026-12-20
+
+  - slug: counterfeit-parts
+    name: Counterfeit, fraudulent and suspect items
+    category: Insider and supply chain
+    summary: Counterfeit, fraudulent and suspect items are parts or materials that are not what they claim to be, which can fail unexpectedly or contain hidden functions.
+    details:
+      business_consequences:
+        - Equipment failures, including in safety-significant systems
+        - Regulatory findings and costly replacements
+        - Legal disputes with suppliers
+      defensive_principles:
+        - Rely on qualified suppliers and nuclear quality assurance programmes
+        - Inspect and test, especially for parts from unfamiliar sources
+      prevention:
+        - Buy from qualified suppliers and authorised distributors
+        - Apply commercial-grade dedication carefully
+        - Share information on suspect items within the industry
+      detection:
+        - Receipt inspection and testing
+        - Track failures and trends
+      incident_response:
+        - Quarantine suspect items and report them as required
+      recovery:
+        - Replace items and review procurement controls
+      workforce_education:
+        - Recognising signs of suspect items
+      guidance:
+        - NRC resources on counterfeit, fraudulent and suspect items
+        - DOE Office of Nuclear Energy resources
+    sources: [nrc, doe-ne]
+    related:
+      - threat:supply-chain-compromise
+      - guidance:supply-chain-quality
+      - "MITIGATED_BY control:supply-chain-risk-management"
+      - technology:smart-sensors-transmitters
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Physical and radiological
+  - slug: physical-intrusion
+    name: Physical intrusion
+    category: Physical and radiological
+    summary: Physical intrusion is unauthorised entry into a facility or protected area, which could lead to sabotage, theft or tampering with equipment, including digital assets.
+    details:
+      business_consequences:
+        - Threats to safety and security of nuclear or radioactive material
+        - Operational disruption and regulatory action
+        - Public concern
+      defensive_principles:
+        - Deter, detect, delay and respond using layered protection
+        - Apply a graded approach based on consequences
+        - Integrate physical and cyber protection
+      prevention:
+        - Barriers, access control and protected areas
+        - Trustworthiness programmes for people with access
+      detection:
+        - Intrusion detection and alarm assessment
+        - Patrols and observation
+      incident_response:
+        - Trained security response and coordination with law enforcement
+        - Notification of regulators
+      recovery:
+        - Inspect affected areas and digital assets for tampering
+        - Review the protection system
+      workforce_education:
+        - Challenging and reporting unescorted or unknown people
+      guidance:
+        - NRC physical protection resources
+        - IAEA Nuclear Security Series
+    sources: [nrc-security, iaea-nuclear-security-series]
+    related:
+      - guidance:deter-detect-delay-respond
+      - technology:physical-security-systems
+      - "MITIGATED_BY control:physical-protection-of-digital-assets"
+      - "REGULATED_BY regulation:10-cfr-73"
+    last_verified: 2026-12-20
+
+  - slug: uas-drones
+    name: Unmanned aircraft (drones)
+    category: Physical and radiological
+    summary: Small unmanned aircraft flying near nuclear facilities can raise safety, security and privacy concerns, from careless hobby flights to deliberate surveillance.
+    details:
+      business_consequences:
+        - Security response and possible operational disruption
+        - Collection of imagery of facilities
+        - Public and regulatory concern
+      defensive_principles:
+        - Detect, assess and report drone activity through established channels
+        - Recognise that legal authority to counter drones is limited and specific
+      prevention:
+        - Coordinate with aviation authorities on flight restrictions where applicable
+        - Plan security responses to sightings
+      detection:
+        - Observation and detection systems, where lawful
+      incident_response:
+        - Report sightings to law enforcement and regulators as required
+      recovery:
+        - Review response effectiveness
+      workforce_education:
+        - Reporting sightings promptly and accurately
+      guidance:
+        - NRC security resources
+        - CISA resources
+    sources: [nrc-security, cisa-nuclear-sector]
+    related:
+      - guidance:drone-awareness
+      - threat:physical-intrusion
+      - technology:physical-security-systems
+    last_verified: 2026-12-20
+
+  - slug: radioactive-source-theft-loss
+    name: Theft or loss of radioactive sources
+    category: Physical and radiological
+    summary: Sealed radioactive sources used in medicine, industry and research can be lost, stolen or abandoned. Uncontrolled sources can injure people who find them and raise security concerns.
+    details:
+      business_consequences:
+        - Risk of serious radiation injury to people unaware of the hazard
+        - Contamination and costly clean-up if a source is damaged
+        - Regulatory enforcement and public concern
+      defensive_principles:
+        - Keep sources secure, accounted for and under control throughout their life
+        - Apply security measures graded to the source's potential consequences
+        - Ensure disused sources are returned or disposed of properly
+      prevention:
+        - Secure storage, vehicle security and constant surveillance of portable sources
+        - Access controls and trustworthiness checks for people with unescorted access to significant quantities
+        - Maintain inventories and national tracking where required
+        - Plan for end-of-life source disposal
+      detection:
+        - Regular inventory checks
+        - Radiation detection at scrap yards and borders
+      incident_response:
+        - Report losses promptly to regulators and law enforcement
+        - Support public warnings when needed
+      recovery:
+        - Recover the source and assess any exposure
+        - Strengthen controls
+      workforce_education:
+        - Source security responsibilities
+        - Recognising the radiation trefoil and reporting found sources
+      guidance:
+        - NRC security for category 1 and 2 quantities (10 CFR Part 37)
+        - IAEA Nuclear Security Series on radioactive source security
+    sources: [nrc-materials, iaea-nuclear-security-series, nrc-event-reports]
+    related:
+      - incident:goiania-1987
+      - guidance:radioactive-source-security
+      - "REGULATED_BY regulation:10-cfr-37"
+      - technology:radiography-devices
+      - isotope:cs-137
+    last_verified: 2026-12-20
+
+  # ------------------------------------------------------- Hazards and dependencies
+  - slug: natural-hazards
+    name: Natural hazards
+    category: Hazards and dependencies
+    summary: Earthquakes, floods, hurricanes, extreme heat and other natural hazards can challenge nuclear facilities, their power supplies, cooling and supporting infrastructure.
+    details:
+      business_consequences:
+        - Plant shutdowns or reduced output
+        - Damage to infrastructure that facilities depend on
+        - Emergency response demands on staff and communities
+      defensive_principles:
+        - Design for site-specific hazards with margins
+        - Plan for beyond-design-basis events with flexible coping
+        - Reassess hazards as knowledge and climate change
+      prevention:
+        - Hazard evaluations and protective features
+        - Portable equipment stored to withstand hazards
+      detection:
+        - Weather and seismic monitoring
+      incident_response:
+        - Follow severe weather and emergency procedures
+        - Coordinate with emergency management agencies
+      recovery:
+        - Inspect and restore equipment before restart
+      workforce_education:
+        - Severe weather procedures and staffing plans
+      guidance:
+        - NRC reactor oversight resources
+        - IAEA safety standards on external hazards
+    sources: [nrc-reactors, iaea-safety-standards]
+    related:
+      - incident:fukushima-daiichi-2011
+      - guidance:climate-adaptation
+      - guidance:diverse-flexible-coping
+      - threat:loss-of-offsite-power
+    last_verified: 2026-12-20
+
+  - slug: loss-of-offsite-power
+    name: Loss of off-site power
+    category: Hazards and dependencies
+    summary: Loss of off-site power happens when a plant loses its connection to the electric grid, so safety systems must rely on on-site emergency power to keep the reactor cooled.
+    details:
+      business_consequences:
+        - Reactor trip and lost generation
+        - Reliance on emergency diesel generators and batteries
+        - Possible grid stability effects
+      defensive_principles:
+        - Provide redundant and diverse power sources
+        - Prepare for extended loss of power with portable equipment
+      prevention:
+        - Coordinate with grid operators on reliability and restoration
+        - Maintain switchyard and grid interface equipment
+      detection:
+        - Monitor grid conditions and electrical systems
+      incident_response:
+        - Follow loss-of-power procedures and emergency plans
+      recovery:
+        - Restore off-site power in coordination with the grid operator
+      workforce_education:
+        - Station blackout and extended loss of power procedures
+      guidance:
+        - NRC reactor resources
+        - IAEA safety standards
+    sources: [nrc-reactors, iaea-safety-standards]
+    related:
+      - technology:emergency-power-systems
+      - technology:grid-interface-systems
+      - safety:decay-heat-removal
+      - sector:energy
+    last_verified: 2026-12-20

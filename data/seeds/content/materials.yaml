@@ -1,0 +1,274 @@
+# Materials used in the nuclear sector. Category-level, educational descriptions only. No quantities,
+# inventories, locations or process parameters for enrichment, reprocessing or weapons-relevant materials
+# are given; market statistics belong in statistical_observations with provenance.
+table: materials
+items:
+  # ---------------------------------------------------------------- fuel materials
+  - slug: uranium-ore-concentrate
+    name: Uranium ore concentrate (yellowcake)
+    category: Fuel materials
+    summary: The powdered uranium oxide product of mining and milling, which is shipped to conversion plants as the starting point of reactor fuel.
+    details:
+      what_it_is: A concentrated uranium oxide powder, commonly called yellowcake although it may be yellow, brown or black depending on processing. It is natural uranium - mostly uranium-238 with about 0.7 percent uranium-235.
+      role_in_nuclear_sector: The traded commodity at the beginning of the fuel cycle. Utilities and fuel buyers purchase it, often under long-term contracts, and send it for conversion.
+      typical_sources: [Conventional mines and mills, In-situ recovery operations, By-product recovery from other mining]
+      derived_product_categories: [Uranium hexafluoride for enrichment, Natural uranium fuel for heavy-water reactors]
+      resilience_considerations: Production is concentrated in a few countries. Price changes and trade policy affect supply decisions, and lead times for new mines are long.
+    sources: [eia, world-nuclear-association, nrc-glossary]
+    related: ["fuelcycle:mining-and-milling", "isotope:u-238", "facility:uranium-mine-mill", "category:uranium-mining-milling", "material:uranium-hexafluoride"]
+    last_verified: 2026-12-20
+
+  - slug: uranium-hexafluoride
+    name: Uranium hexafluoride (UF6)
+    category: Fuel materials
+    summary: A uranium compound that becomes a gas at moderate temperatures, used because enrichment processes need uranium in gaseous form.
+    details:
+      what_it_is: A chemical compound of uranium and fluorine that is solid at room temperature and readily becomes a gas when heated. It is stored and shipped in robust steel cylinders.
+      role_in_nuclear_sector: The working form of uranium for enrichment. Conversion plants produce it, enrichment plants use it, and depleted uranium is often stored as UF6 in cylinders.
+      typical_sources: [Uranium conversion facilities]
+      derived_product_categories: [Enriched UF6 for fuel fabrication, Depleted uranium hexafluoride]
+      resilience_considerations: Its chemical hazards (it reacts with moisture to form hydrogen fluoride) matter as much as its radiological ones. Conversion capacity is limited worldwide.
+    sources: [nrc-glossary, nrc-materials, world-nuclear-association]
+    related: ["fuelcycle:conversion", "fuelcycle:enrichment", "facility:conversion-facility", "facility:enrichment-facility"]
+    last_verified: 2026-12-20
+
+  - slug: low-enriched-uranium
+    name: Low-enriched uranium (LEU)
+    category: Fuel materials
+    summary: Uranium in which the share of fissile uranium-235 has been raised above natural levels but kept below 20 percent - the fuel for almost all commercial power reactors.
+    details:
+      what_it_is: Uranium enriched in uranium-235 to less than 20 percent. Fuel for current U.S. light-water reactors has generally been enriched to no more than 5 percent, with industry and regulators examining modestly higher levels for longer fuel cycles.
+      role_in_nuclear_sector: Fabricated into uranium dioxide pellets for light-water reactor fuel assemblies.
+      typical_sources: [Commercial enrichment plants, Down-blending of higher-enriched material]
+      derived_product_categories: [Light-water reactor fuel assemblies, Research reactor fuel]
+      resilience_considerations: Enrichment capacity is concentrated in a small number of companies and countries. U.S. law restricts imports of Russian LEU, prompting investment in additional enrichment capacity.
+    sources: [nrc-glossary, doe-ne, eia]
+    related: ["fuelcycle:enrichment", "isotope:u-235", "regulation:russian-uranium-import-ban", "facility:fuel-fabrication-plant", "reactor:pwr"]
+    last_verified: 2026-12-20
+
+  - slug: haleu
+    name: High-assay low-enriched uranium (HALEU)
+    category: Fuel materials
+    summary: Uranium enriched to between 5 and 20 percent uranium-235, needed by many advanced reactor designs for smaller cores and longer fuel life.
+    details:
+      what_it_is: Uranium enriched above the levels used in current light-water reactor fuel but still below 20 percent, keeping it within the low-enriched category.
+      role_in_nuclear_sector: Many advanced reactor and microreactor designs, and some research reactors, plan to use HALEU fuel.
+      typical_sources: [New enrichment capability being developed with DOE support, Down-blending of existing government highly enriched uranium]
+      derived_product_categories: [TRISO particle fuel, Metallic fuel for fast reactors, Advanced fuel forms]
+      resilience_considerations: Commercial HALEU supply is limited. DOE has programmes to support domestic availability, and fuel availability is a key schedule risk for advanced reactor projects.
+    sources: [doe-ne, nrc-backgrounders, crs]
+    related: ["reactor:sfr", "reactor:htgr", "reactor:microreactor", "material:triso-fuel", "guidance:fuel-supply-security", "segment:advanced-reactors"]
+    last_verified: 2026-12-20
+
+  - slug: thorium
+    name: Thorium
+    category: Fuel materials
+    summary: A naturally occurring, weakly radioactive metal that can be converted into fissile uranium-233 in a reactor and has been studied as an alternative fuel.
+    details:
+      what_it_is: An element more abundant than uranium in the Earth's crust. Its main isotope, thorium-232, is not fissile but is fertile - it can absorb a neutron and eventually become uranium-233.
+      role_in_nuclear_sector: Thorium fuel cycles have been demonstrated in research and prototype reactors and are of interest for some molten salt and other advanced concepts, though they are not used commercially in the United States.
+      typical_sources: [Monazite and other mineral sands, By-product of rare earth processing]
+      derived_product_categories: [Experimental reactor fuels, Non-nuclear uses such as specialised alloys and historical gas mantles]
+      resilience_considerations: Commercial use would require new fuel fabrication and recycling infrastructure; thorium also occurs in naturally occurring radioactive materials that need management.
+    sources: [world-nuclear-association, iaea, nrc-glossary]
+    related: ["isotope:th-232", "reactor:msr", "waste:norm-tenorm", "segment:advanced-reactors"]
+    last_verified: 2026-12-20
+
+  - slug: plutonium
+    name: Plutonium
+    category: Fuel materials
+    summary: A man-made element formed in reactor fuel. It is a fissile material subject to the strictest safeguards and security, and some countries recycle it into mixed oxide fuel.
+    details:
+      what_it_is: An element produced when uranium-238 absorbs neutrons in a reactor. All spent nuclear fuel contains some plutonium. Plutonium-238, a different isotope, is used in radioisotope power systems for spacecraft.
+      role_in_nuclear_sector: Contributes to energy production in reactor fuel before it is discharged. In countries with reprocessing, separated plutonium is fabricated into mixed oxide fuel. Because of its nonproliferation significance, it is under strict international safeguards and national security controls.
+      typical_sources: [Formed in reactor fuel during operation, Government programmes for plutonium-238 production for space power]
+      derived_product_categories: [Mixed oxide (MOX) fuel in some countries, Radioisotope power sources (plutonium-238)]
+      resilience_considerations: Policy decisions about separated plutonium involve nonproliferation, security and disposition questions; the United States does not separate plutonium from commercial spent fuel.
+    sources: [nrc-glossary, doe-ne, iaea]
+    related: ["isotope:pu-239", "isotope:pu-238", "fuelcycle:reprocessing", "guidance:reprocessing-policy", "application:radioisotope-power-systems", "waste:transuranic-waste"]
+    last_verified: 2026-12-20
+
+  - slug: triso-fuel
+    name: TRISO particle fuel
+    category: Fuel materials
+    summary: Tiny fuel kernels coated with layers of carbon and silicon carbide that act as miniature containment vessels, used in high-temperature gas-cooled and some other advanced reactors.
+    details:
+      what_it_is: Tristructural-isotropic (TRISO) particles each contain a uranium kernel surrounded by porous carbon, pyrolytic carbon and silicon carbide layers. Particles are formed into pebbles or compacts.
+      role_in_nuclear_sector: Proposed fuel for high-temperature gas reactors, some molten-salt-cooled designs and microreactors. DOE research has demonstrated robust fission product retention at high temperatures.
+      typical_sources: [Specialised fuel fabrication lines, National laboratory fuel development programmes]
+      derived_product_categories: [Fuel pebbles, Fuel compacts and prismatic blocks]
+      resilience_considerations: Commercial-scale fabrication capacity and HALEU supply are both being built up at the same time.
+    sources: [doe-ne, nrc-backgrounders]
+    related: ["reactor:htgr", "reactor:microreactor", "material:haleu", "material:nuclear-graphite", "technology:accident-tolerant-fuel"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- structural and moderator materials
+  - slug: zirconium-alloys
+    name: Zirconium alloys
+    category: Structural and core materials
+    summary: Metal alloys used for fuel rod cladding in water-cooled reactors because they absorb few neutrons and resist corrosion.
+    details:
+      what_it_is: Alloys of zirconium with small additions of other metals, sold under names such as Zircaloy. Zirconium must be separated from hafnium, a strong neutron absorber, for nuclear use.
+      role_in_nuclear_sector: The cladding is the first engineered barrier around the fuel. Zirconium alloys are also used in other core structural components.
+      typical_sources: [Zircon mineral sands, Specialised nuclear-grade metal producers]
+      derived_product_categories: [Fuel cladding tubes, Fuel assembly structural parts, Pressure tubes in heavy-water reactors]
+      resilience_considerations: High-temperature reactions between zirconium and steam can produce hydrogen during severe accidents, motivating research into accident-tolerant cladding. The nuclear-grade supply chain has few suppliers.
+    sources: [nrc-glossary, doe-ne, world-nuclear-association]
+    related: ["facility:fuel-fabrication-plant", "technology:accident-tolerant-fuel", "incident:fukushima-daiichi-2011", "reactor:pwr", "reactor:bwr"]
+    last_verified: 2026-12-20
+
+  - slug: heavy-water
+    name: Heavy water
+    category: Structural and core materials
+    summary: Water in which the hydrogen is the heavier isotope deuterium. It is an efficient moderator that lets reactors run on natural uranium.
+    details:
+      what_it_is: Deuterium oxide (D2O). Because deuterium absorbs fewer neutrons than ordinary hydrogen, heavy water slows neutrons with little loss.
+      role_in_nuclear_sector: Used as moderator and coolant in pressurised heavy-water reactors such as the CANDU design, and in some research reactors.
+      typical_sources: [Specialised heavy-water production plants, Recycling and upgrading of reactor heavy water]
+      derived_product_categories: [Reactor moderator and coolant, Deuterium for research and some medical and electronics uses]
+      resilience_considerations: Heavy water is subject to export controls. Tritium formed in heavy water during operation requires management.
+    sources: [nrc-glossary, world-nuclear-association, iaea]
+    related: ["reactor:phwr", "isotope:h-3", "regulation:10-cfr-110"]
+    last_verified: 2026-12-20
+
+  - slug: nuclear-graphite
+    name: Nuclear graphite
+    category: Structural and core materials
+    summary: Very pure, manufactured graphite used as a moderator and structural material in gas-cooled and some molten salt reactors.
+    details:
+      what_it_is: A form of carbon manufactured to high purity and specific properties so it slows neutrons without absorbing many.
+      role_in_nuclear_sector: Moderator in historical Magnox and AGR reactors, the RBMK design, and high-temperature gas-cooled reactors; also used in some molten salt reactor concepts.
+      typical_sources: [Specialised graphite manufacturers qualified for nuclear use]
+      derived_product_categories: [Moderator blocks and reflectors, Fuel pebble and compact matrix material]
+      resilience_considerations: Graphite properties change under irradiation, limiting component life. Irradiated graphite is a significant decommissioning waste stream in some countries. Qualified suppliers are few.
+    sources: [world-nuclear-association, doe-ne, iaea]
+    related: ["reactor:htgr", "reactor:agr", "reactor:magnox", "reactor:rbmk", "incident:windscale-1957"]
+    last_verified: 2026-12-20
+
+  - slug: reactor-grade-steels
+    name: Reactor-grade steels
+    category: Structural and core materials
+    summary: Carefully specified steels used for reactor pressure vessels, piping and internal components, which must withstand heat, pressure, radiation and corrosion for decades.
+    details:
+      what_it_is: Low-alloy steels for pressure vessels, stainless steels for internals and cladding, and nickel-based alloys for some components, produced and inspected under nuclear quality standards such as the ASME Boiler and Pressure Vessel Code.
+      role_in_nuclear_sector: Form the reactor coolant pressure boundary - one of the key barriers - and many safety-related components.
+      typical_sources: [Heavy forging producers, Specialty steel mills, Qualified component fabricators]
+      derived_product_categories: [Reactor pressure vessels, Steam generators, Piping and valves, Reactor internals]
+      resilience_considerations: Very large forgings are produced by only a few facilities worldwide. Radiation embrittlement and corrosion require surveillance and aging management.
+    sources: [nrc-glossary, nrc-backgrounders, applied-insight-editorial]
+    related: ["safety:aging-management", "incident:davis-besse-head-2002", "org:asme", "category:reactor-component-manufacturing", "guidance:supply-chain-quality"]
+    last_verified: 2026-12-20
+
+  - slug: concrete-shielding
+    name: Concrete for shielding and containment
+    category: Structural and core materials
+    summary: Reinforced and specially formulated concrete used to build containment structures, shield radiation and support heavy equipment.
+    details:
+      what_it_is: Ordinary and high-density concretes, sometimes with heavy aggregates or added boron, used for structural strength and radiation shielding.
+      role_in_nuclear_sector: Forms containment buildings, biological shields around reactors, spent fuel pool walls, dry cask overpacks and shielding in medical and industrial facilities.
+      typical_sources: [Commercial cement and aggregate suppliers under nuclear quality controls]
+      derived_product_categories: [Containment structures, Shield walls, Storage cask overpacks, Radiation therapy vault walls]
+      resilience_considerations: Long-term aging of concrete, including effects of radiation and chemical reactions, is managed through inspections. Construction quality is critical in new builds.
+    sources: [nrc-backgrounders, nrc-glossary]
+    related: ["safety:containment-concept", "guidance:time-distance-shielding", "fuelcycle:dry-storage", "facility:radiation-therapy-center"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- absorbers and isotopes
+  - slug: boron-10
+    name: Boron-10
+    category: Neutron absorbers and isotopes
+    summary: An isotope of boron that absorbs neutrons strongly, used to control reactivity in reactors and to keep fuel storage subcritical.
+    details:
+      what_it_is: One of two stable boron isotopes, making up roughly a fifth of natural boron. It absorbs thermal neutrons very effectively.
+      role_in_nuclear_sector: Dissolved as boric acid in pressurised-water reactor coolant for reactivity control, used in control rods and burnable absorbers, and in neutron-absorbing panels in spent fuel storage racks and casks.
+      typical_sources: [Natural boron minerals, Isotopic enrichment for some applications]
+      derived_product_categories: [Boric acid for reactor coolant, Boron carbide control elements, Borated aluminium and steel panels, Neutron detectors]
+      resilience_considerations: Absorber materials in storage racks are monitored for degradation. Boric acid leakage can corrode carbon steel, as the Davis-Besse vessel head event showed.
+    sources: [nrc-glossary, world-nuclear-association]
+    related: ["material:control-rod-materials", "safety:criticality-safety", "incident:davis-besse-head-2002", "reactor:pwr"]
+    last_verified: 2026-12-20
+
+  - slug: control-rod-materials
+    name: Control rod materials
+    category: Neutron absorbers and isotopes
+    summary: Neutron-absorbing materials such as boron carbide, silver-indium-cadmium and hafnium that are moved into and out of a reactor core to control and shut down the chain reaction.
+    details:
+      what_it_is: Materials with high neutron absorption, clad in metal tubes and assembled into control rods or blades.
+      role_in_nuclear_sector: Control rods provide the main means of rapidly shutting down a reactor and adjusting power; they are central to the reactivity control safety function.
+      typical_sources: [Specialised nuclear component manufacturers]
+      derived_product_categories: [Control rods and blades, Shutdown rods, Burnable absorber rods]
+      resilience_considerations: Absorber materials are depleted and can swell under irradiation, so rods are inspected and replaced. Design must avoid features that add reactivity when rods first enter the core, a lesson from the RBMK.
+    sources: [nrc-glossary, iaea-safety-standards]
+    related: ["safety:fundamental-safety-functions", "technology:reactor-protection-system", "reactor:rbmk", "incident:chernobyl-1986", "material:boron-10"]
+    last_verified: 2026-12-20
+
+  - slug: lithium-7
+    name: Lithium-7
+    category: Neutron absorbers and isotopes
+    summary: A highly purified lithium isotope used for coolant chemistry control in pressurised-water reactors and in some molten salt reactor coolants.
+    details:
+      what_it_is: Lithium enriched in the lithium-7 isotope, avoiding lithium-6, which absorbs neutrons and produces tritium.
+      role_in_nuclear_sector: Added as lithium hydroxide to PWR coolant to control pH and limit corrosion; proposed as a component of fluoride salt coolants in some advanced reactors.
+      typical_sources: [A very small number of international suppliers of enriched lithium-7]
+      derived_product_categories: [Lithium hydroxide for coolant chemistry, Fluoride salts for advanced reactors]
+      resilience_considerations: GAO has reported that the United States depends on a small number of foreign producers for lithium-7, creating supply risk.
+    sources: [gao, doe-ne]
+    related: ["reactor:pwr", "reactor:msr", "material:molten-salts", "isotope:h-3"]
+    last_verified: 2026-12-20
+
+  - slug: enriched-stable-isotopes
+    name: Enriched stable isotopes
+    category: Neutron absorbers and isotopes
+    summary: Non-radioactive isotopes separated and concentrated for use as targets to produce medical and research radioisotopes, and for scientific research.
+    details:
+      what_it_is: Stable isotopes such as oxygen-18, molybdenum-100, ytterbium-176 and others, enriched beyond their natural abundance.
+      role_in_nuclear_sector: Starting materials for radioisotope production - for example, oxygen-18 enriched water is the target used to make fluorine-18 for PET imaging in cyclotrons.
+      typical_sources: [DOE Isotope Program, International commercial suppliers]
+      derived_product_categories: [Cyclotron and reactor targets, Research materials, Reference standards]
+      resilience_considerations: Production is concentrated among few suppliers; DOE has invested in restoring domestic stable isotope enrichment capability.
+    sources: [doe-ne, snmmi]
+    related: ["facility:cyclotron-facility", "isotope:f-18", "isotope:lu-177", "application:isotope-production", "guidance:isotope-supply-resilience"]
+    last_verified: 2026-12-20
+
+  # ---------------------------------------------------------------- coolants
+  - slug: helium-coolant
+    name: Helium coolant
+    category: Coolants
+    summary: An inert gas used to cool high-temperature gas reactors because it does not become radioactive or react chemically with fuel and structures.
+    details:
+      what_it_is: A noble gas with good heat transfer properties at high temperature and negligible neutron absorption.
+      role_in_nuclear_sector: Primary coolant in high-temperature gas-cooled reactor designs, which can supply high-temperature heat for industry as well as electricity.
+      typical_sources: [Natural gas processing, Commercial industrial gas suppliers]
+      derived_product_categories: [Reactor coolant, Cover gas in some systems]
+      resilience_considerations: Helium supply and price fluctuate and depend on a limited number of natural gas sources; leak tightness of systems matters for both cost and safety.
+    sources: [doe-ne, world-nuclear-association]
+    related: ["reactor:htgr", "application:nuclear-process-heat", "material:triso-fuel", "sector:energy"]
+    last_verified: 2026-12-20
+
+  - slug: sodium-coolant
+    name: Sodium coolant
+    category: Coolants
+    summary: Liquid sodium metal, used to cool fast reactors because it carries heat well at low pressure.
+    details:
+      what_it_is: Sodium is a metal that is liquid over a wide temperature range and conducts heat very effectively without slowing neutrons much.
+      role_in_nuclear_sector: Coolant for sodium-cooled fast reactors, which have operated in several countries and are being pursued by U.S. advanced reactor developers.
+      typical_sources: [Commercial sodium producers]
+      derived_product_categories: [Primary and intermediate reactor coolant]
+      resilience_considerations: Sodium reacts vigorously with water and air, so designs use intermediate loops, inert cover gas and fire protection. Operating low-pressure systems is a safety advantage.
+    sources: [doe-ne, world-nuclear-association, iaea]
+    related: ["reactor:sfr", "material:haleu", "segment:advanced-reactors", "org:terrapower"]
+    last_verified: 2026-12-20
+
+  - slug: molten-salts
+    name: Molten salts
+    category: Coolants
+    summary: Salts heated until liquid, used as coolant - and in some designs as the fuel carrier - in molten salt reactors and fluoride-salt-cooled reactors.
+    details:
+      what_it_is: Fluoride or chloride salt mixtures that remain liquid at high temperature and low pressure, with good heat transfer and the ability to dissolve fuel in some designs.
+      role_in_nuclear_sector: Coolant in fluoride-salt-cooled high-temperature reactor designs using TRISO fuel, and fuel-and-coolant in liquid-fuelled molten salt reactor concepts. A molten salt reactor experiment operated at a U.S. national laboratory in the 1960s.
+      typical_sources: [Specialised chemical suppliers, Enriched lithium-7 for some salts]
+      derived_product_categories: [Primary coolants, Fuel salt mixtures, Heat storage media]
+      resilience_considerations: Corrosion of structural materials, salt chemistry control and handling of fission products in liquid fuel are active research topics.
+    sources: [doe-ne, nrc-backgrounders]
+    related: ["reactor:msr", "material:lithium-7", "material:triso-fuel", "org:kairos-power", "org:oak-ridge-national-laboratory"]
+    last_verified: 2026-12-20
